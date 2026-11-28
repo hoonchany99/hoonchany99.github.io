@@ -12,12 +12,12 @@ detail: |
   
   시기는 임신 중기(대략 14~27주)가 가장 편한 것으로 봅니다. 초기에는 입덧으로 눕기 힘들고, 후기에는 배가 눌려 오래 누워 있기 불편해요. 다만 통증이나 감염처럼 급한 상황이면 시기와 관계없이 치료합니다.
   
-  X-ray는 납 앞치마와 갑상선 보호대를 착용하면 안전한 것으로 안내됩니다. 치과 X-ray는 촬영 범위가 좁고 선량이 적어요. 국소마취도 표준 용량 범위에서 안전한 것으로 보고됩니다.
+  치과 X-ray는 선량이 적어서 임신 중에도 필요하면 찍어요. 미국치과의사협회는 납 앞치마·갑상선 보호대를 더 이상 권하지 않아요. 국내 안내는 다를 수 있어요. 국소마취도 표준 용량 범위에서 안전한 것으로 보고됩니다.
   
   호르몬 변화로 잇몸이 붓고 피가 나기 쉬운 시기이기도 해요. 임신성 치은염이라고 부릅니다. 이 시기 관리가 소홀해지면 출산 후까지 이어질 수 있어서, 오히려 검진과 스케일링을 챙기시는 게 좋습니다.
 faqs:
   - question: "임신 중에 X-ray를 찍어도 되나요?"
-    answer: "납 앞치마와 갑상선 보호대를 착용하면 안전한 것으로 안내됩니다. 치과 촬영은 범위가 좁고 선량이 적어요. 다만 꼭 필요한 경우에만 찍고, 임신 사실을 미리 알려 주세요."
+    answer: "치과 X-ray는 선량이 적어서 임신 중에도 필요하면 찍어요. 미국치과의사협회는 납 앞치마·갑상선 보호대를 더 이상 권하지 않아요. 국내 안내는 다를 수 있어요. 다만 꼭 필요한 경우에만 찍고, 임신 사실을 미리 알려 주세요."
   - question: "마취를 해도 아기에게 괜찮나요?"
     answer: "치과에서 쓰는 국소마취는 표준 용량 범위에서 안전한 것으로 보고됩니다. 오히려 통증을 참는 스트레스가 더 부담이 될 수 있어요. 임신 사실과 주수를 알려 주시면 그에 맞춰 진행합니다."
   - question: "언제 가는 게 가장 좋나요?"
@@ -41,8 +41,8 @@ approach:
     en: "Local Anesthesia"
     detail: "통상 용량은 안전해요. 참고 치료하는 스트레스가 더 해로워요."
   - when: "방사선이 필요할 때"
-    name: "납방어 하 촬영"
-    en: "Shielded Radiography"
+    name: "필요할 때 촬영"
+    en: "Radiography"
     detail: "치과 방사선량은 매우 낮고 복부와 떨어져 있어요. 필요하면 찍어요."
   - when: "약을 써야 할 때"
     name: "안전한 약제 선택"
@@ -51,7 +51,7 @@ approach:
 sources:
   - "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan"
   - "https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy"
-updated: "2026-08-16"
+updated: "2026-11-29"
 relatedTerms:
   - local-anesthesia
   - scaling

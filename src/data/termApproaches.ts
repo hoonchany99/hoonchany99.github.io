@@ -2359,8 +2359,8 @@ export const termApproaches: Record<string, TermApproach[]> = {
     },
     {
       when: '방사선이 필요할 때',
-      name: '납방어 하 촬영',
-      en: 'Shielded Radiography',
+      name: '필요할 때 촬영',
+      en: 'Radiography',
       detail: '치과 방사선량은 매우 낮고 복부와 떨어져 있습니다. 필요하면 찍습니다.',
     },
     {
@@ -2585,7 +2585,7 @@ export const termApproaches: Record<string, TermApproach[]> = {
       when: '앞니 사이가 벌어진 채 유지될 때 (상순소대)',
       name: '상순 소대 절제술',
       en: 'Labial Frenectomy',
-      detail: '소대를 정리한 뒤 교정으로 모읍니다. 순서가 반대면 다시 벌어집니다.',
+      detail: '보통은 영구 송곳니가 난 뒤, 교정으로 틈을 닫은 다음이나 교정과 함께 합니다. 상태에 따라 다릅니다.',
     },
     {
       when: '소대가 잇몸을 당겨 내려가게 할 때',

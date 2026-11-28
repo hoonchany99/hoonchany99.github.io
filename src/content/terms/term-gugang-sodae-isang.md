@@ -35,7 +35,7 @@ approach:
   - when: "앞니 사이가 벌어진 채 유지될 때 (상순소대)"
     name: "상순 소대 절제술"
     en: "Labial Frenectomy"
-    detail: "소대를 정리한 뒤 교정으로 모아요. 순서가 반대면 다시 벌어져요."
+    detail: "보통은 영구 송곳니가 난 뒤, 교정으로 틈을 닫은 다음이나 교정과 함께 해요. 상태에 따라 달라요."
   - when: "소대가 잇몸을 당겨 내려가게 할 때"
     name: "소대 절제 + 치은 이식"
     en: "Frenectomy with Graft"
@@ -48,7 +48,7 @@ approach:
 sources:
   - "https://www.aapd.org/research/oral-health-policies--recommendations/"
   - "https://www.ncbi.nlm.nih.gov/books/NBK559294/"
-updated: "2026-08-16"
+updated: "2026-11-29"
 relatedTerms:
   - local-anesthesia
   - chieun

@@ -53,6 +53,7 @@ relatedTerms:
   - chijogol-bojonsul
   - sinus-lift
   - chijogol-heubsu
+  - chijogol-bunrisul
 relatedPosts:
   []
 ---

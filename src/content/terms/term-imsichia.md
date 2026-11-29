@@ -35,6 +35,7 @@ relatedTerms:
   - chia-gujo
   - chia-gyunyeol-jeunghugun
   - chia-jaesigsul
+  - chigwayong-simenteu
 relatedPosts:
   []
 ---

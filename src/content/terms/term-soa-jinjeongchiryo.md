@@ -36,6 +36,7 @@ relatedTerms:
   - imsin-jung-chigwachiryo
   - noin-chigwa-jinjeong
   - nitrous-oxide
+  - chigwa-gongpojeung
 relatedPosts:
   []
 ---

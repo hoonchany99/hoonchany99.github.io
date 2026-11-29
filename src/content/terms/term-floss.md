@@ -49,6 +49,8 @@ relatedTerms:
   - chissol-seontaeg
   - gingivitis
   - calculus
+  - chieunyeolgu
+  - chigan-yudu
 relatedPosts:
   []
 ---

@@ -41,6 +41,7 @@ relatedTerms:
   - chiju-nongyang
   - chiju-seupeulrinteu
   - dental-checkup
+  - chiju-sopasul
 relatedPosts:
   []
 ---

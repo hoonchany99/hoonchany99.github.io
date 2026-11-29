@@ -34,6 +34,8 @@ relatedTerms:
   - chisu
   - root-canal
   - apicoectomy
+  - chigeundan-byeongso
+  - chigeundan-yugajong
 relatedPosts:
   - slug: root-canal-treatment-before
     title: "신경치료 전에 꼭 해야 할 검사, 이것이 성공률을 좌우합니다"

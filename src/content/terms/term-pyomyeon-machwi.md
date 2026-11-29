@@ -35,6 +35,7 @@ relatedTerms:
   - local-anesthesia
   - cavity
   - root-canal
+  - chigwa-gongpojeung
 relatedPosts:
   []
 ---

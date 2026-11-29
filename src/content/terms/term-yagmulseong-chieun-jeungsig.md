@@ -50,6 +50,8 @@ relatedTerms:
   - chissoljil
   - bagriseong-chieunyeom
   - geubseong-goesaseong-gweyangseong-chieunyeom
+  - chieun-bidae
+  - chieun-jeoljesul
 relatedPosts:
   []
 ---

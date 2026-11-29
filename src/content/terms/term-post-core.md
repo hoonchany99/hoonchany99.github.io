@@ -65,6 +65,7 @@ relatedTerms:
   - root-canal-re
   - chigeun-pajeol
   - tooth-fracture
+  - chigeun-cheongong
 relatedPosts:
   []
 ---

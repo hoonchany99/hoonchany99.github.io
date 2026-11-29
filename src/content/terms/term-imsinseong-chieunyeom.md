@@ -49,6 +49,8 @@ relatedTerms:
   - bagriseong-chieunyeom
   - geubseong-goesaseong-gweyangseong-chieunyeom
   - gingivitis
+  - chieun-bidae
+  - chieun-chulhyeol
 relatedPosts:
   []
 ---

@@ -66,8 +66,7 @@ sources:
   - url: "https://www.nhs.uk/conditions/wisdom-tooth-removal/"
     title: "영국 국민보건서비스(NHS): 사랑니를 빼는 이유(잇몸 감염 포함), 문제없으면 그대로 두고 관찰"
 askCards: [{"question":"이 사랑니는 계속 두고 볼 수 있나요, 빼는 게 좋은가요?","explanation":"문제가 계속될 때 잇몸 덮개 제거 수술이나 사랑니 발치를 하고, 영국 기준으로는 문제가 없으면 그대로 두고 검진에서 지켜봐요.","sourceLabel":"클리블랜드 클리닉: 치관주위염 치료 선택","sourceUrl":"https://my.clevelandclinic.org/health/diseases/24142-pericoronitis","citeAfter":1},{"question":"지금 염증은 약과 세척으로 가라앉힐 수 있는 단계인가요?","explanation":"전문 세척, 항생제, 클로르헥시딘 가글로 치료하고, 치료하면 보통 1~2주 안에 좋아져요.","sourceLabel":"클리블랜드 클리닉: 치료 방법과 회복 기간","sourceUrl":"https://my.clevelandclinic.org/health/diseases/24142-pericoronitis","citeAfter":1},{"question":"어떤 증상이 생기면 바로 연락해야 하나요?","explanation":"열, 삼키기 어려움, 얼굴 부기가 있으면 바로 치과 진료를 받으세요.","sourceLabel":"클리블랜드 클리닉: 바로 진료가 필요한 신호","sourceUrl":"https://my.clevelandclinic.org/health/diseases/24142-pericoronitis","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - wisdom-tooth
   - impacted-tooth

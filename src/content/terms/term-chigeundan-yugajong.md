@@ -6,7 +6,7 @@ en: "Periapical Granuloma"
 tier: B
 aliases:
   - "치근단 육아종"
-definition: "치근단 육아종은 뿌리 끝 염증에 반응해 생긴 조직 덩어리예요. 낭종보다 흔하고 대개 신경치료로 좋아집니다."
+definition: "치근단 육아종은 뿌리 끝 염증에 반응해 생긴 조직 덩어리예요. 낭종보다 흔하고 신경치료로 좋아질 수 있어요."
 detail: |
   ## 치근단 육아종은 무엇인가요
   뿌리 끝으로 세균이 나오면 몸이 방어 반응을 합니다. 뿌리 끝 구멍을 지나 번진 감염은 [치근단염](/terms/apical-periodontitis/)이나 고름 주머니로 이어질 수 있어요. [근거](https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis "MSD 매뉴얼 전문가판: 치수염의 감염 합병증과 뿌리 끝으로의 확산") 염증 세포가 모이고 혈관이 자라 들어오며 조직 덩어리를 만들어요. 이게 육아종입니다. 뼈가 녹은 자리를 이 조직이 채우고 있는 형태입니다.
@@ -53,7 +53,7 @@ sources:
     title: "클리블랜드 클리닉: 신경치료 과정과 회복"
 compare: {"title":"헷갈리는 말과 차이","columns":["치근단 육아종","치근단 낭종"],"rows":[{"label":"X-ray 모습","cells":["뿌리 끝이 어둡게 보여요","비슷하게 보여서 사진만으로는 가르기 어려워요"]},{"label":"뽑은 치아 연구에서","cells":["가장 많았어요","육아종보다 적었어요"]},{"label":"신경치료 반응","cells":["원인을 없애면 가라앉는 경우가 많아요","형태에 따라 잘 낫지 않는 것도 있다고 보고돼요"]}]}
 askCards: [{"question":"X-ray에 보이는 것이 육아종인지 낭종인지 지금 알 수 있나요?","explanation":"X-ray만으로는 치근단 낭종과 육아종을 정확히 가르기 어려워요.","sourceLabel":"학술 연구(J Dent Res Dent Clin Dent Prospects): X-ray 감별의 한계","sourceUrl":"https://europepmc.org/article/PMC/PMC3532737","citeAfter":1},{"question":"치료 뒤 X-ray는 언제 다시 찍고, 무엇을 보고 나았다고 판단하나요?","explanation":"신경치료 뒤 잘 낫고 있는지는 증상이 가라앉는지와, 몇 달에 걸쳐 X-ray의 어두운 부분이 뼈로 채워지는지로 확인해요.","sourceLabel":"MSD 매뉴얼 전문가판: 신경치료 뒤 치유 확인","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis","citeAfter":1},{"question":"낫지 않는다면 다음에는 어떤 치료를 검토하나요?","explanation":"감염이 신경치료 뒤에도 남거나 다시 생기면 치근단절제술이 필요할 수 있어요.","sourceLabel":"UT 헬스 샌안토니오 치과: 치근단절제술이 필요한 경우","sourceUrl":"https://uthscsa.edu/utdentistry/services/apicoectomy","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chigeundan-nangjong
   - chigeundan-byeongso

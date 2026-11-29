@@ -37,8 +37,7 @@ sources:
   - "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 다245-1 치과 CT(콘빔) 급여 조건"
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-23"
 relatedTerms:
   - cavity
   - root-canal

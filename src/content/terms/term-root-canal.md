@@ -72,8 +72,7 @@ sources:
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 차11·차19-1 등 근관치료 급여 기준"
 askCards: [{"question":"이 치아를 발치하지 않고 신경치료로 살릴 수 있는지, 살리기 어려운 이유가 있는지 알려 주실 수 있나요?","explanation":"심하게 부서졌거나 잇몸 아래에서 부러졌거나 뼈 지지가 부족한 치아는 살리기 어려울 수 있고, 살릴 수 있는지는 근관치료 전문의가 평가해요.","sourceLabel":"미국근관치료학회(AAE): 살릴 수 있는 치아의 기준","sourceUrl":"https://www.aae.org/patients/root-canal-treatment/myths-root-canals/","citeAfter":1},{"question":"치료 뒤 크라운은 꼭 해야 하고, 언제까지 마쳐야 하나요?","explanation":"뒤쪽 치아는 파절을 막으려고 크라운이 필요한 경우가 많고, 앞니는 남은 치아 구조에 따라 다르며, 영구 수복물을 제때 하는 것이 중요해요.","sourceLabel":"미국근관치료학회(AAE): 신경치료 뒤 수복물","sourceUrl":"https://www.aae.org/patients/root-canal-treatment/myths-root-canals/","citeAfter":1},{"question":"치료 중 마취와 치료 뒤 통증은 어느 정도로 예상해야 하나요?","explanation":"치아를 충분히 마취하면 아픔 대신 압력이나 움직임만 느끼고, 치료 뒤 며칠간 가벼운 민감함이 있을 수 있어요.","sourceLabel":"미국근관치료학회(AAE): 신경치료 중·후 통증","sourceUrl":"https://www.aae.org/patients/root-canal-treatment/myths-root-canals/","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - root-canal-re
   - apical-periodontitis

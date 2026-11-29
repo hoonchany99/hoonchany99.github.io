@@ -55,8 +55,7 @@ sources:
     title: "영국 국민보건서비스(NHS): 미백 지속 기간·시림·미백 제외 대상"
 compare: {"title":"헷갈리는 말과 차이","columns":["치아미백","스케일링"],"rows":[{"label":"무엇을 하나","cells":["과산화수소·과산화요소로 치아 착색을 분해해 색을 밝혀요","플라그·치석·겉 착색을 없애요"]},{"label":"잘 맞는 색","cells":["나이나 음식으로 누래진 치아에 잘 맞아요. 갈색·회색은 덜 맞을 수 있어요","겉에 붙은 착색이 줄면 색이 나아 보일 수 있어요"]},{"label":"얼마나 자주","cells":["영구적이지 않아요","연 2회 정도 받으라고 안내해요"]}]}
 askCards: [{"question":"제 치아 색은 미백이 잘 되는 색인가요?","explanation":"노란 치아는 반응이 좋고 갈색은 덜, 회색은 미백이 안 될 수도 있어요. 그래서 색의 원인을 먼저 확인하는 게 기준이에요.","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 노란색·갈색·회색 치아의 미백 반응","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/teeth-whitening","citeAfter":1},{"question":"충치나 잇몸 문제가 있는지 먼저 봐 주실 수 있나요?","explanation":"충치나 잇몸병을 먼저 해결한 뒤 미백하는 것이 더 나아요.","sourceLabel":"클리블랜드 클리닉: 충치·잇몸병은 미백 전에 먼저 해결","sourceUrl":"https://health.clevelandclinic.org/how-to-whiten-teeth","citeAfter":1},{"question":"크라운이나 라미네이트가 있는 부위는 색이 어떻게 되나요?","explanation":"미백제가 크라운·베니어·충전물에는 작용하지 않아요. 그래서 앞니에 인공 치아가 있다면 색 차이를 미리 물어보세요.","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 크라운·베니어·충전물에는 미백이 작용하지 않음","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/teeth-whitening","citeAfter":1},{"question":"시림이 생기면 어떻게 하나요?","explanation":"미백 뒤 시림은 대부분 일시적이고, 시림이 생기면 치료를 미룰 수 있어요.","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 미백 시림은 대부분 일시적","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/teeth-whitening","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - scaling
   - chia-chagsaeg

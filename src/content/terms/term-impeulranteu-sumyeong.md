@@ -45,8 +45,7 @@ sources:
   - "https://link.springer.com/article/10.1186/s12903-022-02493-8"
   - "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.24-0154"
 askCards: [{"question":"정기 검진은 얼마나 자주 받아야 하고, 집에서는 무엇을 챙기면 되나요?","explanation":"장기적으로 치과나 치위생사 검진을 3~6개월마다 받으세요. 임플란트도 자연치처럼 매일 청결하게 관리해야 해요.","sourceLabel":"케임브리지대학병원(NHS): 3~6개월마다 정기 검진","sourceUrl":"https://www.cuh.nhs.uk/patient-information/dental-implants-in-restorative-dentistry/","citeAfter":1},{"question":"잇몸병 병력, 흡연, 당뇨가 제 임플란트에 어떤 영향을 줄 수 있나요?","explanation":"잇몸병을 앓은 적이 있거나 흡연, 당뇨가 있으면 임플란트 주위 질환의 위험 요인이 돼요.","sourceLabel":"미국치주과학회(AAP): 임플란트 주위 질환 위험 요인","sourceUrl":"https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/peri-implant-diseases/","citeAfter":1},{"question":"위에 얹은 보철물이나 나사가 닳으면 어떻게 손보나요?","explanation":"고정 나사나 클립이 닳거나 부서질 수 있고, 크라운·브릿지·틀니가 시간이 지나며 손볼 일이 생길 수 있어요.","sourceLabel":"케임브리지대학병원(NHS): 보철 마모와 나사","sourceUrl":"https://www.cuh.nhs.uk/patient-information/dental-implants-in-restorative-dentistry/","citeAfter":1},{"question":"잇몸이 붉거나 피가 나면 언제 치과에 와야 하나요?","explanation":"임플란트 둘레 잇몸이 붉거나 아프고 칫솔질 때 피가 나는 것을 증상으로 들고, 점막염은 일찍 발견하면 되돌릴 수 있어요.","sourceLabel":"미국치주과학회(AAP): 주위 점막염 증상과 조기 발견","sourceUrl":"https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/peri-implant-diseases/","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - implant
   - peri-implantitis

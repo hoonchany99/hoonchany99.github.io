@@ -39,8 +39,7 @@ sources:
   - url: "https://www.cuh.nhs.uk/patient-information/dental-implants-in-restorative-dentistry/"
     title: "케임브리지대학병원(NHS): 임플란트 치유 3~6개월·뼈이식 4개월 추가·흡연·이갈이·주위염·정기 검진"
 askCards: [{"question":"제 뼈 상태에서는 골유착까지 대략 얼마나 걸리고, 뼈이식이 필요한가요?","explanation":"임플란트가 턱뼈 속에서 붙는 데 약 3~6개월이 걸리고, 뼈이식이 필요하면 최소 4개월이 더 들어요.","sourceLabel":"케임브리지대학병원(NHS): 치유 기간과 뼈이식","sourceUrl":"https://www.cuh.nhs.uk/patient-information/dental-implants-in-restorative-dentistry/","citeAfter":1},{"question":"흡연이나 이갈이가 있는데 골유착에 영향이 있을까요?","explanation":"흡연자의 실패율이 훨씬 높고, 이갈이는 임플란트에 과한 힘을 줘서 성공률을 낮출 수 있어요.","sourceLabel":"케임브리지대학병원(NHS): 흡연·이갈이와 임플란트 결과","sourceUrl":"https://www.cuh.nhs.uk/patient-information/dental-implants-in-restorative-dentistry/","citeAfter":1},{"question":"골유착이 끝난 뒤에는 검진을 얼마나 자주 받아야 하나요?","explanation":"꼼꼼한 매일 청소와 함께 3~6개월마다 치과나 치위생사 검진을 받으세요.","sourceLabel":"케임브리지대학병원(NHS): 임플란트 정기 검진","sourceUrl":"https://www.cuh.nhs.uk/patient-information/dental-implants-in-restorative-dentistry/","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-28"
 relatedTerms:
   - implant
   - immediate-implant

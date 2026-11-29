@@ -6,7 +6,7 @@ en: "Ridge Splitting"
 tier: B
 aliases:
   - "치조골 분리술"
-definition: "치조골 분리술은 좁아진 잇몸뼈를 세로로 갈라 벌려서 임플란트를 심을 공간을 만드는 술식이에요. 뼈이식보다 회복이 빠른 경우가 있습니다."
+definition: "치조골 분리술은 좁아진 잇몸뼈를 세로로 갈라 벌려서 임플란트를 심을 공간을 만드는 술식이에요. 뼈이식보다 치료 기간이 짧아지는 것이 장점으로 꼽히지만, 어느 쪽이 나은지는 확실하지 않아요."
 detail: |
   ## 어떤 때 고려하나요
   치아를 오래 비워 두면 뼈가 줄어들 수 있습니다. [근거](https://www.msdmanuals.com/professional/dental-disorders/approach-to-the-dental-patient/dental-anatomy-and-development "MSD 매뉴얼: 발치 뒤 자극이 끊겨 치조제가 위축") 높이는 충분한데 두께가 얇아 [임플란트](/terms/implant/)를 심기 어려운 상태가 돼요. 이때 선택지 중 하나가 뼈를 갈라 벌리는 방법입니다. 치조제 분리술(릿지 스플릿)이라고 불러요. [근거](https://europepmc.org/article/PMC/PMC10662563 "BMC Oral Health: 치조제 분리술은 겉의 단단한 뼈를 갈라 치조제를 넓혀 임플란트를 넣는 수술")
@@ -55,7 +55,7 @@ sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/implants"
     title: "미국치과의사협회(ADA): 임플란트 자료(원래 출처)"
 askCards: [{"question":"제 뼈 폭과 구조로 분리술이 가능한가요? 어떤 검사로 판단하나요?","explanation":"뼈를 갈라 벌리려면 뼈의 길이와 폭이 어느 정도 있어야 해서 모든 경우에 하지는 않아요.","sourceLabel":"케임브리지대학병원(NHS): 뼈 확장술의 조건","sourceUrl":"https://www.cuh.nhs.uk/patient-information/bone-grafting-for-dental-implants/","citeAfter":1},{"question":"분리술 말고 다른 방법은 무엇이 있고, 각각 기간은 어떻게 다른가요?","explanation":"뼈를 늘리는 방법에는 골유도재생술, 블록 뼈이식, 뼈 확장술 등이 있어요. 필요한 이식량과 부위의 모양, 환자의 선호에 따라 고릅니다.","sourceLabel":"케임브리지대학병원(NHS): 뼈이식 방법의 선택","sourceUrl":"https://www.cuh.nhs.uk/patient-information/bone-grafting-for-dental-implants/","citeAfter":2},{"question":"수술 중이나 뒤에 생길 수 있는 문제는 무엇이고, 그때는 계획이 어떻게 바뀌나요?","explanation":"연구에서는 바깥쪽 뼈판 골절이 가장 흔한 문제로 꼽혔고, 수술 뒤 뼈 흡수도 보고됐어요.","sourceLabel":"체계적 문헌고찰(2015): 치조제 분리술 합병증","sourceUrl":"https://europepmc.org/article/MED/26009911","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chijogol
   - bone-graft

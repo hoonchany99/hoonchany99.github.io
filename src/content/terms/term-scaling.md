@@ -55,8 +55,7 @@ sources:
   - url: "https://www.nhis.or.kr/static/alim/paper/oldpaper/202209/sub/06.html"
     title: "국민건강보험공단 건강보험 웹진(2022년 9월호): 스케일링 본인부담률"
 askCards: [{"question":"올해 보험 스케일링이 가능한지, 이미 받았는지 확인할 수 있을까요?","explanation":"한국에서는 2024년 기준으로 만 19세 이상이 1월 1일부터 12월 31일 사이 1회 건강보험 적용을 받고, 연 1회를 넘으면 비급여예요.","sourceLabel":"국민건강보험공단 소식지: 스케일링 건강보험 적용 기준","sourceUrl":"https://www.nhis.or.kr/static/alim/paper/oldpaper/202404/sub/section1_5.html","citeAfter":1},{"question":"제 잇몸 상태에는 몇 개월마다 받는 게 맞나요?","explanation":"미국 기준으로는 대부분의 치과가 6개월마다 청소를 권하고, 잇몸병이 있거나 위험 요인이 있으면 더 자주 받기도 해요.","sourceLabel":"클리블랜드 클리닉: 치아 청소 권장 간격","sourceUrl":"https://my.clevelandclinic.org/health/treatments/11187-dental-check-up","citeAfter":1},{"question":"잇몸 주머니가 깊다면 스케일링으로 충분한가요, 치근활택술이 필요한가요?","explanation":"잇몸병이 초기라면 전문가 청소로 충분하고, 주머니가 너무 깊으면 치근활택술이 필요할 수 있어요.","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 스케일링과 치근활택술","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/scaling-and-root-planing","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - seukeilring-geongangboheom
   - scaling-root-planing

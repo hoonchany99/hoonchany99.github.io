@@ -48,8 +48,7 @@ sources:
   - url: "https://www.nhs.uk/conditions/gum-disease/"
     title: "영국 국민보건서비스(NHS) 잇몸병: 심한 잇몸병의 깊은 청소"
 askCards: [{"question":"제 잇몸 주머니는 얼마나 깊고, 일반 스케일링으로는 충분하지 않은 이유가 있나요?","explanation":"잇몸병이 초기여서 잇몸 아래 구조가 상하지 않았다면 보통 전문가 청소로 충분하고, 주머니가 깊어졌을 때 치근활택술이 필요할 수 있어요.","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 치근활택술이 필요한 경우","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/scaling-and-root-planing","citeAfter":1},{"question":"마취는 어떻게 하고, 몇 번에 나눠서 진행하나요?","explanation":"국소마취로 잇몸을 무디게 한 뒤 1~2시간 정도 걸리고, 한 번에 끝내거나 입 안 절반씩 두 번에 나누기도 해요.","sourceLabel":"클리블랜드 클리닉: 치근활택술의 마취와 진행","sourceUrl":"https://my.clevelandclinic.org/health/treatments/23983-tooth-scaling-and-root-planing","citeAfter":1},{"question":"치료 뒤 잇몸 상태는 언제 다시 확인하나요?","explanation":"치료 뒤 다시 방문해 회복 상태와 주머니 깊이를 확인하고, 더 깊어졌다면 추가 치료가 필요할 수 있어요.","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 치료 후 재확인","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/scaling-and-root-planing","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - periodontitis
   - periodontal-pocket

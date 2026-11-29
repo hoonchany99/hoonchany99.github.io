@@ -38,8 +38,7 @@ sources:
     title: "보건복지부 보도자료(2026년 9월 8일 「건강보험 보장 수준 높아진다」, 제15차 건강보험정책심의위원회 결과)"
   - url: "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156780681"
     title: "정책브리핑(2026년 9월 건강보험정책심의위원회 결과 브리핑): 임플란트 지원 확대 발표"
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-23"
 relatedTerms:
   - geongangboheom-jeogyong-teulni
   - immediate-implant

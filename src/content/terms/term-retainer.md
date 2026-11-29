@@ -54,8 +54,7 @@ sources:
     title: "하버드 헬스: 유지장치 종류와 착용 기간"
 compare: {"title":"헷갈리는 말과 차이","columns":["고정형 유지장치","탈착형 유지장치"],"rows":[{"label":"모양","cells":["앞니 안쪽에 와이어를 붙여요","철사와 아크릴로 만든 호울리형, 또는 치아 위에 씌우는 투명 플라스틱형이에요"]},{"label":"빼고 끼우나","cells":["치과에서 떼기 전까지 그대로 있어요","빼서 닦고 케이스에 보관해요"]},{"label":"관리","cells":["청소가 더 어려울 수 있어요. 치실을 와이어 주변에 써요","항균 비누와 물로 닦아요"]}]}
 askCards: [{"question":"고정형과 탈착형 중 제 경우에 맞는 것은 어느 쪽이고, 이유는 무엇인가요?","explanation":"고정형이 청소가 어려울 수 있어 충치 위험이 높은 분께는 맞지 않을 수 있어요.","sourceLabel":"하버드 헬스: 유지장치 종류별 특징","sourceUrl":"https://www.harvardhealth.org/dental-health/want-to-prevent-shifting-teeth-maybe-you-need-retainers","citeAfter":1},{"question":"처음에는 얼마나 자주 끼고, 언제부터 밤에만 끼면 되나요?","explanation":"처음 최소 4~6개월은 낮과 밤에 착용하고 이후 밤에 착용해요. 처음 1년은 하루 22시간이라는 기준도 있어요.","sourceLabel":"클리블랜드 클리닉: 유지장치 착용 일정","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10899-teeth-retainer","citeAfter":1},{"question":"유지장치를 잃어버리거나 깨뜨리면 어떻게 해야 하나요?","explanation":"분실·파손 때 바로 치과나 교정과를 찾으세요. 지체할수록 치아가 움직여 다시 맞추기 어려워져요.","sourceLabel":"클리블랜드 클리닉: 유지장치 분실·파손","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10899-teeth-retainer","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - orthodontics
   - invisalign

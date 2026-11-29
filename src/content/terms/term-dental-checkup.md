@@ -57,8 +57,7 @@ sources:
   - url: "https://www.nhis.or.kr/static/alim/paper/oldpaper/202209/sub/06.html"
     title: "국민건강보험공단 건강보험 웹진(2022년 9월호): 스케일링 본인부담률"
 askCards: [{"question":"제 입 상태라면 다음 검진은 언제가 좋을까요?","explanation":"영국 기준으로는 성인의 검진 간격이 3개월에서 2년까지이고, 치아와 잇몸 상태와 앞으로의 위험에 따라 정해요.","sourceLabel":"영국 국민보건서비스(NHS): 성인 검진 간격","sourceUrl":"https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-check-ups/","citeAfter":1},{"question":"오늘 검진에서 X-ray를 찍는 이유가 무엇인가요?","explanation":"충치를 눈으로 살피고 탐침으로 확인하는 것과 함께 방사선 사진 촬영이 진단에 필수적이에요.","sourceLabel":"서울아산병원: 충치 진단 방법","sourceUrl":"https://amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=32462","citeAfter":1},{"question":"올해 건강보험 스케일링을 이미 받았는지 확인할 수 있을까요?","explanation":"한국 기준으로는 만 19세 이상 스케일링을 연 1회 건강보험으로 적용하고, 받은 횟수는 치과나 공단 지사, 홈페이지, 모바일 앱에서 확인할 수 있어요.","sourceLabel":"국민건강보험공단: 스케일링 적용 횟수와 확인 방법","sourceUrl":"https://www.nhis.or.kr/static/alim/paper/oldpaper/202404/sub/section1_5.html","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - scaling
   - panorama

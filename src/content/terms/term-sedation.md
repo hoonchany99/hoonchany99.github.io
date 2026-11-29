@@ -47,8 +47,7 @@ sources:
   - url: "https://guysandstthomas.nhs.uk/health-information/inhalation-sedation-dental-treatment"
     title: "영국 가이즈앤세인트토머스 병원(NHS) 흡입 진정: 식사, 치료 뒤 주의, 감기·임신 알리기"
 askCards: [{"question":"저는 웃음가스를 쓸 수 있는 상태인가요? 코막힘·귀·눈·임신은 어떻게 확인하나요?","explanation":"만성폐쇄성폐질환, 코로 숨 쉬기 어려운 상태, 최근 중이염, 녹내장, 임신 첫 3개월에는 웃음가스를 쓰지 않을 수 있어요.","sourceLabel":"미국소아치과학회(AAPD) 아산화질소 지침: 금기","sourceUrl":"https://www.aapd.org/globalassets/media/policies_guidelines/bp_useofnitrous26.pdf","citeAfter":1},{"question":"제게 맞는 진정 방법은 무엇이고, 전신마취와는 무엇이 다른가요?","explanation":"진정은 졸리고 편안해지는 상태이고, 전신마취는 의식이 없어지며 위험이 더 커요.","sourceLabel":"영국 가이즈앤세인트토머스 병원(NHS): 진정 방법과 전신마취","sourceUrl":"https://guysandstthomas.nhs.uk/health-information/sedation-options-dental-treatment","citeAfter":1},{"question":"치료 전 식사와 치료 뒤 운전·귀가는 어떻게 하나요?","explanation":"웃음가스는 금식이 필요 없고 가벼운 식사를 권하며, 치료 뒤 2시간은 운전과 중요한 결정을 피하세요.","sourceLabel":"영국 가이즈앤세인트토머스 병원(NHS) 흡입 진정 안내","sourceUrl":"https://guysandstthomas.nhs.uk/health-information/inhalation-sedation-dental-treatment","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - nitrous-oxide
   - local-anesthesia

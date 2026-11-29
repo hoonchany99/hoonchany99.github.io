@@ -32,8 +32,7 @@ sources:
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 차23-1: 스케일링 19세 이상 연(매년 1월~12월) 1회 요양급여"
   - url: "https://www.nhis.or.kr/static/alim/paper/oldpaper/202209/sub/06.html"
     title: "국민건강보험공단 건강보험 웹진(2022년 9월호): 스케일링 본인부담률 30%"
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-23"
 relatedTerms:
   - geongangboheom-jeogyong-teulni
   - impeulranteu-geongangboheom

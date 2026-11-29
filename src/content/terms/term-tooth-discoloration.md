@@ -74,8 +74,7 @@ sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/whitening"
     title: "미국치과의사협회(ADA) 미백: 겉 착색과 속 착색, 기계적·화학적 제거"
 askCards: [{"question":"제 변색은 겉(표면) 착색인가요, 속(내부) 변색인가요?","explanation":"겉 착색은 법랑질 표면에 쌓이고 속 착색은 법랑질·상아질 안에서 생겨서, 제거 방법이 달라요.","sourceLabel":"미국치과의사협회(ADA) 미백: 겉 착색과 속 착색","sourceUrl":"https://www.ada.org/resources/ada-library/oral-health-topics/whitening","citeAfter":1},{"question":"한 치아만 어두워졌는데 신경이나 충치 문제는 없나요?","explanation":"한 치아만 변색되면 충치나 외상이 원인인 경우가 많고, 회색이면 신경이 죽었을 수 있어요.","sourceLabel":"클리블랜드 클리닉 치아 변색: 한 치아 변색","sourceUrl":"https://my.clevelandclinic.org/health/diseases/10958-tooth-discoloration","citeAfter":1},{"question":"제 변색에는 어떤 치료가 맞고, 미백만으로 충분한가요?","explanation":"변색의 범위와 환자의 목표가 치료를 정하고, 가벼운 경우는 덜 깎는 처치로, 복잡한 경우는 덮는 치료까지 달라질 수 있어요.","sourceLabel":"미국치과의사협회(ADA 뉴스) 한 치아 변색 관리","sourceUrl":"https://adanews.ada.org/huddles/how-to-manage-single-tooth-discoloration/","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - whitening
   - chia-chagsaeg

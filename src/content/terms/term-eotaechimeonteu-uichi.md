@@ -33,8 +33,7 @@ sources:
     title: "국민건강보험공단 틀니 요양급여 안내: 만 65세 이상 틀니·특수 부분틀니 제외"
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 찬3 부분틀니: 연결유지장치는 클라스프 유지형에 한함"
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-23"
 relatedTerms:
   - hilring-eobeoteumeonteu
   - impeulranteu-eobeoteumeonteu

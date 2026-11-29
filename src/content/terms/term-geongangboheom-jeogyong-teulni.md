@@ -34,8 +34,7 @@ sources:
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 찬1~찬5 틀니: 적용 범위, 클라스프형 금속상 부분틀니, 1악당 7년 이내 1회"
   - url: "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=159609977&bylClsCd=110201"
     title: "국민건강보험법 시행령 별표 2(본인부담률, 2025년 12월 23일 개정): 임플란트·틀니 100분의 30"
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-23"
 relatedTerms:
   - impeulranteu-geongangboheom
   - seukeilring-geongangboheom

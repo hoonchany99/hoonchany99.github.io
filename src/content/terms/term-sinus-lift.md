@@ -48,8 +48,7 @@ sources:
   - url: "https://www.ucc.ie/en/media/academic/dentalschool/patientinfoleaflets/addedjuly2015/SinusLift.pdf"
     title: "아일랜드 코크 치과대학병원 상악동거상술 안내: 마취, 수술 뒤 증상"
 askCards: [{"question":"제 경우 상악동거상술이 필요한 이유는 무엇이고, 위쪽 뼈 높이는 얼마나 되나요?","explanation":"윗니 뒤쪽을 잃은 분 중에는 임플란트를 지탱할 뼈가 부족한 경우가 많고, 상악동거상술은 그 사이에 뼈를 더하는 수술이에요.","sourceLabel":"영국 케임브리지대학병원(NHS) 상악동거상술 안내","sourceUrl":"https://www.cuh.nhs.uk/patient-information/sinus-lift-procedures/","citeAfter":1},{"question":"임플란트를 같은 날 심을 수 있나요, 따로 하나요?","explanation":"남은 뼈가 있으면 같은 수술에서 임플란트를 심을 수 있고, 뼈가 거의 없는 경우는 나중에 따로 수술해요.","sourceLabel":"영국 케임브리지대학병원(NHS): 임플란트 동시 식립","sourceUrl":"https://www.cuh.nhs.uk/patient-information/sinus-lift-procedures/","citeAfter":1},{"question":"수술 위험과 수술 뒤 지켜야 할 것은 무엇인가요?","explanation":"주된 위험이 상악동 막이 뚫리거나 찢어지는 것이에요. 수술 뒤에는 2주간 코를 풀지 않으라고 안내해요.","sourceLabel":"영국 케임브리지대학병원(NHS): 위험과 수술 뒤 지침","sourceUrl":"https://www.cuh.nhs.uk/patient-information/sinus-lift-procedures/","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - implant
   - bone-graft

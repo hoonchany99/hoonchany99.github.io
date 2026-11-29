@@ -54,8 +54,7 @@ sources:
   - url: "https://eprints.whiterose.ac.uk/161684/1/IADT%20guidelines%20-%20Fractures%20and%20luxations.pdf"
     title: "국제치외상학회(IADT) 치아 파절·탈구 지침: 외상 치아 스플린트의 종류와 기간"
 askCards: [{"question":"제 증상에는 어떤 스플린트가 맞고, 언제 착용해야 하나요?","explanation":"나이트가드가 이갈이·이악물기로부터 치아를 보호하는 장치이고 대부분 밤에 착용해요.","sourceLabel":"클리블랜드 클리닉 마우스가드: 목적과 착용","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10910-mouthguards","citeAfter":1},{"question":"기성품이 아니라 맞춤 제작을 권하는 이유가 있나요?","explanation":"맞춤 장치가 더 편하고 보호가 낫지만 비용이 더 들고, 기성품은 저렴한 대신 효과가 떨어져요.","sourceLabel":"클리블랜드 클리닉 마우스가드: 맞춤과 기성품","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10910-mouthguards","citeAfter":1},{"question":"턱관절 통증이 있는데, 스플린트로 좋아진다는 근거가 있나요?","explanation":"2024년 코크란 리뷰는 스플린트가 씹을 때 근육 통증을 줄일 수 있지만 근거 확신도가 매우 낮고, 그 밖의 효과는 근거가 부족하다고 정리했어요.","sourceLabel":"코크란 리뷰(2024): 턱관절 장애의 교합 중재","sourceUrl":"https://www.cochrane.org/evidence/CD012850_occlusal-interventions-managing-temporomandibular-disorders","citeAfter":1}]
-updated: "2026-08-16"
-reviewed: "2026-11-23"
+updated: "2026-11-24"
 relatedTerms:
   - bruxism
   - tmd

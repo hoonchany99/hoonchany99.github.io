@@ -44,6 +44,7 @@ relatedTerms:
   - root-canal
   - implant
   - wisdom-tooth
+  - chigeundan-bangsaseon
 relatedPosts:
   []
 ---

@@ -54,6 +54,7 @@ relatedTerms:
   - fluoride
   - chiyag
   - cavity
+  - chigeun-pigaesul
 relatedPosts:
   []
 ---

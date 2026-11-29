@@ -36,6 +36,7 @@ relatedTerms:
   - chisu-byeonseong
   - chisu-goesa
   - conservative-dentistry
+  - chigwan-pajeol
 relatedPosts:
   []
 ---

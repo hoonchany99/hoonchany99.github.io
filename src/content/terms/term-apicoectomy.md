@@ -47,6 +47,7 @@ relatedTerms:
   - apical-periodontitis
   - chigeundan-byeongso
   - chigeundan-nangjong
+  - chigeundan-yugajong
 relatedPosts:
   []
 ---

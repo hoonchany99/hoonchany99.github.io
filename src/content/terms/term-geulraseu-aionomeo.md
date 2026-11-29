@@ -36,6 +36,7 @@ relatedTerms:
   - root-canal
   - implant
   - conservative-dentistry
+  - chigwayong-simenteu
 relatedPosts:
   []
 ---

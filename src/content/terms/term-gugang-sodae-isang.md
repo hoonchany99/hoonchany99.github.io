@@ -54,6 +54,7 @@ relatedTerms:
   - chieun
   - gugang-isanggamgagjeung
   - gugang-alrereugi-jeunghugun
+  - chigan-igae
 relatedPosts:
   []
 ---

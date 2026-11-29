@@ -59,6 +59,7 @@ relatedTerms:
   - periodontal-pocket
   - chigyeongbu-mamojeung
   - gwaminseong-sangajil
+  - chigwan
 relatedPosts:
   []
 ---

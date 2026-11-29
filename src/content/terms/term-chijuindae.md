@@ -35,6 +35,7 @@ relatedTerms:
   - chiju-nongyang
   - chiju-seupeulrinteu
   - chiju-sopasul
+  - chijogol
 relatedPosts:
   []
 ---

@@ -35,6 +35,7 @@ relatedTerms:
   - chiju-susul-hu-gwanri
   - gum-graft
   - impeulranteu-1cha-susul
+  - chieun-jeoljesul
 relatedPosts:
   []
 ---

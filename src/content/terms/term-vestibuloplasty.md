@@ -57,6 +57,7 @@ relatedTerms:
   - chissoljil
   - cavity
   - gum-graft
+  - chijo-jegeosul
 relatedPosts:
   []
 ---

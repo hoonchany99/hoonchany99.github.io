@@ -49,6 +49,7 @@ relatedTerms:
   - dry-socket
   - dansun-balchi
   - bogjab-balchi
+  - gugangsangagdong-gyotong
 relatedPosts:
   []
 ---

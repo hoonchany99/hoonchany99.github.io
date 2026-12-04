@@ -38,6 +38,7 @@ relatedTerms:
   - impeulranteu-geongangboheom
   - scaling
   - heubyeongwa-gugang-geongang
+  - gugga-muryo-geomjin
 relatedPosts:
   []
 ---

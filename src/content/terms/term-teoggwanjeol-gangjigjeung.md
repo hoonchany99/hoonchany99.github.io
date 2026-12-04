@@ -35,6 +35,7 @@ relatedTerms:
   - teoggwanjeol-diseukeu-byeonwi
   - teoggwanjeol-golgwanjeolyeom
   - teoggwanjeol-jagaundong
+  - gugang-jeommagha-seomyujeung
 relatedPosts:
   []
 ---

@@ -61,6 +61,7 @@ relatedTerms:
   - occlusal-adjustment
   - chiju-seupeulrinteu
   - igali-botogseu
+  - gyohab-oesang
 relatedPosts:
   []
 ---

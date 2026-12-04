@@ -36,6 +36,7 @@ relatedTerms:
   - denture
   - geongangboheom-jeogyong-teulni
   - eotaechimeonteu-uichi
+  - gugagmiranjeung
 relatedPosts:
   []
 ---

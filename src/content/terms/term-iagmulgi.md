@@ -36,6 +36,7 @@ relatedTerms:
   - implant
   - wisdom-tooth
   - bruxism
+  - gugang-diseukinejia
 relatedPosts:
   []
 ---

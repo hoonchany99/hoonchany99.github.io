@@ -48,6 +48,8 @@ relatedTerms:
   - cavity
   - root-canal
   - implant
+  - gugang-pyeonpyeongsepo-yudujong
+  - gugang-samagwi
 relatedPosts:
   []
 ---

@@ -55,6 +55,8 @@ relatedTerms:
   - hachijosingyeong
   - impeulranteu-1cha-susul
   - seolsingyeong-sonsang
+  - gugang-isanggamgagjeung
+  - gugangaganmyeon-goljeol
 relatedPosts:
   []
 ---

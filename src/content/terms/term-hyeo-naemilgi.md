@@ -36,6 +36,7 @@ relatedTerms:
   - implant
   - wisdom-tooth
   - gaebanggyohab
+  - gyojeong-jaebal
 relatedPosts:
   []
 ---

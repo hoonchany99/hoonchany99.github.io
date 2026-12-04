@@ -36,6 +36,7 @@ relatedTerms:
   - gunaeyeom
   - imsinseong-chieunyeom
   - dahyeonghongban
+  - gugang-dansunpojin
 relatedPosts:
   []
 ---

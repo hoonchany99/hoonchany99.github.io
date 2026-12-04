@@ -36,6 +36,7 @@ relatedTerms:
   - cavity
   - root-canal
   - chimsaemyeom
+  - guganggeonjojeung
 relatedPosts:
   []
 ---

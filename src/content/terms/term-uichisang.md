@@ -35,6 +35,7 @@ relatedTerms:
   - noin-uichi-jeogeung
   - uichi-anjeongje
   - cavity
+  - gugae
 relatedPosts:
   []
 ---

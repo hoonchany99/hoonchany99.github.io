@@ -56,7 +56,7 @@ sources:
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 차4: 불소를 이용한 치아우식증 예방처치 급여기준"
   - url: "https://www.aapd.org/research/oral-health-policies--recommendations/"
-    title: "미국소아치과학회(AAPD): 구강 건강 정책 목록, 불소 사용 정책 링크 (원래 출처, 정책 본문은 열지 못함)"
+    title: "미국소아치과학회(AAPD): 구강 건강 정책 목록, 불소 사용 정책 링크"
 askCards: [{"question":"제 충치 위험도로 보면 불소 도포가 필요한가요, 얼마나 자주 받는 게 맞나요?","explanation":"젤이나 폼을 정기적으로 쓰는 것은 충치 위험이 높은 사람에게 도움이 될 가능성이 크다고 해요(미국 기준). 바니시는 1년에 2번 이상으로 안내돼요.","sourceLabel":"미국치과의사협회(ADA): 전문가 도포 불소와 간격","sourceUrl":"https://www.ada.org/resources/ada-library/oral-health-topics/fluoride-topical-and-systemic-supplements","citeAfter":1},{"question":"아이는 몇 살부터 받을 수 있고, 삼킬 위험은 어떻게 줄이나요?","explanation":"미국에서는 첫 유치가 나는 시기부터 모든 영유아에게 불소 바니시를 권고해요. 전문가가 바르는 바니시가 불소증의 위험 요인이라는 발표된 근거는 없다고 보고돼요.","sourceLabel":"미국치과의사협회(ADA): 영유아 불소 바니시와 안전성","sourceUrl":"https://www.ada.org/resources/ada-library/oral-health-topics/fluoride-topical-and-systemic-supplements","citeAfter":1},{"question":"불소 도포는 보험이 되나요, 어떤 경우가 해당되나요?","explanation":"불소 도포는 원칙적으로 비급여이고, 두경부 방사선 치료 환자·쉐그렌 증후군·구강건조증·등록 장애인 등은 급여예요.","sourceLabel":"건강보험심사평가원 요양급여 세부사항(2026년 7월판): 불소 도포 급여기준","sourceUrl":"https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

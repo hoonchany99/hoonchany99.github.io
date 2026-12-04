@@ -31,6 +31,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const TERMS_DIR = path.resolve(__dirname, '../src/content/terms');
 const BASELINE = path.resolve(__dirname, './term-sections-baseline.json');
 const MAX_HEADING = 20;
+/** 출처 이름은 읽는 사람이 보는 글이에요. 조사 때의 작업 메모를 남기지 않아요(대표 1272) */
+const WORK_NOTE = /원래 출처|기존 출처|기존 참고|이번에(는)? (열|주소)|열지 못함|열리지 않음|사람 확인 필요|확인 화면|로봇 확인/;
 
 const norm = (s: string) => s.replace(/\s+/g, ' ').trim();
 const errors: string[] = [];
@@ -100,6 +102,13 @@ for (const data of parsedFiles) {
   });
   for (const f of fieldsWithLinks(plainFields)) fail(slug, `${f}에 링크 문법 [글](주소)이 있어요(링크는 본문 구역에서만)`);
   checkFigure(slug, data, parsed);
+  const sourceNames: string[] = [
+    ...(data.sources ?? []).map((s: string | { title?: string }) => (typeof s === 'string' ? '' : String(s.title ?? ''))),
+    ...(data.approach ?? []).flatMap((a: { sources?: { name?: string }[] }) => (a.sources ?? []).map((s) => String(s.name ?? ''))),
+    ...(data.askCards ?? []).map((c: { sourceLabel?: string }) => String(c.sourceLabel ?? '')),
+    ...[...detail.matchAll(/\[근거\]\([^)\s]+ "([^"]*)"\)/g)].map((m) => m[1]),
+  ];
+  for (const t of sourceNames) if (WORK_NOTE.test(t)) fail(slug, `출처 이름에 작업 메모가 있어요: ${t}`);
   if (!parsed.hasSections) continue;
   sectioned.add(slug);
   for (const msg of checkSectionLinks(slug, parsed.sections, knownSlugs)) fail(slug, msg);

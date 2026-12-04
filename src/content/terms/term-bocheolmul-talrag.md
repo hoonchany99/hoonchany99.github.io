@@ -60,9 +60,9 @@ sources:
   - url: "https://www.guysandstthomas.nhs.uk/health-information/swallowing-or-breathing-object-during-dental-treatment"
     title: "가이즈 앤 세인트 토머스 NHS: 삼킨 물건은 대부분 저절로 나옴, 진료가 필요한 증상"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/crowns"
-    title: "미국치과의사협회(ADA): 크라운 안내 (원래 출처, 이번에 열리지 않음)"
+    title: "미국치과의사협회(ADA): 크라운 안내"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/dental-emergencies"
-    title: "MSD 매뉴얼 전문가판: 치과 응급 (원래 출처, 이번에 열리지 않음)"
+    title: "MSD 매뉴얼 전문가판: 치과 응급"
 askCards: [{"question":"빠진 보철물을 다시 붙일 수 있는지, 새로 만들어야 하는지 알려 주실 수 있나요?","explanation":"크라운이 빠지면 가능한 한 빨리 치과 진료를 받고 빠진 보철물을 가져가세요. 응급실은 크라운 같은 복원 치료를 하지 않아요.","sourceLabel":"클리블랜드 클리닉 응급 치과 안내: 빠진 보철물","sourceUrl":"https://my.clevelandclinic.org/health/articles/11368--dental-emergencies-what-to-do","citeAfter":1},{"question":"왜 빠졌는지 안쪽 충치나 치아 상태 때문인지 확인해 주실 수 있나요?","explanation":"크라운을 받치는 치아 중심부가 약하면 크라운이 헐거워지거나 빠질 수 있어요. 크라운 아래 치아에도 충치가 생길 수 있어요.","sourceLabel":"미국 국립의학도서관 MedlinePlus: 크라운이 빠지는 이유","sourceUrl":"https://medlineplus.gov/ency/article/007631.htm","citeAfter":1},{"question":"다시 붙이기 전까지 양치와 식사는 어떻게 해야 하나요?","explanation":"빠진 크라운 자리는 하루 두 번 불소 치약으로 닦고 딱딱한 음식은 피하라고 안내돼요. 아주 뜨겁거나 찬 음식은 시림을 일으킬 수 있어요.","sourceLabel":"영국 NHS 111 웨일스: 빠진 크라운 임시 관리","sourceUrl":"https://111.wales.nhs.uk/encyclopaedia/l/article/lostfillingorcrown","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

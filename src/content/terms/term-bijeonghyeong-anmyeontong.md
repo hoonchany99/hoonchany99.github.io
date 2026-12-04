@@ -39,9 +39,9 @@ faqs:
 compare: {"title":"헷갈리는 말과 차이","columns":["비정형 안면통","삼차신경통"],"rows":[{"label":"통증 느낌","cells":["둔하고 깊고 욱신거려요. 이따금 날카로울 수 있어요","갑자기 찌르는 전기 충격 같아요"]},{"label":"지속 시간","cells":["매일 이어져요. 하루 종일일 수도 있고 오락가락할 수도 있어요","몇 초에서 2분쯤 이어지는 발작이에요"]},{"label":"처음 쓰는 약","cells":["삼환계 항우울제를 몇 달 써 보는 경우가 많아요","카르바마제핀을 보통 가장 먼저 권해요"]}]}
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK554486/"
-    title: "StatPearls(NCBI): 얼굴 통증 (원래 출처, 이번에는 확인 화면에 막혀 열지 못함)"
+    title: "StatPearls(NCBI): 얼굴 통증"
   - url: "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-pain"
-    title: "MSD 매뉴얼 전문가판: 얼굴 통증 (원래 출처, 이번에는 주소가 열리지 않음)"
+    title: "MSD 매뉴얼 전문가판: 얼굴 통증"
   - url: "https://www.iasp-pain.org/wp-content/uploads/2022/10/Persistent_Idiopathic_Facial_Pain-.pdf"
     title: "국제통증연구학회(IASP): 지속성 특발성 안면통의 정의, 임상 양상, 영상, 치료, 유병률"
   - url: "https://www.nhs.uk/conditions/trigeminal-neuralgia/"

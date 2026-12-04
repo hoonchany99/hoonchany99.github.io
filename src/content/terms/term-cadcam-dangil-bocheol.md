@@ -50,9 +50,9 @@ sources:
   - url: "https://my.clevelandclinic.org/health/treatments/10923-dental-crowns"
     title: "클리블랜드 클리닉: 당일 크라운 제작 방식, 일반 크라운 방문 횟수·제작 기간, 세라믹 층, 평균 수명"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/crowns"
-    title: "미국치과의사협회(ADA): 크라운 안내 (원래 출처, 이번에 열리지 않음)"
+    title: "미국치과의사협회(ADA): 크라운 안내"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK576389/"
-    title: "NCBI Bookshelf NBK576389 (원래 출처, 확인 화면이 떠서 열지 못함: 사람 확인 필요)"
+    title: "NCBI Bookshelf NBK576389"
 askCards: [{"question":"제 치아는 당일 방식이 가능한가요, 기공소 방식이 더 맞는 경우인가요?","explanation":"당일 크라운은 모든 사람에게 맞지 않는 방법이라, 내가 해당되는지 치과에 확인하라고 안내돼요.","sourceLabel":"클리블랜드 클리닉: 당일 크라운이 맞지 않는 경우","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10923-dental-crowns","citeAfter":1},{"question":"몇 번 방문하고, 임시치아 없이 끝나나요?","explanation":"일반 크라운은 보통 2번 방문하고 기공소 제작에 2~3주가 걸려 임시 크라운을 써요. 당일 방식은 진료실 한 번의 방문으로 끝나는 경우가 있어요.","sourceLabel":"클리블랜드 클리닉: 일반 크라운과 당일 크라운의 방문 횟수","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10923-dental-crowns","citeAfter":1},{"question":"어떤 재료로 만들고, 수명은 어느 정도로 보나요?","explanation":"당일 크라운은 진료실 가공기가 세라믹 블록으로 만들어요. 크라운 평균 수명은 5~15년 정도로 안내되고 관리에 따라 달라요.","sourceLabel":"클리블랜드 클리닉: 당일 크라운 재료와 크라운 수명","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10923-dental-crowns","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

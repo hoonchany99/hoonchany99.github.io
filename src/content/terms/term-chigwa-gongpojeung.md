@@ -77,7 +77,7 @@ sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/anesthesia-and-sedation"
     title: "미국치과의사협회(ADA): 마취와 진정 지침 모음"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK559287/"
-    title: "NCBI Bookshelf NBK559287 (기존 참고 자료)"
+    title: "NCBI Bookshelf NBK559287"
   - url: "https://my.clevelandclinic.org/health/diseases/22594-dentophobia-fear-of-dentists"
     title: "클리블랜드 클리닉: 치과 공포증의 원인과 도움받는 방법"
   - url: "https://health.clevelandclinic.org/nervous-about-going-to-the-dentist-try-these-tips-to-ease-dental-anxiety"

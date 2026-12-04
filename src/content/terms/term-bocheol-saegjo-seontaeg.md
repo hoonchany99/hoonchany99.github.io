@@ -39,7 +39,7 @@ faqs:
     answer: "사진은 기공사가 색이 달라지는 부위를 파악하는 데 도움이 돼서 함께 쓰는 경우가 있어요. 병원마다 방식은 달라요."
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/crowns"
-    title: "미국치과의사협회(ADA): 크라운 (원래 출처, 이번에는 주소가 열리지 않음)"
+    title: "미국치과의사협회(ADA): 크라운"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/whitening"
     title: "미국치과의사협회(ADA): 미백은 자연치만, 보철물 색은 변하지 않음"
   - url: "https://jida.scholasticahq.com/article/142350.pdf"

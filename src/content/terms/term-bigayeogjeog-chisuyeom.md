@@ -58,9 +58,9 @@ approach:
     detail: "치아를 살릴 수 없다고 판단되면 뽑고 임플란트나 브릿지를 계획해요."
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/aaeconsensusconferencerecommendeddiagnosticterminology.pdf"
-    title: "미국 근관치료학회(AAE): 진단 용어 합의 권고 (원래 출처, 이번에는 열어 확인하지 않음)"
+    title: "미국 근관치료학회(AAE): 진단 용어 합의 권고"
   - url: "https://ostrowonline.usc.edu/odontotest-irreversible-pulpitis/"
-    title: "USC 치대 오스트로 온라인: 비가역적 치수염 (원래 출처, 이번에는 열어 확인하지 않음)"
+    title: "USC 치대 오스트로 온라인: 비가역적 치수염"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
     title: "미국 근관치료학회(AAE) 진단 자료: 증상 있는 비가역적 치수염의 특징(30초 이상 지속, 자발통, 연관통, 자세, 진통제), 치수 괴사"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"

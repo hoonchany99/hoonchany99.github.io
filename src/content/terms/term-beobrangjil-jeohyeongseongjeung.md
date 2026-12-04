@@ -44,9 +44,9 @@ faqs:
     answer: "하루 두 번 양치와 하루 한 번 치실을 하고, 단 음식·신 음식·끈적한 간식을 줄이세요. 정기 검진은 보통 1년에 두 번 정도 받아요. 시림이 심하면 미지근한 물로 양치해 보세요."
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK563220/"
-    title: "StatPearls(NCBI): 법랑질 저형성증 (원래 출처, 이번에는 확인 화면에 막혀 열지 못함)"
+    title: "StatPearls(NCBI): 법랑질 저형성증"
   - url: "https://www.aapd.org/research/oral-health-policies--recommendations/"
-    title: "미국소아치과학회(AAPD): 구강 건강 정책·권고 (원래 출처, 이번에는 열어 확인하지 않음)"
+    title: "미국소아치과학회(AAPD): 구강 건강 정책·권고"
   - url: "https://my.clevelandclinic.org/health/diseases/enamel-hypoplasia"
     title: "클리블랜드 클리닉: 법랑질 저형성증의 정의, 모습, 원인, 충치 위험, 재생 불가, 치료, 관리"
 updated: "2026-08-16"

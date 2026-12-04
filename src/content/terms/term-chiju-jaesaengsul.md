@@ -46,9 +46,9 @@ sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders/periodontitis"
     title: "MSD 매뉴얼 전문가판: 치주염의 뼈 손실·치주농양·치료"
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "Journal of Periodontology: 치은 표현형과 치주 건강 유지에 관한 AAP 근거 검토(원래 출처)"
+    title: "Journal of Periodontology: 치은 표현형과 치주 건강 유지에 관한 AAP 근거 검토"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK534881/"
-    title: "NCBI Bookshelf 자료(원래 출처)"
+    title: "NCBI Bookshelf 자료"
 askCards: [{"question":"제 결손은 어떤 모양이라 재생술을 고려하나요?","explanation":"깊은 치주낭이 남고 뼈 속 결손이 3mm 이상인 치아에는 재생 수술이 권고돼요(유럽 기준).","sourceLabel":"유럽치주연맹(EFP) 지침: 골내 결손의 재생 수술","sourceUrl":"https://europepmc.org/article/PMC/PMC7891343","citeAfter":1},{"question":"수술 전에 제가 먼저 준비하거나 조절해야 할 것이 있나요?","explanation":"스스로 하는 구강 관리가 충분한 수준에 이르고 유지되지 않으면 잇몸 수술을 하지 않도록 권고돼요(유럽 기준).","sourceLabel":"유럽치주연맹(EFP) 지침: 수술 전 구강위생","sourceUrl":"https://europepmc.org/article/PMC/PMC7891343","citeAfter":1},{"question":"어떤 막과 재료를 쓰나요? 동물이나 사람에게서 온 재료인가요?","explanation":"뼈 속 결손의 재생 수술에는 차단막이나 법랑기질 유도체를 쓰고, 필요하면 뼈 유래 이식재를 더하도록 권고돼요(유럽 기준). 재생 재료 가운데에는 돼지나 소에서 얻은 것도 있어요.","sourceLabel":"유럽치주연맹(EFP) 지침: 재생 재료","sourceUrl":"https://europepmc.org/article/PMC/PMC7891343","citeAfter":1}]
 updated: "2026-11-30"
 relatedTerms:

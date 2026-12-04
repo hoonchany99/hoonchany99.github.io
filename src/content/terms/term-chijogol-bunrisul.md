@@ -51,9 +51,9 @@ sources:
   - url: "https://europepmc.org/article/MED/26009911"
     title: "체계적 문헌고찰(2015): 치조제 분리술에서 흔한 합병증"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK534881/"
-    title: "NCBI Bookshelf 자료(원래 출처)"
+    title: "NCBI Bookshelf 자료"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/implants"
-    title: "미국치과의사협회(ADA): 임플란트 자료(원래 출처)"
+    title: "미국치과의사협회(ADA): 임플란트 자료"
 askCards: [{"question":"제 뼈 폭과 구조로 분리술이 가능한가요? 어떤 검사로 판단하나요?","explanation":"뼈를 갈라 벌리려면 뼈의 길이와 폭이 어느 정도 있어야 해서 모든 경우에 하지는 않아요.","sourceLabel":"케임브리지대학병원(NHS): 뼈 확장술의 조건","sourceUrl":"https://www.cuh.nhs.uk/patient-information/bone-grafting-for-dental-implants/","citeAfter":1},{"question":"분리술 말고 다른 방법은 무엇이 있고, 각각 기간은 어떻게 다른가요?","explanation":"뼈를 늘리는 방법에는 골유도재생술, 블록 뼈이식, 뼈 확장술 등이 있어요. 필요한 이식량과 부위의 모양, 환자의 선호에 따라 고릅니다.","sourceLabel":"케임브리지대학병원(NHS): 뼈이식 방법의 선택","sourceUrl":"https://www.cuh.nhs.uk/patient-information/bone-grafting-for-dental-implants/","citeAfter":2},{"question":"수술 중이나 뒤에 생길 수 있는 문제는 무엇이고, 그때는 계획이 어떻게 바뀌나요?","explanation":"연구에서는 바깥쪽 뼈판 골절이 가장 흔한 문제로 꼽혔고, 수술 뒤 뼈 흡수도 보고됐어요.","sourceLabel":"체계적 문헌고찰(2015): 치조제 분리술 합병증","sourceUrl":"https://europepmc.org/article/MED/26009911","citeAfter":1}]
 updated: "2026-11-30"
 relatedTerms:

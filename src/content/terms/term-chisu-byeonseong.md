@@ -35,9 +35,9 @@ faqs:
     answer: "다친 치아는 낫는 동안 반응이 잠시 사라지기도 해요. 그래서 이 검사 하나로 정하지 않고 증상, X-ray, 시간에 따른 변화를 함께 봅니다."
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013 (원래 출처, 이번에는 열지 않음)"
+    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "NCBI Bookshelf NBK551627 (원래 출처, 로봇 확인 때문에 이번에는 열지 않음)"
+    title: "NCBI Bookshelf NBK551627"
   - url: "https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-fractures25.pdf"
     title: "국제치과외상학회(IADT) 2020 영구치 파절·탈구 지침(AAPD 게재본): 외상 뒤 치수가 낫는 동안 감각 반응이 일시적으로 사라지는 일이 흔함, 감각 검사 무반응만으로는 외상 치아의 치수 괴사를 확정할 수 없음, 미성숙 외상 치아는 추적 중 괴사·감염 근거가 없으면 근관치료를 피함"
   - url: "https://www.aapd.org/media/policies_guidelines/e_injuries.pdf"

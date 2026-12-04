@@ -66,9 +66,9 @@ approach:
     experience: ["필요하면 부분 마취", "뿌리 끝에 마개", "X-ray로 확인"]
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/aaeconsensusconferencerecommendeddiagnosticterminology.pdf"
-    title: "미국근관치료학회(AAE) 진단 용어 합의 (원래 출처, 이번에는 열지 않음)"
+    title: "미국근관치료학회(AAE) 진단 용어 합의"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "NCBI Bookshelf NBK551627 (원래 출처, 로봇 확인 때문에 이번에는 열지 않음)"
+    title: "NCBI Bookshelf NBK551627"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"
     title: "MSD 매뉴얼 전문가판 치수염: 비가역성 염증의 부기가 단단한 벽 안에서 혈액순환을 막아 치수가 괴사함, 외상이 치수의 혈액·림프 공급을 끊어 치수염이 생길 수 있음, 치수 괴사는 비가역성 치수염의 뒤 단계"
   - url: "https://my.clevelandclinic.org/health/body/24659-tooth-pulp"

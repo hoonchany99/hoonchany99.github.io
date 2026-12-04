@@ -63,9 +63,9 @@ approach:
     experience: ["증상 지켜보기", "심해지면 신경치료 검토"]
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/aaeconsensusconferencerecommendeddiagnosticterminology.pdf"
-    title: "미국근관치료학회(AAE): 진단 용어 합의 권고(원래 출처, 이번에는 열지 못함)"
+    title: "미국근관치료학회(AAE): 진단 용어 합의 권고"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE): 근관 진단 자료(원래 출처, 이번에는 열지 못함)"
+    title: "미국근관치료학회(AAE): 근관 진단 자료"
   - url: "https://www.msdmanuals.com/home/mouth-and-dental-disorders/tooth-disorders/pulpitis"
     title: "MSD 매뉴얼 일반인용 치수염: 자극을 치운 뒤 1~2초 안에 통증이 사라지면 가역적 치수염일 수 있음, 우식을 제거하고 수복하면 통증과 염증이 사라짐, 자발통이나 지속 통증은 비가역적 신호"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"

@@ -38,9 +38,9 @@ faqs:
     answer: "꼭 그렇지는 않아요. 가벼우면 더 내려가지 않게 원인을 관리하며 지켜보기도 해요. 시림은 치과의 불소 처치나 시린 이 치약으로 줄여 보기도 해요."
 sources:
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "Journal of Periodontology(원래 출처)"
+    title: "Journal of Periodontology"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31522163/"
-    title: "PubMed 초록(원래 출처)"
+    title: "PubMed 초록"
   - url: "https://my.clevelandclinic.org/health/diseases/22753-gum-recession"
     title: "클리블랜드 클리닉: 잇몸 퇴축의 원인, 드러난 뿌리, 치료"
   - url: "https://my.clevelandclinic.org/health/treatments/23504-gum-graft-surgery"

@@ -51,7 +51,7 @@ sources:
   - url: "https://medlineplus.gov/druginfo/meds/a625015.html"
     title: "미국 국립의학도서관 메드라인플러스: 클로르헥시딘 가글의 착색"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/tooth-discoloration"
-    title: "MSD 매뉴얼 전문가판: 치아 변색(원래 출처, 이번에는 열리지 않음)"
+    title: "MSD 매뉴얼 전문가판: 치아 변색"
 compare: {"title":"헷갈리는 말과 차이","columns":["치아 착색(겉)","내부 변색"],"rows":[{"label":"어디서 시작하나","cells":["법랑질 겉에 색소가 붙어요","법랑질 아래 상아질부터 변해요"]},{"label":"대표 원인","cells":["커피·차·와인·담배, 치태, 일부 가글","외상, 신경이 죽은 치아, 어릴 때 먹은 약, 나이"]},{"label":"접근","cells":["전문 치면 세정이나 미백 치약으로 줄여요","미백, 본딩, 라미네이트, 크라운 등을 검토해요"]}]}
 askCards: [{"question":"이 색이 겉에 붙은 착색인지, 안쪽에서 변한 변색인지 구분해 주실 수 있나요?","explanation":"착색은 법랑질 겉에서, 내부 변색은 법랑질 아래 상아질에서 시작해서 접근이 달라요. 한 개만 갑자기 회색으로 변했다면 신경이 죽었는지도 함께 살펴봐요.","sourceLabel":"클리블랜드 클리닉: 치아 변색의 종류와 원인","sourceUrl":"https://my.clevelandclinic.org/health/diseases/10958-tooth-discoloration","citeAfter":1},{"question":"스케일링으로 얼마나 지워질지, 미백이 따로 필요한지 알 수 있을까요?","explanation":"치아 겉 착색은 전문 치면 세정과 미백 치약으로 줄일 수 있지만, 치아 안쪽 색에는 큰 영향을 주지 못한다고 해요.","sourceLabel":"미국치과의사협회(ADA): 미백과 착색","sourceUrl":"https://www.ada.org/resources/ada-library/oral-health-topics/whitening","citeAfter":1},{"question":"가글이나 복용 중인 약 때문에 생긴 착색인지 확인해 볼 수 있을까요?","explanation":"클로르헥시딘 가글은 치아와 혀, 수복 부위를 착색시킬 수 있어요. 사용 기간은 처방한 치과나 의사와 정해야 해요.","sourceLabel":"메드라인플러스: 클로르헥시딘 가글","sourceUrl":"https://medlineplus.gov/druginfo/meds/a625015.html","citeAfter":1},{"question":"크라운이나 레진 부위도 미백으로 색이 바뀌나요?","explanation":"미백은 자연 치아에만 되고, 치아색 수복물은 보통 색이 바뀌지 않아요.","sourceLabel":"미국치과의사협회(ADA): 미백","sourceUrl":"https://www.ada.org/resources/ada-library/oral-health-topics/whitening","citeAfter":1}]
 updated: "2026-08-16"

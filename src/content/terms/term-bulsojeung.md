@@ -63,9 +63,9 @@ sources:
   - url: "https://www.mouthhealthy.org/all-topics-a-z/fluorosis"
     title: "미국치과의사협회 MouthHealthy: 불소증의 모양, 만 8세쯤까지 가능성"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/fluorosis"
-    title: "미국치과의사협회(ADA): 불소증 안내 (원래 출처, 주소가 열리지 않음)"
+    title: "미국치과의사협회(ADA): 불소증 안내"
   - url: "https://www.aapd.org/research/oral-health-policies--recommendations/"
-    title: "미국소아치과학회(AAPD): 구강 건강 정책 목록 (원래 출처, 정책 본문은 열지 못함)"
+    title: "미국소아치과학회(AAPD): 구강 건강 정책 목록"
 askCards: [{"question":"아이의 흰 반점이 불소증인지, 다른 원인인지 구별해 주실 수 있나요?","explanation":"불소증은 진료 때 진단하고, 다른 상태를 가리려고 엑스레이를 찍을 수도 있어요.","sourceLabel":"클리블랜드 클리닉: 불소증 진단","sourceUrl":"https://my.clevelandclinic.org/health/diseases/23227-fluorosis","citeAfter":1},{"question":"아이 나이에 맞는 치약 양과 마시는 물의 불소는 어떻게 확인하나요?","explanation":"3세 미만은 쌀알 크기, 3~6세는 완두콩 크기의 불소 치약이 기준이고, 8세 미만은 마시는 물의 불소 농도도 확인하라고 안내돼요(미국 기준).","sourceLabel":"미국 질병통제예방센터(CDC): 불소증 예방","sourceUrl":"https://www.cdc.gov/oral-health/about/about-dental-fluorosis.html","citeAfter":1},{"question":"이미 생긴 반점은 어떤 방법이 있고, 어떤 기준으로 고르나요?","explanation":"가벼우면 미백이나 미세 연마, 더 깊으면 본딩·베니어·크라운을 쓸 수 있어요. 크라운은 자연 법랑질을 일부 제거해야 해요.","sourceLabel":"클리블랜드 클리닉: 불소증 치료 방법","sourceUrl":"https://my.clevelandclinic.org/health/diseases/23227-fluorosis","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

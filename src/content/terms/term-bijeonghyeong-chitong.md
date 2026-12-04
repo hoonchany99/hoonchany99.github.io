@@ -54,9 +54,9 @@ approach:
     detail: "구강안면통증 전문 진료로 넘겨요. 없애기보다 줄여 지내는 것을 목표로 해요."
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK554486/"
-    title: "StatPearls(NCBI): 얼굴 통증 (원래 출처, 이번에는 확인 화면에 막혀 열지 못함)"
+    title: "StatPearls(NCBI): 얼굴 통증"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국 근관치료학회(AAE): 치수·치근단 진단 자료 (원래 출처)"
+    title: "미국 근관치료학회(AAE): 치수·치근단 진단 자료"
   - url: "https://www.iasp-pain.org/wp-content/uploads/2022/10/Persistent_Idiopathic_Facial_Pain-.pdf"
     title: "국제통증연구학회(IASP): 지속성 특발성 안면통의 임상 양상, 영상, 치료(삼환계 항우울제 수 개월, 인지행동치료)"
   - url: "https://www.nhs.uk/conditions/trigeminal-neuralgia/"

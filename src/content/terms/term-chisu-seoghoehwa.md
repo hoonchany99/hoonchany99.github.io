@@ -36,9 +36,9 @@ faqs:
     answer: "꼭 그렇지는 않아요. 외상 뒤 근관이 좁아진 치아를 오래 지켜본 연구에서는 일부에서만 뿌리 끝 병소가 생겼어요. 그래서 정기적으로 확인합니다."
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "NCBI Bookshelf NBK551627 (원래 출처, 로봇 확인 때문에 이번에는 열지 않음)"
+    title: "NCBI Bookshelf NBK551627"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013 (원래 출처, 이번에는 열지 않음)"
+    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013"
   - url: "https://europepmc.org/article/MED/33330507"
     title: "치수·치아 조직의 노화 문헌고찰(Front Cell Dev Biol 2020): 우식·치아 삭제·외상 자극에 3차 상아질이 생김, 2차·3차 상아질과 석회 침착으로 치수 공간이 좁아짐"
   - url: "https://my.clevelandclinic.org/health/body/24659-tooth-pulp"

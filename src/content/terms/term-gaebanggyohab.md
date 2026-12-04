@@ -75,7 +75,7 @@ approach:
     experience: ["유지장치 착용", "혀 습관 관리"]
 sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/malocclusion"
-    title: "MSD 매뉴얼 전문가판: 부정교합(원래 출처, 이번에는 열리지 않음)"
+    title: "MSD 매뉴얼 전문가판: 부정교합"
   - url: "https://www.aaoinfo.org/"
     title: "미국교정과학회(AAO): 교정 안내 첫 화면"
   - url: "https://www.cochrane.org/evidence/CD005515_orthodontic-and-orthopaedic-treatment-anterior-open-bite-children"

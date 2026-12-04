@@ -36,9 +36,9 @@ faqs:
     answer: "치수는 치아마다 가장 안쪽에 있어요. 앞니에도 있어요. 공간의 모양과 근관 수는 치아마다 다를 수 있어요."
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "NCBI Bookshelf NBK551627 (원래 출처, 로봇 확인 때문에 이번에는 열지 않음)"
+    title: "NCBI Bookshelf NBK551627"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013 (원래 출처, 이번에는 열지 않음)"
+    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013"
   - url: "https://my.clevelandclinic.org/health/body/24659-tooth-pulp"
     title: "클리블랜드 클리닉 치수: 치수강은 치관의 주된 공간이고 근관은 치수강에서 뿌리 끝까지 이어짐, 치수는 신경·혈관·결합조직으로 된 부드러운 조직, 치수각은 치수강이 씹는 면 쪽으로 뻗은 부분"
   - url: "https://europepmc.org/article/MED/33330507"

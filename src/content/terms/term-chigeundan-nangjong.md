@@ -68,9 +68,9 @@ approach:
     experience: ["마취는 범위에 따라", "감압 보통 3~12개월"]
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK560481/"
-    title: "StatPearls(NCBI Bookshelf): 원래 출처"
+    title: "StatPearls(NCBI Bookshelf) 자료"
   - url: "https://www.msdmanuals.com/professional/dental-disorders"
-    title: "MSD 매뉴얼 전문가판: 치과 질환 목차(원래 출처)"
+    title: "MSD 매뉴얼 전문가판: 치과 질환 목차"
   - url: "https://europepmc.org/article/MED/41672089"
     title: "Restorative Dentistry & Endodontics 2026 체계적 문헌고찰: 치근 육아종에서 낭종으로"
   - url: "https://europepmc.org/article/MED/40330902"

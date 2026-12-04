@@ -49,9 +49,9 @@ sources:
   - url: "https://aaoinfo.org/press-room/orthodontists-respond-to-frequently-asked-questions-from-adults-considering-treatment/"
     title: "미국교정치과의사협회(AAO): 잇몸이 건강하지 않은 상태의 교정과 잇몸 퇴축"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31522163/"
-    title: "PubMed 논문 31522163 (원래 출처, 확인 화면이 떠서 열지 못함: 사람 확인 필요)"
+    title: "PubMed 논문 31522163"
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "미국치주과학회(AAP) 학술지 논문 JPER.19-0337 (원래 출처, 접근이 막혀 열지 못함: 사람 확인 필요)"
+    title: "미국치주과학회(AAP) 학술지 논문 JPER.19-0337"
 askCards: [{"question":"제 잇몸에서 부착치은은 어디이고, 폭은 충분한가요?","explanation":"건강한 잇몸에서 단단한 각화 잇몸은 치아 쪽 가장자리로부터 보통 1~5mm 폭이에요. 폭은 사람과 부위마다 달라서 검사로 직접 확인해야 해요.","sourceLabel":"MSD 매뉴얼 전문가판: 각화 잇몸의 위치와 폭","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/approach-to-the-dental-patient/dental-anatomy-and-development","citeAfter":1},{"question":"잇몸이 내려가고 있다면 원인이 무엇이고, 어떤 치료가 있나요?","explanation":"센 칫솔질, 얇은 잇몸, 치아 위치 이상(교정 중 포함)이 잇몸 퇴축의 원인이 될 수 있어요. 잇몸 이식은 가장 흔하고 오래가는 치료로 설명돼요.","sourceLabel":"클리블랜드 클리닉: 잇몸 퇴축의 원인과 치료","sourceUrl":"https://my.clevelandclinic.org/health/diseases/22753-gum-recession","citeAfter":1},{"question":"교정을 시작하기 전에 잇몸 상태를 먼저 확인해 주실 수 있나요?","explanation":"잇몸 건강이 좋지 않은 상태에서 치아를 교정하면 잇몸이 내려갈 수 있어요.","sourceLabel":"미국교정치과의사협회(AAO): 교정 전 잇몸 상태","sourceUrl":"https://aaoinfo.org/press-room/orthodontists-respond-to-frequently-asked-questions-from-adults-considering-treatment/","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

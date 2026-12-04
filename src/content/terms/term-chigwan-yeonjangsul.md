@@ -41,9 +41,9 @@ faqs:
     answer: "빼야 하는 실이라면 보통 7~10일쯤 뒤인데, 실 종류와 상태에 따라 달라요."
 sources:
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "미국치주과학회지(Journal of Periodontology) 논문 (기존 참고 자료)"
+    title: "미국치주과학회지(Journal of Periodontology) 논문"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/crowns"
-    title: "미국치과의사협회(ADA): 크라운 (기존 참고 자료)"
+    title: "미국치과의사협회(ADA): 크라운"
   - url: "https://www.cuh.nhs.uk/patient-information/crown-lengthening-surgery/"
     title: "영국 케임브리지대학병원 NHS: 치관 연장술 안내"
   - url: "https://my.clevelandclinic.org/health/treatments/24749-gingivectomy"

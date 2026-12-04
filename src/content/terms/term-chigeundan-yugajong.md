@@ -36,9 +36,9 @@ faqs:
     answer: "다시 신경치료를 하거나, 잇몸을 열고 뿌리 끝과 염증 조직을 잘라낸 뒤 뿌리 끝을 막는 치근단절제술을 검토해요. 어느 쪽이 맞는지는 치아 상태에 따라 달라요."
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK560481/"
-    title: "NCBI Bookshelf NBK560481 (기존 참고 자료)"
+    title: "NCBI Bookshelf NBK560481"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE): 근관 진단 자료 (기존 참고 자료)"
+    title: "미국근관치료학회(AAE): 근관 진단 자료"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"
     title: "MSD 매뉴얼 전문가판: 치수염의 합병증, 신경치료와 그 뒤의 치유"
   - url: "https://europepmc.org/article/PMC/PMC3532737"

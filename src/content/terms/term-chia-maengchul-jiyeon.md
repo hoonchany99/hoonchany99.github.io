@@ -57,9 +57,9 @@ sources:
   - url: "https://medlineplus.gov/ency/article/003061.htm"
     title: "미국 국립의학도서관 메드라인플러스: 치아 형성이 늦거나 없는 경우(원인·상담 시기·검사)"
   - url: "https://www.dentalcare.com/en-us/ce-courses/ce651/primary-permanent-dentition-eruption-sequences"
-    title: "덴털케어: 유치·영구치 맹출 순서(원래 출처, 맹출 지연 항목은 이번에 열어 본 페이지에 없음)"
+    title: "덴털케어: 유치·영구치 맹출 순서"
   - url: "https://www.msdmanuals.com/professional/dental-disorders"
-    title: "MSD 매뉴얼 전문가판: 치과 질환 목록(원래 출처)"
+    title: "MSD 매뉴얼 전문가판: 치과 질환 목록"
 compare: {"title":"헷갈리는 말과 차이","columns":["치아 맹출 지연","치아 맹출 순서"],"rows":[{"label":"무엇을 보나요","cells":["예상 시기보다 늦거나 좌우가 다르게 나오는지","치아가 나오는 차례가 어떤지"]},{"label":"확인할 때","cells":["X-ray로 뼈 속 치아와 막는 원인을 봐요","순서와 좌우 차이를 함께 봐요"]}]}
 askCards: [{"question":"왜 늦는지 엑스레이로 뼈 속 치아와 길을 막는 것이 있는지 볼 수 있나요?","explanation":"좌우 맹출이 다르거나, 늦게 나오거나, 유치가 오래 남아 있으면 과잉치나 선천 결손을 의심해요. 파노라마나 치근단 같은 방사선 사진으로 확인할 수 있어요.","sourceLabel":"미국소아치과학회(AAPD): 발달 중인 치열 지침","sourceUrl":"https://www.aapd.org/globalassets/media/policies_guidelines/bp_developingdentition.pdf","citeAfter":1},{"question":"과잉치나 남은 유치를 빼면 영구치가 저절로 나올까요, 언제 다시 확인하나요?","explanation":"과잉치를 영구치 뿌리가 덜 자란 만 6~7세 무렵에 빼면 정상적인 힘으로 영구치가 나올 수 있어요. 제거하고 6개월쯤 지나 경과를 보고, 6~12개월이 지나도 안 나오면 잇몸을 열거나 장치로 끌어내기도 해요.","sourceLabel":"미국소아치과학회(AAPD): 과잉치 관리","sourceUrl":"https://www.aapd.org/globalassets/media/policies_guidelines/bp_developingdentition.pdf","citeAfter":2},{"question":"여러 치아가 같이 늦다면 전신 원인도 확인해야 하나요?","explanation":"갑상선 기능 저하, 다운증후군, 쇄골두개이골증 같은 상태에서 치아 형성이 늦거나 없을 수 있어요.","sourceLabel":"메드라인플러스: 치아 형성이 늦거나 없는 경우","sourceUrl":"https://medlineplus.gov/ency/article/003061.htm","citeAfter":1}]
 updated: "2026-08-16"

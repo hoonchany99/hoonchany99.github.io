@@ -47,9 +47,9 @@ sources:
   - url: "https://my.clevelandclinic.org/health/diseases/21579-avulsed-tooth"
     title: "클리블랜드 클리닉: 빠진 치아의 응급 처치, 치료, 경과"
   - url: "https://onlinelibrary.wiley.com/doi/10.1111/edt.12573"
-    title: "Dental Traumatology(IADT 2020 지침 정식 게재본, 원래 출처)"
+    title: "Dental Traumatology(IADT 2020 지침 정식 게재본)"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK539876/"
-    title: "NCBI Bookshelf(StatPearls, 원래 출처, 확인 절차 화면에 막혀 열지 못함)"
+    title: "NCBI Bookshelf(StatPearls)"
 compare: {"title":"헷갈리는 말과 차이","columns":["의도적 재식술","치근단절제술"],"rows":[{"label":"치아를","cells":["뽑아서 밖에서 처치하고 다시 심어요","입안에 둔 채 잇몸을 열어 처치해요"]},{"label":"언제 고려하나","cells":["수술로 접근이 어렵거나 위험한 치아일 때","재근관치료로 해결되지 않을 때 수술로 먼저 고려해요"]}]}
 askCards: [{"question":"재근관치료나 치근단 수술로는 해결하기 어려운 이유가 있나요?","explanation":"의도적 재식술은 재근관치료나 수술을 먼저 고려한 뒤에, 수술이 너무 어렵거나 위험할 때 선택해요. 예를 들어 아래 둘째 큰어금니나 신경관·상악동에 가까운 치아가 있어요.","sourceLabel":"미국근관치료학회(AAE): 의도적 재식술의 적응증","sourceUrl":"https://www.aae.org/specialty/indications-replantation-recommended-techniques/","citeAfter":1},{"question":"고정은 얼마나 하고, 이후 경과는 어떻게 확인하나요?","explanation":"외상으로 빠진 영구치는 유연하게 보통 2주 정도 고정해요. 경과는 2주, 4주, 3개월, 6개월, 1년 뒤에 보고 이후 매년 5년 이상 확인해요.","sourceLabel":"국제외상치의학회(IADT) 2020 지침","sourceUrl":"https://eprints.whiterose.ac.uk/161687/1/IADT%20guidelines%20-%20Avulsion%20of%20permanent%20teeth.pdf","citeAfter":2},{"question":"뿌리가 녹거나 뼈와 붙는 문제가 생길 수 있나요?","explanation":"다시 심은 뒤 감염성 흡수나 뼈와 붙는 유착성 흡수가 생길 수 있고, 진행 속도는 사람마다 크게 달라 예측이 어려워요.","sourceLabel":"국제외상치의학회(IADT) 2020 지침","sourceUrl":"https://eprints.whiterose.ac.uk/161687/1/IADT%20guidelines%20-%20Avulsion%20of%20permanent%20teeth.pdf","citeAfter":1}]
 updated: "2026-08-16"

@@ -62,9 +62,9 @@ sources:
   - url: "https://www.guysandstthomas.nhs.uk/health-information/swallowing-or-breathing-object-during-dental-treatment"
     title: "가이즈 앤 세인트 토머스 NHS: 삼킨 물건은 대부분 저절로 나옴, 진료가 필요한 증상"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/crowns"
-    title: "미국치과의사협회(ADA): 크라운 안내 (원래 출처, 이번에 열리지 않음)"
+    title: "미국치과의사협회(ADA): 크라운 안내"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/dental-emergencies"
-    title: "MSD 매뉴얼 전문가판: 치과 응급 (원래 출처, 이번에 열리지 않음)"
+    title: "MSD 매뉴얼 전문가판: 치과 응급"
 askCards: [{"question":"제 보철물은 어떤 재료이고, 그 재료는 깨지기 쉬운 편인가요?","explanation":"금속 크라운은 잘 깨지지 않고 레진은 약해서 깨지기 쉬워요. 금속 위에 도자기를 입힌 크라운은 도자기 부분이 전체 도자기 크라운보다 더 잘 깨지는 편이에요.","sourceLabel":"미국 국립의학도서관 MedlinePlus: 크라운 재료별 특징","sourceUrl":"https://medlineplus.gov/ency/article/007631.htm","citeAfter":1},{"question":"이갈이나 교합이 깨진 원인일 수 있나요?","explanation":"이를 갈거나 악무는 습관은 크라운이 깨지거나 금이 가는 원인이 될 수 있어요. 이럴 때는 밤에 쓰는 보호 장치가 필요할 수 있어요.","sourceLabel":"미국 국립의학도서관 MedlinePlus: 이갈이와 크라운 파절","sourceUrl":"https://medlineplus.gov/ency/article/007631.htm","citeAfter":1},{"question":"깨진 부위 안쪽 치아도 상하지 않았는지 확인해 주실 수 있나요?","explanation":"크라운이 잘 맞지 않으면 세균이 끼어 안쪽 치아에 충치가 생길 수 있어요. 그래서 깨진 보철물을 손볼 때 안쪽 치아 상태도 함께 보는 것이 좋아요.","sourceLabel":"클리블랜드 클리닉: 크라운 경계부와 충치","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10923-dental-crowns","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

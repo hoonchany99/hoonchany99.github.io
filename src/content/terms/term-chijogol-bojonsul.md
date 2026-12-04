@@ -51,9 +51,9 @@ sources:
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 차41 발치술"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK534881/"
-    title: "NCBI Bookshelf 자료(원래 출처)"
+    title: "NCBI Bookshelf 자료"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/implants"
-    title: "미국치과의사협회(ADA): 임플란트 자료(원래 출처)"
+    title: "미국치과의사협회(ADA): 임플란트 자료"
 askCards: [{"question":"제 경우 보존술을 하는 이유와, 하지 않으면 어떻게 되는지 알려 주실 수 있나요?","explanation":"연구를 모아 보면 보존술은 발치 6개월 뒤 뼈 폭과 높이의 변화를 줄일 수 있지만 근거의 확실성은 매우 낮아요.","sourceLabel":"코크란 리뷰(2021): 치조제 보존술","sourceUrl":"https://europepmc.org/article/MED/33899930","citeAfter":1},{"question":"어떤 이식재와 막을 쓰나요? 재료의 출처도 알 수 있을까요?","explanation":"이식재는 기증받은 사람 뼈, 합성 재료, 본인 뼈, 동물 유래 재료 등이 있어요. 막은 저절로 흡수되는 것도 있고 나중에 빼야 하는 것도 있어요.","sourceLabel":"클리블랜드 클리닉: 뼈이식 재료와 막","sourceUrl":"https://my.clevelandclinic.org/health/treatments/21727-dental-bone-graft","citeAfter":2},{"question":"임플란트는 언제쯤 심을 수 있고, 너무 늦어지면 어떻게 되나요?","explanation":"이식한 뼈는 아무는 데 적어도 3개월이 필요해요. 다 아문 뒤 6~12개월 안에 임플란트를 심지 않으면 새 뼈가 줄기 시작할 수 있다고 안내해요(미국 기준).","sourceLabel":"클리블랜드 클리닉: 치유 기간과 임플란트 시기","sourceUrl":"https://my.clevelandclinic.org/health/treatments/21727-dental-bone-graft","citeAfter":2}]
 updated: "2026-11-30"
 relatedTerms:

@@ -57,9 +57,9 @@ sources:
   - url: "https://www.kch.nhs.uk/wp-content/uploads/2025/09/0279-Mouth-Care-after-Surgery-v5_FINAL.pdf"
     title: "영국 킹스칼리지병원(NHS): 구강 수술 후 관리"
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "Journal of Periodontology: 치은 표현형과 치주 건강 유지에 관한 AAP 근거 검토(원래 출처)"
+    title: "Journal of Periodontology: 치은 표현형과 치주 건강 유지에 관한 AAP 근거 검토"
   - url: "https://www.dentistryiq.com/dental-hygiene/clinical-hygiene/article/16351244/smoking-and-periodontitis"
-    title: "DentistryIQ: 흡연과 치주염(원래 출처)"
+    title: "DentistryIQ: 흡연과 치주염"
 askCards: [{"question":"제가 받은 수술에서는 어느 부위를 언제부터 닦아도 되나요?","explanation":"수술 부위가 아플 때는 칫솔질과 치실 대신 클로르헥시딘 가글을 하루 두 번 1분씩 잠시 쓰기도 해요.","sourceLabel":"MSD 매뉴얼: 수술 후 구강 관리","sourceUrl":"https://www.msdmanuals.com/home/mouth-and-dental-disorders/periodontal-diseases/periodontitis","citeAfter":1},{"question":"실밥은 녹는 건가요? 빼야 한다면 언제인가요?","explanation":"실밥은 저절로 녹는 것과 치과에서 빼야 하는 것이 있어요.","sourceLabel":"마켓대학교 치과대학: 수술 후 실밥","sourceUrl":"https://www.marquette.edu/dentistry/patients/after-care-oral-surgery.php","citeAfter":1},{"question":"어떤 증상이면 예약일 전에 바로 연락해야 하나요?","explanation":"진통제로 낫지 않는 통증, 새로 나거나 늘어난 출혈, 발열이나 고름 같은 감염 신호가 있으면 바로 연락하라고 안내해요.","sourceLabel":"앨버타주 보건 안내: 치과 수술 후 연락 신호","sourceUrl":"https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=abq2676","citeAfter":1}]
 updated: "2026-11-30"
 relatedTerms:

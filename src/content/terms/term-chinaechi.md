@@ -36,9 +36,9 @@ faqs:
     answer: "모두 필요한 것은 아니에요. 단순한 형태는 작은 X-ray로 충분할 수 있고, 깊거나 복잡해 보이면 CT로 범위를 확인해요."
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK563220/"
-    title: "NCBI Bookshelf(StatPearls): 치내치 관련 자료(원래 출처)"
+    title: "NCBI Bookshelf(StatPearls): 치내치 관련 자료"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE) Colleagues for Excellence: 근관 진단 자료(원래 출처)"
+    title: "미국근관치료학회(AAE) Colleagues for Excellence: 근관 진단 자료"
   - url: "https://europepmc.org/article/MED/40731909"
     title: "Medicina(2025) 고찰: 치내치의 분류와 임상 접근"
 askCards: [{"question":"제 치내치는 어느 정도 깊이이고, 치수와 이어져 있나요?","explanation":"접힌 범위와 치수 연결은 형태마다 다르고, 복잡한 형태는 CBCT로 3차원 확인을 하는 것이 도움이 돼요.","sourceLabel":"치내치 고찰(2025): CBCT 평가","sourceUrl":"https://europepmc.org/article/MED/40731909","citeAfter":1},{"question":"지금은 홈을 막는 것으로 충분한가요, 다른 치료가 필요한가요?","explanation":"치수 문제가 없는 얕은 형태는 구개면 홈을 레진계 재료로 막는 예방 처치가 대개 충분하다고 보고돼요.","sourceLabel":"치내치 고찰(2025): 1형 관리","sourceUrl":"https://europepmc.org/article/MED/40731909","citeAfter":1},{"question":"처치한 뒤에는 얼마나 지켜봐야 하나요?","explanation":"홈을 막은 뒤에도 임상 검사와 방사선 사진으로 정기적으로 지켜보도록 권해요.","sourceLabel":"치내치 고찰(2025): 추적 관찰","sourceUrl":"https://europepmc.org/article/MED/40731909","citeAfter":1}]

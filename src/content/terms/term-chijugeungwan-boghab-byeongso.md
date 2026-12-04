@@ -69,9 +69,9 @@ approach:
     experience: ["살리기 어려울 때 검토", "발치 뒤 주의사항 확인"]
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE) Colleagues for Excellence: 근관 진단 자료(원래 출처)"
+    title: "미국근관치료학회(AAE) Colleagues for Excellence: 근관 진단 자료"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders"
-    title: "MSD 매뉴얼 전문가판: 치주 질환 목차(원래 출처)"
+    title: "MSD 매뉴얼 전문가판: 치주 질환 목차"
   - url: "https://europepmc.org/article/MED/29926493"
     title: "J Clin Periodontol(2018) 2017 세계 워크숍 고찰: 치주-근관 병소의 증상과 예후"
   - url: "https://europepmc.org/article/MED/41010859"

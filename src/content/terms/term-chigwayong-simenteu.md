@@ -41,9 +41,9 @@ faqs:
     answer: "종류에 따라 달라요. 글래스아이오노머 같은 시멘트는 불소를 내놓지만, 모든 시멘트가 그런 건 아니에요. 불소가 나온다고 충치가 안 생기는 건 아니라서 관리는 필요해요."
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/crowns"
-    title: "미국치과의사협회(ADA): 크라운 (기존 참고 자료)"
+    title: "미국치과의사협회(ADA): 크라운"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK576389/"
-    title: "NCBI Bookshelf NBK576389 (기존 참고 자료)"
+    title: "NCBI Bookshelf NBK576389"
   - url: "https://europepmc.org/article/MED/36838607"
     title: "학술 종설(2023): 치과 접착용 시멘트"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations"

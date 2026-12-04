@@ -66,9 +66,9 @@ approach:
     experience: ["교합 먼저 확인", "나이트가드 검토"]
 sources:
   - url: "https://decisionsindentistry.com/article/treatment-strategies-noncarious-cervical-lesions/"
-    title: "Decisions in Dentistry: 비우식성 치경부 병소 치료 (기존 참고 자료)"
+    title: "Decisions in Dentistry: 비우식성 치경부 병소 치료"
   - url: "https://www.speareducation.com/resources/spear-digest/non-carious-cervical-lesions-nccl-causes-and-contributing-factors/"
-    title: "Spear Education: 비우식성 치경부 병소의 원인 (기존 참고 자료)"
+    title: "Spear Education: 비우식성 치경부 병소의 원인"
   - url: "https://www.nature.com/articles/s41415-019-1004-1"
     title: "영국치과저널(BDJ 2019): 치아 목 부분 마모와 씹는 힘의 근거"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/dental-erosion"

@@ -77,9 +77,9 @@ approach:
     experience: ["부분 마취", "뽑으며 병소도 제거"]
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/aaeconsensusconferencerecommendeddiagnosticterminology.pdf"
-    title: "미국근관치료학회(AAE): 진단 용어 합의(원래 출처)"
+    title: "미국근관치료학회(AAE): 진단 용어 합의"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "StatPearls(NCBI Bookshelf): 원래 출처"
+    title: "StatPearls(NCBI Bookshelf) 자료"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"
     title: "MSD 매뉴얼 전문가판: 치수염의 합병증, 근관치료 뒤 뼈 회복"
   - url: "https://www.amc.seoul.kr/asan/mobile/healthinfo/disease/diseaseDetail.do?contentId=31550"

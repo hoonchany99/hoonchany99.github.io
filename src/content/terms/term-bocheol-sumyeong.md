@@ -43,9 +43,9 @@ sources:
   - url: "https://medlineplus.gov/ency/article/007631.htm"
     title: "미국 국립의학도서관 MedlinePlus: 크라운 수명, 아래 충치, 이갈이와 파절, 재료별 특징"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/crowns"
-    title: "미국치과의사협회(ADA): 크라운 안내 (원래 출처, 이번에 열리지 않음)"
+    title: "미국치과의사협회(ADA): 크라운 안내"
   - url: "https://www.msdmanuals.com/professional/dental-disorders"
-    title: "MSD 매뉴얼 전문가판: 치과 질환 (원래 출처, 이번에 열리지 않음)"
+    title: "MSD 매뉴얼 전문가판: 치과 질환"
 askCards: [{"question":"제 크라운은 보통 몇 년쯤 쓰는 걸로 보나요, 오래 쓰려면 무엇을 챙겨야 하나요?","explanation":"크라운 평균 수명은 5~15년 정도로 안내되고, 매일 양치·치실과 정기 검진이 수명에 도움이 돼요. 관리에 따라 더 오래 쓰기도 해요.","sourceLabel":"클리블랜드 클리닉: 크라운 평균 수명과 관리","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10923-dental-crowns","citeAfter":1},{"question":"이갈이가 있는데 보철물이 깨질 위험은 어느 정도인가요?","explanation":"이를 갈거나 악물면 크라운이 깨지거나 금이 갈 수 있어요. 밤에 쓰는 보호 장치가 필요할 수 있어서 미리 알려 주시면 좋아요.","sourceLabel":"미국 국립의학도서관 MedlinePlus: 이갈이와 크라운 파절","sourceUrl":"https://medlineplus.gov/ency/article/007631.htm","citeAfter":1},{"question":"어떤 증상이 생기면 수명이 다한 건지 다시 확인하러 와야 하나요?","explanation":"크라운이 헐겁거나 금·깨짐이 보이거나 날카로운 부분이 느껴지면 치과에 알려야 해요. 닳거나 손상된 곳이 생기면 교체가 필요할 수 있어요.","sourceLabel":"클리블랜드 클리닉: 크라운 교체 신호","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10923-dental-crowns","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

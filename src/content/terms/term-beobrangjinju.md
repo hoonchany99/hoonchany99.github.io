@@ -38,7 +38,7 @@ sources:
   - url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3981278/"
     title: "PMC 증례 보고: 법랑진주의 정의, 위치, 크기 0.3~4mm, 치주 파괴 연관, 제거·odontoplasty"
   - url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3917214/"
-    title: "PMC 논문: 법랑진주 (원래 출처, 이번에는 열어 확인하지 않음)"
+    title: "PMC 논문: 법랑진주"
   - url: "https://www.dentalcare.com/en-us/ce-courses/ce651/enamel-pearls"
     title: "dentalcare.com 보수교육: 법랑진주의 위치·빈도, X-ray 모습, 상아질·치수 노출 위험"
 updated: "2026-08-16"

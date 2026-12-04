@@ -53,7 +53,7 @@ sources:
     title: "Journal of Clinical Periodontology 2022 체계적 문헌고찰: 치근 피개술과 시린 증상"
   - url: "https://europepmc.org/article/MED/30980404"
     title: "Journal of Clinical Periodontology 2019 체계적 문헌고찰: 치근 피개의 장기 안정성"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"제 잇몸은 뿌리를 어디까지 덮을 수 있는 상태인가요?","explanation":"치아 사이 조직이 얼마나 남았는지로 나눈 분류가 치근을 덮는 결과를 예측하는 데 쓰여요.","sourceLabel":"잇몸 퇴축 분류와 치근 피개 결과 연구 초록","sourceUrl":"https://europepmc.org/article/MED/21507033","citeAfter":1},{"question":"어떤 방법을 권하시고, 조직은 어디서 가져오나요?","explanation":"치주과에서는 흔히 입천장 조직을 옮기고, 경우에 따라 대체 이식재를 써요(미국 기준).","sourceLabel":"클리블랜드 클리닉: 잇몸 이식 수술","sourceUrl":"https://my.clevelandclinic.org/health/treatments/23504-gum-graft-surgery","citeAfter":1},{"question":"시린 증상도 줄어들까요?","explanation":"무작위 시험들을 모아 보면 수술로 뿌리를 덮은 뒤 시린 증상이 줄어든 것과 관련이 있었어요. 모든 사람에게 같은 결과는 아니에요.","sourceLabel":"치근 피개술과 시린 증상 체계적 문헌고찰","sourceUrl":"https://europepmc.org/article/MED/35634650","citeAfter":1},{"question":"시간이 지나면 다시 내려갈 수 있나요?","explanation":"2년 이상 본 연구를 모아 보면, 수술 방법에 따라 덮은 정도가 시간이 지나며 줄기도 했어요.","sourceLabel":"치근 피개 장기 안정성 체계적 문헌고찰","sourceUrl":"https://europepmc.org/article/MED/30980404","citeAfter":1}]
 relatedTerms:
   - gum-graft

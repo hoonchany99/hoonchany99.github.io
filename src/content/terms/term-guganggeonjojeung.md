@@ -53,6 +53,7 @@ relatedTerms:
   - cavity
   - chiyag
   - halitosis
+  - chimsaemyeom
 relatedPosts:
   []
 ---

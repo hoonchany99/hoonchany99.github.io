@@ -56,6 +56,7 @@ relatedTerms:
   - all-on-4
   - osseointegration
   - impeulranteu-gwanri
+  - eotaechimeonteu-uichi
 relatedPosts:
   []
 ---

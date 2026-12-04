@@ -35,6 +35,7 @@ relatedTerms:
   - chiju-nongyang
   - gugang-jeommagha-seomyujeung
   - cavity
+  - geunmaggangeug-gamyeom
 relatedPosts:
   []
 ---

@@ -52,6 +52,7 @@ relatedTerms:
   - prosthesis
   - sealant
   - honhabchiyeolgi-munje
+  - geodaechi
 relatedPosts:
   []
 ---

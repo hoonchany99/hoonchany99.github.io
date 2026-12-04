@@ -34,6 +34,7 @@ relatedTerms:
   - gyojeongyong-waieo
   - aggyojeong-susul
   - gineungjeog-gyojeong-jangchi
+  - geomiseumail
 relatedPosts:
   []
 ---

@@ -52,6 +52,7 @@ relatedTerms:
   - cavity
   - root-canal
   - implant
+  - chimsaemyeom
 relatedPosts:
   []
 ---

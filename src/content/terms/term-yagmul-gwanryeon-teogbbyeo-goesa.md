@@ -54,6 +54,7 @@ relatedTerms:
   - chisu-goesa
   - geubseong-goesaseong-gweyangseong-chieunyeom
   - yagmul-alrereugiwa-chigwa
+  - goldagongjeung-hwanja-chigwa
 relatedPosts:
   []
 ---

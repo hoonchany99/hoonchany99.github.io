@@ -50,6 +50,7 @@ relatedTerms:
   - bogjab-balchi
   - chieun-chulhyeol
   - dry-socket
+  - dansun-balchi
 relatedPosts:
   []
 ---

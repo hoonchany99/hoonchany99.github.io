@@ -72,6 +72,7 @@ relatedTerms:
   - periodontal-pocket
   - scaling
   - chissoljil
+  - geubseong-goesaseong-gweyangseong-chieunyeom
 relatedPosts:
   - slug: bad-breath
     title: "입냄새제거방법, 이것만 아시면 됩니다."

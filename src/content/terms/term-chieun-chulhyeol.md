@@ -84,13 +84,14 @@ sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy"
     title: "미국치과의사협회(ADA): 임신 중 어느 시기에도 예방·진단·치료와 국소마취가 안전"
 askCards: [{"question":"제 출혈은 치은염 단계인가요, 잇몸뼈까지 확인해야 하나요?","explanation":"미국 MedlinePlus는 치과에서 탐침으로 잇몸을 살펴 치은염인지 치주염인지 가린다고 안내해요. 뼈까지 번졌는지 보려고 방사선 사진을 찍기도 해요.","sourceLabel":"미국 MedlinePlus: 탐침 검사와 방사선 사진","sourceUrl":"https://medlineplus.gov/ency/article/001056.htm","citeAfter":2},{"question":"지금 먹는 약이나 몸 상태가 출혈과 관련이 있나요?","explanation":"잇몸 출혈은 혈액을 묽게 하는 약, 출혈 질환, 비타민 부족, 임신과도 관련될 수 있어요. 먹는 약은 의료진과 상의 없이 바꾸지 않아요.","sourceLabel":"미국 MedlinePlus: 약·질환·임신 원인, 상의 없이 약 변경 금지","sourceUrl":"https://medlineplus.gov/ency/article/003062.htm","citeAfter":1},{"question":"얼마나 지켜보고 다시 와야 하나요?","explanation":"미국 기준 안내에서는 2주가 지나도 나아지지 않는 출혈은 치과 진료를 예약하라고 해요.","sourceLabel":"클리블랜드 클리닉: 2주 안에 나아지지 않으면 치과 방문","sourceUrl":"https://my.clevelandclinic.org/health/symptoms/24908-bleeding-gums","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - gingivitis
   - scaling
   - scaling-root-planing
   - calculus
   - imsinseong-chieunyeom
+  - geubseong-goesaseong-gweyangseong-chieunyeom
 relatedPosts:
   []
 ---

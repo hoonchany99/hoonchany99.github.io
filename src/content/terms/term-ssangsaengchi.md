@@ -35,6 +35,8 @@ relatedTerms:
   - root-canal
   - implant
   - wisdom-tooth
+  - chinaechi
+  - geodaechi
 relatedPosts:
   []
 ---

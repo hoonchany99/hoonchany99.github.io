@@ -36,6 +36,7 @@ relatedTerms:
   - implant
   - wisdom-tooth
   - chieun-nongyang
+  - chimsaemyeom
 relatedPosts:
   []
 ---

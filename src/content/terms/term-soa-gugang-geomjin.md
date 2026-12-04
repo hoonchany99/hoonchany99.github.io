@@ -35,6 +35,7 @@ relatedTerms:
   - dental-checkup
   - gugang-alrereugi-jeunghugun
   - gugang-baegsaeg-haemyeonsang-moban
+  - eorini-chungchi-yebang
 relatedPosts:
   []
 ---

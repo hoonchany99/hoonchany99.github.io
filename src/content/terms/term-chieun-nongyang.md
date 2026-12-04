@@ -78,7 +78,7 @@ sources:
     title: "영국 NHS: 치과 농양은 급히 치료가 필요하고 저절로 사라지지 않음"
 compare: {"title":"헷갈리는 말과 차이","columns":["치은 농양","치주 농양"],"rows":[{"label":"생기는 곳","cells":["잇몸 가장자리나 치아 사이 잇몸","치주염과 연결된 치주낭"]},{"label":"흔한 계기","cells":["박힌 이물질","이미 있던 깊은 치주낭"]}]}
 askCards: [{"question":"이 부기가 잇몸 표면의 농양인가요, 치주낭이나 치아에서 온 건가요?","explanation":"치주 농양은 치주염과 연결된 치주낭에서 생기고, 치은 농양은 가장자리 연조직에만 생겨요. 그래서 어디에서 시작했는지 확인해야 해요.","sourceLabel":"급성 잇몸 병변 문헌 고찰(2024, Europe PMC): 치은 농양과 치주 농양의 구분","sourceUrl":"https://europepmc.org/article/PMC/PMC11407791","citeAfter":1},{"question":"고름을 뺀 뒤에는 언제 다시 확인하나요?","explanation":"한 문헌 고찰은 하루 뒤 다시 평가하고, 충분히 가라앉았으면 남은 스케일링을 시작한다고 정리해요.","sourceLabel":"급성 잇몸 병변 문헌 고찰(2024, Europe PMC): 하루 뒤 재평가","sourceUrl":"https://europepmc.org/article/PMC/PMC11407791","citeAfter":1},{"question":"당뇨 같은 몸 상태를 함께 확인해야 하나요?","explanation":"조절되지 않는 당뇨는 잇몸 자극의 영향을 키워 급성 잇몸 농양이 생기기 쉽게 해요. 당뇨가 있으면 알려 주세요.","sourceLabel":"MSD 매뉴얼 전문가판: 당뇨와 급성 잇몸 농양","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders/gingivitis","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chiju-nongyang
   - jeolgae-baenong

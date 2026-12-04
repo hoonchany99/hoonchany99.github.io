@@ -88,7 +88,7 @@ sources:
     title: "영국 레스터 대학병원 NHS: 근관치료 중 X-ray, 방문 횟수, 천공 위험, 크라운"
   - url: "https://my.clevelandclinic.org/health/diseases/21628-fractured-tooth-cracked-tooth"
     title: "클리블랜드 클리닉: 세로 치근 파절, 진단 검사"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"가로로 부러진 건가요, 세로로 갈라진 건가요? 위치는 어디인가요?","explanation":"가로 치근 파절은 위치에 따라 고정 기간이 달라요. 잇몸 가까운 곳이면 더 오래, 최대 4개월까지 고정하기도 해요(국제외상치과학회 기준).","sourceLabel":"국제외상치과학회(IADT) 2020 지침","sourceUrl":"https://eprints.whiterose.ac.uk/161684/1/IADT%20guidelines%20-%20Fractures%20and%20luxations.pdf","citeAfter":1},{"question":"고정 뒤에는 언제 다시 와야 하고, 어떤 신호가 있으면 바로 와야 하나요?","explanation":"치근 파절은 4주, 6~8주, 4개월, 6개월, 1년 뒤에 확인하고, 이후에도 5년 이상 해마다 보도록 안내돼요.","sourceLabel":"국제외상치과학회(IADT) 2020 지침","sourceUrl":"https://eprints.whiterose.ac.uk/161684/1/IADT%20guidelines%20-%20Fractures%20and%20luxations.pdf","citeAfter":1},{"question":"세로 파절인지 확실하지 않다면 어떤 검사를 더 하나요?","explanation":"X-ray에 선이 늘 보이지는 않아요. 검사로 확정하기 어려우면 잇몸을 열어 직접 보는 방법이 선택지가 돼요.","sourceLabel":"세로 치근 파절 문헌고찰","sourceUrl":"https://europepmc.org/article/MED/34945847","citeAfter":1}]
 relatedTerms:
   - chigeun

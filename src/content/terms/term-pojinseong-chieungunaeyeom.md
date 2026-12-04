@@ -35,6 +35,7 @@ relatedTerms:
   - geubseong-goesaseong-gweyangseong-chieunyeom
   - gunaeyeom
   - imsinseong-chieunyeom
+  - dahyeonghongban
 relatedPosts:
   []
 ---

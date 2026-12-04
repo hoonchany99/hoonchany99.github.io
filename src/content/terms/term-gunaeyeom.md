@@ -52,6 +52,7 @@ relatedTerms:
   - denture
   - jaebalseong-apeuta-gunaeyeom
   - pojinseong-chieungunaeyeom
+  - dahyeonghongban
 relatedPosts:
   []
 ---

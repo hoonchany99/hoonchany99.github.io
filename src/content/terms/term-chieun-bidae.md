@@ -48,13 +48,14 @@ sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders/gingivitis"
     title: "MSD 매뉴얼 전문가판: 약을 끊기 어려우면 집 관리와 잦은 전문 세정이 대개 증식을 줄임"
 askCards: [{"question":"제 잇몸이 커진 원인은 무엇으로 보이나요? 약이나 몸 상태와 관련이 있나요?","explanation":"원인은 염증, 약, 호르몬 변화, 유전 등 여러 가지예요. 진단할 때는 병력을 확인하고, 필요하면 조직검사로 다른 질환을 가려요.","sourceLabel":"클리블랜드 클리닉: 원인 종류와 진단 과정","sourceUrl":"https://my.clevelandclinic.org/health/diseases/gingival-hyperplasia","citeAfter":2},{"question":"지금 드시는 약이 관련 있다면 누구와 어떻게 상의해야 하나요?","explanation":"미국 기준 안내에서는 약이 관련되면 처방한 의사에게 약이나 용량을 바꿀 수 있는지 물어볼 수 있다고 해요. 약은 스스로 끊지 마세요.","sourceLabel":"클리블랜드 클리닉: 관련 약은 의료진과 변경·용량 상의","sourceUrl":"https://my.clevelandclinic.org/health/diseases/gingival-hyperplasia","citeAfter":1},{"question":"수술 전에 먼저 해 볼 관리는 무엇인가요?","explanation":"약을 끊기 어려울 때는 집 관리를 보강하고 적어도 3개월마다 전문 세정을 받으면 대개 증식이 줄어든다고 해요. 남는 과한 조직은 잘라낼 수 있어요.","sourceLabel":"MSD 매뉴얼 전문가판: 집 관리와 3개월 이내 간격 전문 세정, 필요 시 절제","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders/gingivitis","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - yagmulseong-chieun-jeungsig
   - chieun-seomyujongjeung
   - chieun-jeoljesul
   - imsinseong-chieunyeom
   - gingivitis
+  - geomiseumail
 relatedPosts:
   []
 ---

@@ -35,6 +35,7 @@ relatedTerms:
   - 2geub-bujeonggyohab
   - 3geub-bujeonggyohab
   - bandaegyohab
+  - gaebanggyohab
 relatedPosts:
   []
 ---

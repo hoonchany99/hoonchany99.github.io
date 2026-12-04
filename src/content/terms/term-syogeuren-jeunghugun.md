@@ -35,6 +35,7 @@ relatedTerms:
   - gugang-alrereugi-jeunghugun
   - cavity
   - root-canal
+  - chimsaemyeom
 relatedPosts:
   []
 ---

@@ -52,13 +52,14 @@ sources:
     title: "학술 종설(Cureus 2024): 치관 연장술의 적응증·금기·치유"
 compare: {"title":"헷갈리는 말과 차이","columns":["치관 연장술","치은 절제술"],"rows":[{"label":"주로 하는 이유","cells":["치아가 짧아 때우거나 씌우기 어려울 때","남거나 자란 잇몸을 없앨 때"]},{"label":"다루는 범위","cells":["잇몸, 필요하면 잇몸뼈까지","주로 잇몸"]}]}
 askCards: [{"question":"제 치아는 왜 이 수술이 필요하고, 안 하면 어떤 방법이 있나요?","explanation":"치관 연장술은 잇몸 아래에 있는 치아를 더 드러내 때우거나 크라운을 씌우기 쉽게 하려고 해요.","sourceLabel":"영국 케임브리지대학병원 NHS: 수술 목적","sourceUrl":"https://www.cuh.nhs.uk/patient-information/crown-lengthening-surgery/","citeAfter":1},{"question":"잇몸만 다듬나요, 뼈도 다듬나요? 남는 뿌리와 옆 치아는 괜찮을까요?","explanation":"치관과 치근의 길이 비율이 부족하거나 옆 치아 잇몸 조직을 해칠 수 있는 경우는 이 수술의 금기로 꼽혀요.","sourceLabel":"학술 종설(Cureus 2024): 금기 상황","sourceUrl":"https://europepmc.org/article/MED/39628744","citeAfter":1},{"question":"최종 크라운은 언제 만들 수 있나요?","explanation":"잇몸이 아물며 더 내려갈 수 있어서 최종 때움이나 크라운은 수술 몇 달 뒤로 미루는 경우가 많아요(영국 병원 안내).","sourceLabel":"영국 케임브리지대학병원 NHS: 보철 시기","sourceUrl":"https://www.cuh.nhs.uk/patient-information/crown-lengthening-surgery/","citeAfter":1},{"question":"수술 뒤 생길 수 있는 불편이나 부작용은 무엇인가요?","explanation":"통증·붓기·멍·출혈·감염, 시림이 생길 수 있고 드물게 감각 이상이 생길 수 있어요.","sourceLabel":"영국 케임브리지대학병원 NHS: 위험","sourceUrl":"https://www.cuh.nhs.uk/patient-information/crown-lengthening-surgery/","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chigwan
   - chieun-jeoljesul
   - crown
   - post-core
   - chigeun
+  - geomiseumail
 relatedPosts:
   []
 ---

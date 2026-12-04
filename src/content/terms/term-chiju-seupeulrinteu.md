@@ -50,7 +50,7 @@ sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders"
     title: "MSD 매뉴얼 전문가판: 치주 질환 목차(원래 출처)"
 askCards: [{"question":"묶는 목적이 씹기 편하게 하려는 건가요, 치료를 돕기 위한 건가요?","explanation":"흔들리는 치아의 임시 고정은 편안함을 높이고 치주 치료를 돕기 위해 고려할 수 있어요(유럽 기준).","sourceLabel":"유럽치주연맹(EFP) 4기 사례 요약","sourceUrl":"https://www.efp.org/fileadmin/uploads/efp/Documents/Other_publications/Clinical_guidelines/Treatment-StageIVperiodontitis-CaseType-01_AAFF.pdf","citeAfter":1},{"question":"묶으면 치아를 더 오래 쓸 수 있다고 기대해도 되나요?","explanation":"진행된 치주염의 흔들리는 치아에서 고정이 치아 생존을 높인다는 결과는 확인되지 않았고, 근거 수준도 낮아요.","sourceLabel":"체계적 문헌고찰(2022): 치아 고정","sourceUrl":"https://europepmc.org/article/MED/34854115","citeAfter":1},{"question":"묶은 뒤 치아 사이는 무엇으로 어떻게 닦나요?","explanation":"잇몸 염증이 있으면 치아 사이 청소법을 전문가에게 배우고, 가능하면 치간칫솔을 쓰도록 권고돼요(유럽 기준).","sourceLabel":"유럽치주연맹(EFP) 지침: 치간 청소","sourceUrl":"https://europepmc.org/article/PMC/PMC7891343","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - splint
   - periodontitis

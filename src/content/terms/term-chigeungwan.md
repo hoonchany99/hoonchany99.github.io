@@ -62,7 +62,7 @@ sources:
   - url: "https://uthscsa.edu/utdentistry/services/apicoectomy"
     title: "UT 헬스 샌안토니오 치과: 치근단절제술"
 askCards: [{"question":"이 치아는 뿌리와 근관이 몇 개이고, 휘거나 갈라진 부분이 있나요?","explanation":"근관은 치아마다 개수와 갈라지는 방식이 다양하고, 옆으로 난 부근관도 있어요.","sourceLabel":"학술 종설: 근관 형태의 다양성","sourceUrl":"https://europepmc.org/article/PMC/PMC7024718","citeAfter":1},{"question":"치료는 보통 몇 번 방문해야 하나요?","explanation":"신경치료는 보통 1~2번 방문으로 안내돼요(미국 기준).","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 방문 횟수","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/root-canals","citeAfter":1},{"question":"치료 뒤에도 아프면 어떤 것을 다시 확인하나요?","explanation":"증상이 계속되면 놓친 근관이 있는지 보고 다시 치료하는 경우가 많고, 턱관절 문제나 치아 균열 같은 다른 원인도 함께 따져요.","sourceLabel":"MSD 매뉴얼 전문가판: 증상이 계속될 때","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - root-canal
   - root-canal-re

@@ -84,7 +84,7 @@ sources:
   - url: "https://my.clevelandclinic.org/health/diseases/22753-gum-recession"
     title: "클리블랜드 클리닉: 잇몸 퇴축"
 askCards: [{"question":"제 치아가 파인 원인으로 무엇을 먼저 봐야 하나요?","explanation":"씹는 힘만으로 생긴다는 근거는 제한적이라, 여러 요인이 겹친 것으로 보는 게 맞다는 검토가 있어요.","sourceLabel":"영국치과저널(BDJ 2019): 다요인과 교합력 근거","sourceUrl":"https://www.nature.com/articles/s41415-019-1004-1","citeAfter":1},{"question":"지금 때워야 하나요, 지켜봐도 되나요?","explanation":"병소가 약 1.5mm 이상 깊어지면 수복을 권하는 의견이 있어요.","sourceLabel":"학술 종설(2024): 수복 시점","sourceUrl":"https://europepmc.org/article/MED/39503710","citeAfter":1},{"question":"교합을 다듬는 치료를 하기 전에 무엇을 알아야 하나요?","explanation":"교합력이 이 병소를 만든다는 근거는 제한적이라, 교합 치료를 정하기 전에 다른 원인도 함께 확인하는 게 좋아요.","sourceLabel":"영국치과저널(BDJ 2019): 교합력 근거의 한계","sourceUrl":"https://www.nature.com/articles/s41415-019-1004-1","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chia-mamojeung
   - gwaminseong-sangajil

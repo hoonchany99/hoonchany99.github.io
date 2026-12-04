@@ -57,7 +57,7 @@ sources:
     title: "클리블랜드 클리닉: 신경치료 과정과 회복"
 compare: {"title":"헷갈리는 말과 차이","columns":["치관","크라운(보철)"],"rows":[{"label":"무엇인가","cells":["원래 내 치아에서 잇몸 위로 나온 부분","치아 위에 씌우는 인공 덮개"]},{"label":"겉은","cells":["법랑질이 덮고 있어요","금속·도자기·레진 같은 재료로 만들어요"]}]}
 askCards: [{"question":"설명하신 크라운이 제 치아의 치관인가요, 씌우는 보철물인가요?","explanation":"치관은 잇몸 위로 보이는 내 치아 부분이고 겉은 법랑질로 덮여 있어요.","sourceLabel":"클리블랜드 클리닉: 치관의 뜻","sourceUrl":"https://my.clevelandclinic.org/health/body/24655-teeth","citeAfter":1},{"question":"제 어금니 홈에는 실란트 같은 관리가 필요한가요?","explanation":"실란트는 음식과 세균이 남기 쉬운 어금니 씹는 면에 입히는 얇은 보호막이고, 양치와 치실을 대신하지는 않아요(미국 기준).","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 실란트","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/sealants","citeAfter":1},{"question":"치아가 길어 보이는데 원인이 무엇인가요?","explanation":"잇몸 퇴축의 원인에는 치주질환, 너무 세게 닦는 습관, 이갈이, 타고난 얇은 잇몸 등이 있어요.","sourceLabel":"클리블랜드 클리닉: 퇴축 원인","sourceUrl":"https://my.clevelandclinic.org/health/diseases/22753-gum-recession","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - crown
   - chigeun

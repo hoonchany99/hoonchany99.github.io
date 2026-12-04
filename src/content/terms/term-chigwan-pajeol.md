@@ -108,7 +108,7 @@ sources:
   - url: "https://my.clevelandclinic.org/health/treatments/21759-root-canal"
     title: "클리블랜드 클리닉: 신경치료 과정과 회복"
 askCards: [{"question":"이 치아는 어느 층까지 깨졌고, 신경이 드러났나요?","explanation":"치아 파절은 법랑질만, 상아질 노출, 치수 노출로 나누고, 깊이에 따라 처치가 달라져요.","sourceLabel":"MSD 매뉴얼 전문가판: 깊이에 따른 구분","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/dental-emergencies/fractured-and-avulsed-teeth","citeAfter":1},{"question":"신경을 살리는 치료를 해 볼 수 있나요, 바로 신경치료를 해야 하나요?","explanation":"국제 외상치과학회 지침은 뿌리가 다 자란 치아에서도 부분 치수 절제 같은 보존 치료를 우선하고, 포스트가 필요하면 신경치료를 우선해요.","sourceLabel":"국제 외상치과학회(IADT) 2020 지침(미국소아치과학회 게재본): 치수 노출 파절 처치","sourceUrl":"https://www.aapd.org/media/policies_guidelines/e_fractures.pdf","citeAfter":1},{"question":"깨진 조각을 다시 붙일 수 있나요?","explanation":"조각이 있고 온전하면 다시 적신 뒤 치아에 붙일 수 있어요.","sourceLabel":"국제 외상치과학회(IADT) 2020 지침(미국소아치과학회 게재본): 조각 재부착","sourceUrl":"https://www.aapd.org/media/policies_guidelines/e_fractures.pdf","citeAfter":1},{"question":"앞으로 언제 다시 확인받아야 하나요?","explanation":"치수가 드러난 파절은 6~8주, 3개월, 6개월, 1년 뒤에 진찰과 X-ray 확인이 필요해요(국제 지침).","sourceLabel":"국제 외상치과학회(IADT) 2020 지침(미국소아치과학회 게재본): 추적 일정","sourceUrl":"https://www.aapd.org/media/policies_guidelines/e_fractures.pdf","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - tooth-fracture
   - chigeun-pajeol

@@ -39,9 +39,9 @@ faqs:
     answer: "교합 조정으로 턱관절 증상이 좋아진다는 근거는 부족해요. 도움이 되는지 해가 되는지가 아직 분명하지 않아서, 턱관절 증상이 있다면 따로 상담받는 것이 좋아요."
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/crowns"
-    title: "미국치과의사협회(ADA): 크라운 (원래 출처, 이번에는 주소가 열리지 않음)"
+    title: "미국치과의사협회(ADA): 크라운"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/temporomandibular-disorders"
-    title: "MSD 매뉴얼 전문가판: 턱관절 장애 (원래 출처, 이번에는 열어 확인하지 않음)"
+    title: "MSD 매뉴얼 전문가판: 턱관절 장애"
   - url: "https://www.dentaleconomics.com/science-tech/article/14069439/getting-the-bite-right-7-tips-to-achieving-proper-occlusion"
     title: "Dental Economics: 높은 교합의 증상, 교합지 사용, 마취 전 기록"
   - url: "https://medlineplus.gov/ency/article/007631.htm"

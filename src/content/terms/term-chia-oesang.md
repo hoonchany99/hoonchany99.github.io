@@ -51,9 +51,9 @@ sources:
   - url: "https://my.clevelandclinic.org/health/diseases/10958-tooth-discoloration"
     title: "클리블랜드 클리닉: 외상과 치아 신경 괴사에 따른 변색"
   - url: "https://onlinelibrary.wiley.com/doi/10.1111/edt.12573"
-    title: "Dental Traumatology(IADT 2020 지침 정식 게재본, 원래 출처)"
+    title: "Dental Traumatology(IADT 2020 지침 정식 게재본)"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK539876/"
-    title: "NCBI Bookshelf(StatPearls, 원래 출처, 확인 절차 화면에 막혀 열지 못함)"
+    title: "NCBI Bookshelf(StatPearls)"
 askCards: [{"question":"다친 치아가 깨짐·흔들림·밀림 중 어느 종류인지, 종류에 따라 치료가 어떻게 달라지나요?","explanation":"깨진 치아는 조각을 붙이거나 치아색 재료로 채우고, 신경이 다쳤다면 신경치료가 필요할 수 있어요. 밀리거나 흔들린 치아는 제자리에 맞춰 고정해요.","sourceLabel":"미국근관치료학회(AAE): 치아 외상","sourceUrl":"https://www.aae.org/patients/dental-symptoms/trauma/","citeAfter":1},{"question":"겉으로 멀쩡해도 앞으로 확인할 것이 있나요?","explanation":"가벼운 외상도 이웃 치아에 숨은 손상이 있을 수 있어요. 뿌리가 녹는 흡수가 생길 수 있어서 최대 5년까지 정기적으로 확인해요.","sourceLabel":"미국근관치료학회(AAE): 치아 외상","sourceUrl":"https://www.aae.org/patients/dental-symptoms/trauma/","citeAfter":1},{"question":"영구치와 유치는 외상 처치가 어떻게 다른가요?","explanation":"빠진 영구치는 가능하면 바로 다시 심지만, 빠진 유치는 아래 영구치를 다칠 수 있어서 보통 다시 심지 않아요.","sourceLabel":"미국근관치료학회(AAE): 유치 외상","sourceUrl":"https://www.aae.org/patients/dental-symptoms/trauma/","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

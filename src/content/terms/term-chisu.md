@@ -36,9 +36,9 @@ faqs:
     answer: "자연 상태에서는 다시 자라지 않아요. 그래서 치수를 없앤 자리는 치과 재료로 채워요."
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013 (원래 출처, 이번에는 열지 않음)"
+    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "NCBI Bookshelf NBK551627 (원래 출처, 로봇 확인 때문에 이번에는 열지 않음)"
+    title: "NCBI Bookshelf NBK551627"
   - url: "https://my.clevelandclinic.org/health/body/24659-tooth-pulp"
     title: "클리블랜드 클리닉 치수: 치아 가장 안쪽의 신경·혈관·특수 세포·결합조직, 치수강은 치관의 주된 공간이고 근관은 뿌리 끝까지 이어짐, 치수의 신경은 온도·압력 변화를 느끼고 조직은 치아에 영양을 줌"
   - url: "https://europepmc.org/article/MED/33330507"

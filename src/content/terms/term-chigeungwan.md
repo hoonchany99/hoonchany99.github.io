@@ -36,9 +36,9 @@ faqs:
     answer: "가벼운 통증이나 예민함이 남을 수 있고, 보통은 일주일 안에 나아지는데 사람마다 달라요. 그보다 오래가거나 통증이 더 심해지면 치과에 연락해 주세요."
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE): 근관 진단 자료 (기존 참고 자료)"
+    title: "미국근관치료학회(AAE): 근관 진단 자료"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "NCBI Bookshelf NBK551627 (기존 참고 자료)"
+    title: "NCBI Bookshelf NBK551627"
   - url: "https://www.mouthhealthy.org/all-topics-a-z/root-canals"
     title: "미국치과의사협회(ADA) MouthHealthy: 신경치료"
   - url: "https://europepmc.org/article/MED/34547454"

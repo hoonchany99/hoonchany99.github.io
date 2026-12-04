@@ -60,7 +60,7 @@ sources:
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 차41 발치술·다245-1 치과 CT 급여 기준"
   - url: "https://www.msdmanuals.com/professional/dental-disorders"
-    title: "MSD 매뉴얼 전문가판: 치과 질환 (원래 출처, 이번에 열리지 않음)"
+    title: "MSD 매뉴얼 전문가판: 치과 질환"
 askCards: [{"question":"제 치아는 왜 단순 발치가 아니라 복잡 발치가 필요한가요?","explanation":"치아가 잇몸에 덮여 있으면 잇몸을 열고, 필요하면 주변 뼈를 일부 제거하거나 치아를 조각내서 빼요. 어떤 단계가 필요한지는 치아의 위치와 뿌리 모양에 따라 달라져요.","sourceLabel":"케임브리지대학병원(NHS): 수술 발치 단계","sourceUrl":"https://www.cuh.nhs.uk/patient-information/patient-information-and-consent-to-surgical-removal-of-impacted-wisdom-teeth/","citeAfter":1},{"question":"신경과 얼마나 가까운지 어떻게 확인하고, 가까우면 다른 방법이 있나요?","explanation":"신경과 뿌리의 관계를 입체로 보기 위해 콘빔 CT를 찍기도 해요. 뿌리가 신경에 아주 가까우면 치아 윗부분만 제거하고 뿌리를 남기는 방법을 제안할 수 있어요.","sourceLabel":"케임브리지대학병원(NHS): 신경 확인과 코로넥토미","sourceUrl":"https://www.cuh.nhs.uk/patient-information/patient-information-and-consent-to-surgical-removal-of-impacted-wisdom-teeth/","citeAfter":1},{"question":"마취는 어떤 방법으로 하고, 붓기는 얼마나 가나요?","explanation":"기본은 국소마취이고, 까다롭거나 불안이 크면 진정이나 전신마취를 쓰기도 해요. 붓기는 보통 2~3일에 걸쳐 가장 커졌다가 줄어들어요.","sourceLabel":"영국 국민보건서비스(NHS): 사랑니 발치의 마취 방법","sourceUrl":"https://www.nhs.uk/conditions/wisdom-tooth-removal/","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

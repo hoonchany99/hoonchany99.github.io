@@ -38,7 +38,7 @@ sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/toothpastes"
     title: "미국치과의사협회(ADA) 치약: 불소·연마제·세정 성분·시린 이 성분·RDA"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/sensitive-teeth"
-    title: "미국치과의사협회(ADA) 시린 이 (원래 출처, 이번에는 주소가 열리지 않음)"
+    title: "미국치과의사협회(ADA) 시린 이"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/fluoride-topical-and-systemic-supplements"
     title: "미국치과의사협회(ADA) 불소: 국소 불소와 불소 치약"
   - url: "https://www.mouthhealthy.org/all-topics-a-z/toothpaste"

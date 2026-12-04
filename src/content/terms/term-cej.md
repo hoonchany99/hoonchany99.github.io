@@ -48,9 +48,9 @@ sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/approach-to-the-dental-patient/dental-anatomy-and-development"
     title: "MSD 매뉴얼 전문가판: 치관의 법랑질, 치근의 백악질"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
-    title: "NCBI Bookshelf NBK546686 (원래 출처, 확인 화면이 떠서 열지 못함: 사람 확인 필요)"
+    title: "NCBI Bookshelf NBK546686"
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "미국치주과학회(AAP) 학술지 논문 JPER.19-0337 (원래 출처, 접근이 막혀 열지 못함: 사람 확인 필요)"
+    title: "미국치주과학회(AAP) 학술지 논문 JPER.19-0337"
 askCards: [{"question":"제 잇몸 검사에서 CEJ 기준으로 퇴축은 몇 mm이고 부착 소실은 어느 정도인가요?","explanation":"부착 소실은 CEJ 같은 고정된 기준점에서 재기 때문에, 부기나 퇴축에 영향을 받는 치주낭 깊이보다 안정적인 지표로 쓰여요.","sourceLabel":"미국치과의사협회(ADA) 청구 안내: 부착 소실 측정","sourceUrl":"https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/practice/dental-insurance/ada_claims_submission_scaling_and_root_planing_longversion.pdf","citeAfter":1},{"question":"CEJ 쪽이 드러났다면 원인이 무엇이고, 시림과 충치는 어떻게 관리하나요?","explanation":"잇몸이 내려가 드러난 뿌리 표면은 법랑질보다 무른 백악질로 덮여 충치가 생기기 쉬워요. 시림은 시린 이용 치약, 불소 젤, 본딩 같은 방법으로 줄일 수 있어요.","sourceLabel":"클리블랜드 클리닉: 잇몸 퇴축과 뿌리 표면","sourceUrl":"https://my.clevelandclinic.org/health/diseases/22753-gum-recession","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

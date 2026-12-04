@@ -38,9 +38,9 @@ faqs:
     answer: "히알루론산 주사, 잇몸 조직 이식 같은 방법이 연구되고 있어요. 다만 결과가 고르지 않고, 어느 방법을 권할 만큼 근거가 충분하지 않다는 정리가 있어요. 틈의 원인을 먼저 확인한 뒤 상의하세요."
 sources:
   - url: "https://www.dentalcare.com/en-us/ce-courses/ce592/clinical-anatomy-of-the-healthy-gingival-unit"
-    title: "Dentalcare 보수교육 과정: 건강한 잇몸의 해부(원래 출처)"
+    title: "Dentalcare 보수교육 과정: 건강한 잇몸의 해부"
   - url: "https://pocketdentistry.com/1-anatomy-of-the-periodontium-2/"
-    title: "Pocket Dentistry: 치주 조직의 해부(원래 출처)"
+    title: "Pocket Dentistry: 치주 조직의 해부"
   - url: "https://europepmc.org/article/MED/1474471"
     title: "Journal of Periodontology 1992 연구 초록: 접촉점과 잇몸뼈 거리, 치간 유두"
   - url: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"

@@ -36,9 +36,9 @@ faqs:
     answer: "치과 X-ray의 방사선량은 매우 낮아서 해로운 영향이 생길 위험은 아주 작아요. 그래도 필요할 때만 찍는 것이 원칙이에요. 미국치과의사협회는 2024년부터 납 앞치마와 갑상선 보호대를 권하지 않는데, 국내 치과의 방침은 다를 수 있어요."
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays"
-    title: "미국치과의사협회(ADA): 치과 X-ray 안내(원래 출처, 이번에는 주소가 열리지 않음)"
+    title: "미국치과의사협회(ADA): 치과 X-ray 안내"
   - url: "https://www.msdmanuals.com/professional/dental-disorders"
-    title: "MSD 매뉴얼 전문가판: 치과 질환 목차(원래 출처)"
+    title: "MSD 매뉴얼 전문가판: 치과 질환 목차"
   - url: "https://my.clevelandclinic.org/health/diagnostics/11199-dental-x-rays"
     title: "클리블랜드 클리닉: 치과 X-ray 종류와 확인하는 것, 임신"
   - url: "https://yourhealth.leicestershospitals.nhs.uk/library/musculoskeletal-specialist-surgery-mss/restorative-dentistry-orthodontics/347-336-022019-root-canal-treatment/file"

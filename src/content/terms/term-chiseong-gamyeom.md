@@ -77,9 +77,9 @@ approach:
     experience: ["바로 응급실 가기", "직접 운전 피하기"]
 sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/dental-emergencies"
-    title: "MSD 매뉴얼 전문가판: 치과 응급 목차(원래 출처)"
+    title: "MSD 매뉴얼 전문가판: 치과 응급 목차"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK519574/"
-    title: "NCBI Bookshelf(StatPearls): 치성 감염 관련 자료(원래 출처)"
+    title: "NCBI Bookshelf(StatPearls): 치성 감염 관련 자료"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/dental-emergencies/overview-of-dental-emergencies"
     title: "MSD 매뉴얼 전문가판: 치과 감염의 확정 치료와 항생제 사용"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/common-dental-disorders/pulpitis"

@@ -43,7 +43,7 @@ sources:
   - url: "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-inflammatory-skin-disorders/erythema-multiforme"
     title: "MSD 매뉴얼 전문가판: 입술의 과녁 병변, 입천장·잇몸의 물집과 미란, 점막 병변은 흔히 아프고 먹는 데 지장을 줄 수 있음, 가장 흔한 원인은 단순포진 바이러스, 드물게 약물·백신·마이코플라스마"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK470259/"
-    title: "StatPearls(NCBI Bookshelf): 다형홍반 개요(원래 출처, 이번에는 열지 못함)"
+    title: "StatPearls(NCBI Bookshelf): 다형홍반 개요"
   - url: "https://www.msdmanuals.com/home/skin-disorders/hypersensitivity-and-reactive-skin-disorders/erythema-multiforme"
     title: "MSD 매뉴얼 일반인용: 손바닥·발바닥·팔다리·얼굴에 갑자기 생기는 좌우 대칭 과녁 모양 병변, 치료 없이 낫고, 한 번에 2~4주 이어질 수 있음"
   - url: "https://my.clevelandclinic.org/health/diseases/24475-erythema-multiforme"

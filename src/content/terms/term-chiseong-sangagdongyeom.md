@@ -75,7 +75,7 @@ sources:
   - url: "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/sinusitis"
     title: "MSD 매뉴얼 전문가판: 부비동염의 증상·진단·치료"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK547716/"
-    title: "NCBI Bookshelf(StatPearls): 치성 상악동염 관련 자료(원래 출처)"
+    title: "NCBI Bookshelf(StatPearls): 치성 상악동염 관련 자료"
   - url: "https://europepmc.org/article/MED/35619928"
     title: "World J Otorhinolaryngol Head Neck Surg(2022) 치성 상악동염 최신 고찰"
   - url: "https://europepmc.org/article/MED/33583151"

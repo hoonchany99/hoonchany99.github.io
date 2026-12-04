@@ -66,9 +66,9 @@ approach:
     experience: ["부분 마취", "빈자리 치료 계획"]
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "StatPearls(NCBI Bookshelf): 원래 출처"
+    title: "StatPearls(NCBI Bookshelf) 자료"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE): 근관치료 진단 자료(원래 출처)"
+    title: "미국근관치료학회(AAE): 근관치료 진단 자료"
   - url: "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6542"
     title: "질병관리청 국가건강정보포털: 근관치료 방법, 치근단 절제술, 합병증, 치료 후 관리"
   - url: "https://europepmc.org/article/MED/9206372"

@@ -89,7 +89,7 @@ approach:
     experience: ["전신마취 수술", "보통 18~24개월"]
 sources:
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "Journal of Periodontology 논문(원래 출처, 이번에는 열지 못함)"
+    title: "Journal of Periodontology 논문"
   - url: "https://www.aaoinfo.org/"
     title: "미국교정과학회(AAO): 교정 안내 첫 화면"
   - url: "https://europepmc.org/article/MED/32111273"

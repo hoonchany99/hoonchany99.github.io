@@ -41,9 +41,9 @@ faqs:
     answer: "먼저 입안을 살펴본 뒤 사진이 필요한지 판단해요. 사진은 충치, 낭종이나 종양, 잇몸병, 초기 뼈 소실 같은 것을 확인하는 데 쓰여요. 왜 필요한지 궁금하면 그 자리에서 물어보셔도 됩니다."
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays"
-    title: "미국치과의사협회(ADA): 치과 X-ray 안내 (원래 출처, 이번에는 주소가 열리지 않음)"
+    title: "미국치과의사협회(ADA): 치과 X-ray 안내"
   - url: "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan"
-    title: "미국산부인과학회(ACOG): 임신 중 구강 건강 관리 (원래 출처, 이번에는 열리지 않음)"
+    title: "미국산부인과학회(ACOG): 임신 중 구강 건강 관리"
   - url: "https://adanews.ada.org/huddles/a-look-at-dental-x-ray-radiation-safety-and-recommendations/"
     title: "미국치과의사협회(ADA) 뉴스: 교익·파노라마 선량, 임신 중 안전, 촬영 전 임상 검진"
   - url: "https://www.ada.org/en/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry"

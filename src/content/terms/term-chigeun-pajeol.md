@@ -73,9 +73,9 @@ approach:
     experience: ["부분 마취", "빈자리 치료 계획"]
 sources:
   - url: "https://onlinelibrary.wiley.com/doi/10.1111/edt.12573"
-    title: "Dental Traumatology: 국제외상치과학회 외상 지침, 영구치 완전 탈구 편(원래 출처)"
+    title: "Dental Traumatology: 국제외상치과학회 외상 지침, 영구치 완전 탈구 편"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE): 근관치료 진단 자료(원래 출처)"
+    title: "미국근관치료학회(AAE): 근관치료 진단 자료"
   - url: "https://eprints.whiterose.ac.uk/161684/1/IADT%20guidelines%20-%20Fractures%20and%20luxations.pdf"
     title: "국제외상치과학회(IADT) 2020 지침 파절·탈구편(저자 원고, 리즈대 저장소): 치근 파절 고정과 추적"
   - url: "https://europepmc.org/article/MED/34945847"

@@ -45,9 +45,9 @@ sources:
   - url: "https://www.perio.org/for-patients/periodontal-treatments-and-procedures/non-surgical-treatments/"
     title: "미국치주과학회(AAP): 비수술 치료와 유지 관리"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders"
-    title: "MSD 매뉴얼 전문가판: 치주 질환 목차(원래 출처)"
+    title: "MSD 매뉴얼 전문가판: 치주 질환 목차"
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "Journal of Periodontology: 치은 표현형과 치주 건강 유지에 관한 AAP 근거 검토(원래 출처)"
+    title: "Journal of Periodontology: 치은 표현형과 치주 건강 유지에 관한 AAP 근거 검토"
 compare: {"title":"헷갈리는 말과 차이","columns":["치근활택술","치주 소파술(치은 소파술)"],"rows":[{"label":"주로 다루는 곳","cells":["치아 뿌리 표면","주머니를 이루는 잇몸 안벽"]},{"label":"하는 일","cells":["치석과 오염된 층을 없애고 매끄럽게 해요","염증이 있는 안벽 조직을 긁어내요"]}]}
 askCards: [{"question":"제 경우 치근활택술에 더해 주머니 안벽까지 긁어내는 이유가 있나요?","explanation":"치주염의 얕은 형태의 치주낭에서는 치은 소파술을 더해도 치근활택술만 했을 때보다 주머니 깊이나 부착이 뚜렷이 좋아지지 않았어요(미국 기준).","sourceLabel":"미국치주과학회(AAP) 입장문: 치은 소파술","sourceUrl":"https://www.aapd.org/media/Policies_Guidelines/E_Plaque.pdf","citeAfter":1},{"question":"마취는 어떻게 하고, 몇 번에 나눠 하나요?","explanation":"깊은 잇몸치료는 국소마취를 하고, 상태에 따라 한 번에 하거나 두 번에 나눠 해요.","sourceLabel":"클리블랜드 클리닉: 치근활택술 과정","sourceUrl":"https://my.clevelandclinic.org/health/treatments/23983-tooth-scaling-and-root-planing","citeAfter":1},{"question":"치료 효과는 언제 다시 확인하고, 부족하면 다음 단계는 무엇인가요?","explanation":"비수술 치료로 잇몸 건강이 충분히 회복되지 않으면 잇몸수술을 권할 수 있어요.","sourceLabel":"미국치주과학회(AAP): 비수술 치료","sourceUrl":"https://www.perio.org/for-patients/periodontal-treatments-and-procedures/non-surgical-treatments/","citeAfter":1}]
 updated: "2026-11-30"

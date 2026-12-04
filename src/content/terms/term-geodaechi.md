@@ -36,7 +36,7 @@ faqs:
     answer: "드물게 유전 증후군에서 거대치가 함께 보일 수 있어요. 키·발달 같은 다른 걱정이 있다면 치과에 알려 주고 필요한 진료과와 상담하세요. 치아가 크다는 것만으로 질환을 뜻하지는 않아요."
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK563220/"
-    title: "StatPearls(NCBI Bookshelf): 치아 발육 이상 자료(원래 출처, 이번에는 열지 못함)"
+    title: "StatPearls(NCBI Bookshelf): 치아 발육 이상 자료"
   - url: "https://www.msdmanuals.com/professional/dental-disorders"
     title: "MSD 매뉴얼 전문가판: 치과 질환 목차"
   - url: "https://europepmc.org/article/MED/36899237"

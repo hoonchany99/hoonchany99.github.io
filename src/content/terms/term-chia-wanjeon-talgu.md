@@ -74,7 +74,7 @@ sources:
   - url: "https://www.adafoundation.org/-/media/project/ada-organization/ada/ada-org/files/resources/public-programs/give-kids-a-smile/ada_primary_permanent_toothdev_eng.pdf"
     title: "미국치과의사협회(ADA) 재단: 유치·영구치 발달 표(앞니 탈락·맹출 시기)"
   - url: "https://onlinelibrary.wiley.com/doi/10.1111/edt.12573"
-    title: "Dental Traumatology(IADT 2020 지침 정식 게재본, 원래 출처)"
+    title: "Dental Traumatology(IADT 2020 지침 정식 게재본)"
 compare: {"title":"영구치와 유치가 빠졌을 때","columns":["영구치","유치"],"rows":[{"label":"다시 심나요","cells":["가능하면 그 자리에서 바로 제자리에 심어요","다시 심지 않아요. 아래 영구치 싹을 다칠 수 있어요"]},{"label":"치과에는","cells":["바로 가요. 우유나 침에 담가 가요","바로 아이를 치과에 데려가요"]}]}
 askCards: [{"question":"빠진 지 시간이 많이 지났는데도 다시 심을 수 있나요?","explanation":"마른 채 60분이 넘으면 뿌리 세포가 살아 있기 어렵지만, 그래도 다시 심으면 모양과 잇몸뼈를 지키고 이후 치료 선택지를 열어 둘 수 있어요.","sourceLabel":"국제외상치의학회(IADT) 2020 지침","sourceUrl":"https://www.aapd.org/media/policies_guidelines/e_avulsion.pdf","citeAfter":1},{"question":"고정은 얼마나 하고 신경치료는 언제 시작하나요?","explanation":"다시 심은 영구치는 유연하게 보통 2주 정도 고정해요. 뿌리가 다 자란 치아는 재식 뒤 2주 안에 신경치료를 시작해요.","sourceLabel":"국제외상치의학회(IADT) 2020 지침","sourceUrl":"https://www.aapd.org/media/policies_guidelines/e_avulsion.pdf","citeAfter":1},{"question":"다시 심은 뒤 경과는 얼마나 자주, 얼마 동안 확인하나요?","explanation":"2주, 4주, 3개월, 6개월, 1년 뒤에 보고 이후 매년 최소 5년 이상 확인해요. 뿌리 끝이 덜 닫힌 어린 치아는 더 자주 봐요.","sourceLabel":"국제외상치의학회(IADT) 2020 지침","sourceUrl":"https://www.aapd.org/media/policies_guidelines/e_avulsion.pdf","citeAfter":1}]
 updated: "2026-08-16"

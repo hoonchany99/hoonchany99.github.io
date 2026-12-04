@@ -36,9 +36,9 @@ faqs:
     answer: "씹거나 만질 때 아프거나, 잇몸이 붓고 뾰루지처럼 고름 나는 곳이 생기면 치과에 알려 주세요. 증상이 없을 수도 있어서, 정기 검진에서 X-ray로 확인해요."
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
-    title: "StatPearls(NCBI Bookshelf): 원래 출처"
+    title: "StatPearls(NCBI Bookshelf) 자료"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE): 근관치료 진단 자료(원래 출처)"
+    title: "미국근관치료학회(AAE): 근관치료 진단 자료"
   - url: "https://www.msdmanuals.com/home/mouth-and-dental-disorders/biology-of-the-mouth-and-teeth/biology-of-the-teeth"
     title: "MSD 매뉴얼 일반인용: 치아의 구조, 백악질, 근관"
   - url: "https://minnstate.pressbooks.pub/oralanatomy/chapter/chapter-3-anterior-teeth/"

@@ -36,9 +36,9 @@ faqs:
     answer: "끊는 것을 권해요. 흡연은 잇몸병의 가장 중요한 위험 요인이고 치료 효과를 떨어뜨릴 수 있어요. 유럽 지침도 치주 치료를 받는 분에게 금연을 돕는 개입을 권고해요."
 sources:
   - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "Journal of Periodontology: 치은 표현형과 치주 건강 유지에 관한 미국치주과학회 근거 고찰(원래 출처)"
+    title: "Journal of Periodontology: 치은 표현형과 치주 건강 유지에 관한 미국치주과학회 근거 고찰"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders"
-    title: "MSD 매뉴얼 전문가판: 치주 질환 목차(원래 출처)"
+    title: "MSD 매뉴얼 전문가판: 치주 질환 목차"
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 차23-1: 스케일링 19세 이상 연(매년 1월~12월) 1회 요양급여, 치주질환 치료 때 부분치석제거 별도 기준"
   - url: "https://www.nhis.or.kr/static/alim/paper/oldpaper/202209/sub/06.html"

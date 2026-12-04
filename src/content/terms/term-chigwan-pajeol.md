@@ -88,9 +88,9 @@ approach:
     experience: ["보통 부분 마취", "신경치료 보통 1~2번 이상", "몇 시간 감각 둔할 수 있음"]
 sources:
   - url: "https://onlinelibrary.wiley.com/doi/10.1111/edt.12573"
-    title: "국제 외상치과학회(IADT) 지침: 빠진 영구치 (기존 참고 자료)"
+    title: "국제 외상치과학회(IADT) 지침: 빠진 영구치"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK539876/"
-    title: "NCBI Bookshelf NBK539876 (기존 참고 자료)"
+    title: "NCBI Bookshelf NBK539876"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/dental-emergencies/fractured-and-avulsed-teeth"
     title: "MSD 매뉴얼 전문가판: 깨지거나 빠진 치아"
   - url: "https://www.aapd.org/media/policies_guidelines/e_fractures.pdf"

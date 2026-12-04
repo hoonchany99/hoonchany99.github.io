@@ -72,7 +72,7 @@ sources:
   - url: "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/sialadenitis"
     title: "MSD 매뉴얼 전문가판: 침샘염의 원인·증상·진단·치료"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK562211/"
-    title: "NCBI Bookshelf(StatPearls): 침샘염 관련 자료(원래 출처)"
+    title: "NCBI Bookshelf(StatPearls): 침샘염 관련 자료"
   - url: "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/salivary-stones"
     title: "MSD 매뉴얼 전문가판: 타석(침샘돌)의 증상과 제거 방법"
   - url: "https://www.nhs.uk/conditions/salivary-gland-stones/"

@@ -41,11 +41,11 @@ faqs:
     answer: "증상이 오래 지나면서 가라앉는 분이 많다고 해요. 다만 증상이 좋아졌다 나빠지기를 반복하고 완전히 사라지지 않는 경우도 있어서 꾸준히 진료받는 게 좋아요."
 sources:
   - url: "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/behcet-disease"
-    title: "MSD 매뉴얼 전문가판: 베체트병 (원래 출처 주소, 이번에는 아래 주소로 열었어요)"
+    title: "MSD 매뉴얼 전문가판: 베체트병"
   - url: "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/vasculitis/beh%C3%A7et-disease"
     title: "MSD 매뉴얼 전문가판: 구강 궤양이 첫 증상, 진단 기준, 눈 침범 25~75%, 콜히친·아자티오프린, 안과 협력"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK470257/"
-    title: "StatPearls(NCBI): 베체트병 (원래 출처, 이번에는 확인 화면에 막혀 열지 못함)"
+    title: "StatPearls(NCBI): 베체트병"
   - url: "https://www.nhs.uk/conditions/behcets-disease/"
     title: "영국 국민보건서비스(NHS): 증상, 확정 검사 없음, 진단 기준, 치료"
   - url: "https://medlineplus.gov/genetics/condition/behcet-disease"

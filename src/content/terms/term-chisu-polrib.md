@@ -36,9 +36,9 @@ faqs:
     answer: "살아 있는 치수 조직이 자란 것일 수 있어요. 그래도 되돌리기 어려운 염증으로 보기 때문에 치료가 필요해요."
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013 (원래 출처, 이번에는 열지 않음)"
+    title: "미국근관치료학회(AAE) 근관 진단 소식지 2013"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
-    title: "NCBI Bookshelf NBK551627 (원래 출처, 로봇 확인 때문에 이번에는 열지 않음)"
+    title: "NCBI Bookshelf NBK551627"
   - url: "https://europepmc.org/article/MED/8330938"
     title: "증식성 치수염 치수절단술 임상 연구 초록(Int Endod J 1993): 증식성 치수염은 되돌리기 어려운 것으로 보는 만성 개방성 치수염, 보통 근관치료, 치관 손상으로 수복이 안 되면 발치, 10~22세 영구치 소규모 연구에서 선택된 증식성 치수염에 치수절단술 시행"
   - url: "https://europepmc.org/article/MED/24265640"

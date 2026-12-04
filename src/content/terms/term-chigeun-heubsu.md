@@ -68,9 +68,9 @@ approach:
     experience: ["부분 마취", "빈자리 치료 계획"]
 sources:
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
-    title: "미국근관치료학회(AAE): 근관치료 진단 자료(원래 출처)"
+    title: "미국근관치료학회(AAE): 근관치료 진단 자료"
   - url: "https://onlinelibrary.wiley.com/doi/10.1111/edt.12573"
-    title: "Dental Traumatology: 국제외상치과학회 외상 지침, 영구치 완전 탈구 편(원래 출처)"
+    title: "Dental Traumatology: 국제외상치과학회 외상 지침, 영구치 완전 탈구 편"
   - url: "https://europepmc.org/article/MED/19784460"
     title: "Brazilian Dental Journal 2009 연구 초록: 유치의 생리적 치근 흡수"
   - url: "https://europepmc.org/article/MED/37801348"

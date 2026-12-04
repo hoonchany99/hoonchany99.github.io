@@ -53,9 +53,9 @@ sources:
   - url: "https://my.clevelandclinic.org/health/diagnostics/11199-dental-x-rays"
     title: "클리블랜드 클리닉: 치과 엑스레이 종류와 볼 수 있는 것"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
-    title: "NCBI Bookshelf(StatPearls): 치아 해부(원래 출처, 확인 절차 화면에 막혀 열지 못함)"
+    title: "NCBI Bookshelf(StatPearls): 치아 해부"
   - url: "https://www.msdmanuals.com/professional/dental-disorders"
-    title: "MSD 매뉴얼 전문가판: 치과 질환 목록(원래 출처)"
+    title: "MSD 매뉴얼 전문가판: 치과 질환 목록"
 askCards: [{"question":"제 충치가 법랑질·상아질·치수 중 어느 층까지 갔는지 설명해 주실 수 있나요?","explanation":"충치는 법랑질에서 상아질, 치수로 진행해요. 초기에는 증상이 없고, 상아질에 닿으면 찬 것과 뜨거운 것에 민감해지고 통증은 보통 치수에 닿을 때 시작돼요.","sourceLabel":"클리블랜드 클리닉: 충치 진행 단계","sourceUrl":"https://my.clevelandclinic.org/health/diseases/10946-cavities","citeAfter":2},{"question":"엑스레이로 뿌리 주변 뼈나 충치 위치도 볼 수 있나요?","explanation":"치근단 엑스레이는 치아 뿌리 주변의 뼈 소실과 충치를, 파노라마는 치아와 턱뼈 전체를 보여 줘요.","sourceLabel":"클리블랜드 클리닉: 치과 엑스레이","sourceUrl":"https://my.clevelandclinic.org/health/diagnostics/11199-dental-x-rays","citeAfter":1},{"question":"시린 증상이 상아질이 드러나서 생긴 건지 알아볼 수 있을까요?","explanation":"상아질에는 아주 가는 관(상아세관)이 있어서, 법랑질이 사라지면 열과 찬 자극이 안쪽 신경까지 전달될 수 있어요.","sourceLabel":"미국치과의사협회(ADA) 마우스헬시: 치아의 구조","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/tooth","citeAfter":1}]
 updated: "2026-08-16"
 relatedTerms:

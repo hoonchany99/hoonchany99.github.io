@@ -43,9 +43,9 @@ faqs:
     answer: "파노라마 같은 일반 촬영으로 진단이 불확실하면서 정해진 조건에 맞을 때만 급여예요. 조건에 맞는지는 상태에 따라 달라 치과나 건강보험심사평가원에서 확인할 수 있어요."
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays"
-    title: "미국치과의사협회(ADA) 치과 X-ray 안내 (원래 출처, 이번에는 주소가 열리지 않음)"
+    title: "미국치과의사협회(ADA) 치과 X-ray 안내"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
-    title: "NCBI Bookshelf NBK574543 (원래 출처, 로봇 확인 때문에 이번에는 열지 않음)"
+    title: "NCBI Bookshelf NBK574543"
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 다245-1 치과 CT(콘빔) 급여 조건"
   - url: "https://www.radiologyinfo.org/en/info/dentalconect"

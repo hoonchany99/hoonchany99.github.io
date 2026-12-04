@@ -14,14 +14,18 @@ test('분야 → 종류', () => {
 });
 
 test('라벨', () => {
-  assert.equal(guideLabel('임플란트'), '치료 선택 가이드');
+  assert.equal(guideLabel('임플란트'), '치료 가이드');
   assert.equal(guideLabel('잇몸'), '진료 가이드');
   assert.equal(guideLabel('치아 구조'), '이해 가이드');
   assert.equal(guideLabel(undefined), '이해 가이드');
 });
 
 test('제목 세 종류', () => {
-  assert.equal(guideTitle('임플란트', '임플란트'), '임플란트 선택 전 확인할 것');
+  assert.equal(guideTitle('임플란트', '임플란트'), '임플란트 치료 전 확인할 것');
+  assert.equal(guideTitle('신경치료', '충치·신경'), '신경치료 전 확인할 것');
+  assert.equal(guideTitle('발치', '발치·수술'), '발치 전 확인할 것');
+  assert.equal(guideTitle('거미스마일', '보철·심미', 'geomiseumail'), '거미스마일 상담 전 확인할 것');
+  for (const c of ['임플란트', '충치·신경']) assert.doesNotMatch(guideLabel(c) + guideTitle('크라운', c), /선택/);
   assert.equal(guideTitle('치은염', '잇몸'), '치은염 상담 전 확인할 것');
   assert.equal(guideTitle('어금니', '치아 구조'), '어금니, 진료에서 확인할 것');
 });
@@ -30,7 +34,7 @@ test('제목: 20자 넘으면 줄임, 20자는 그대로', () => {
   assert.equal(guideTitle('상악동 거상술 합병증', '임플란트'), '상악동 거상술 합병증, 확인할 것');
   assert.equal(guideTitle('심혈관 환자 치과', '전신 건강·특수 환자'), '심혈관 환자 치과, 확인할 것');
   const t = guideTitle('가나다라마바사아자', '교정·교합'); // 딱 20자는 그대로
-  assert.equal(t, '가나다라마바사아자 선택 전 확인할 것');
+  assert.equal(t, '가나다라마바사아자 치료 전 확인할 것');
   assert.equal(t.length, 20);
 });
 

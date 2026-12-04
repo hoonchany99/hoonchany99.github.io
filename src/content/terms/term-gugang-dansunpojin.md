@@ -35,6 +35,7 @@ relatedTerms:
   - gugang-alrereugi-jeunghugun
   - gugang-baegsaeg-haemyeonsang-moban
   - gugang-diseukinejia
+  - dahyeonghongban
 relatedPosts:
   []
 ---

@@ -90,7 +90,7 @@ sources:
   - url: "https://www.mouthhealthy.org/all-topics-a-z/sensitive-teeth"
     title: "미국치과의사협회(ADA) MouthHealthy: 시림의 원인은 충치·파절·치근 노출 등 여러 가지"
 askCards: [{"question":"제 잇몸이 내려간 원인은 무엇이고, 지금도 진행 중인가요?","explanation":"원인은 잇몸병, 얇은 잇몸, 센 칫솔질, 치아 위치, 흡연 등 여러 가지예요. 퇴축 정도는 치주 탐침으로 치아마다 재요.","sourceLabel":"클리블랜드 클리닉: 원인과 측정 방법","sourceUrl":"https://my.clevelandclinic.org/health/diseases/22753-gum-recession","citeAfter":2},{"question":"이식을 권한다면 어떤 목적이고, 이식하지 않는 방법은 무엇인가요?","explanation":"미국치주과학회는 잇몸 이식이 드러난 뿌리를 덮고 퇴축과 뼈 손실이 더 진행하지 않게 돕는다고 설명해요.","sourceLabel":"미국치주과학회(AAP): 잇몸 이식의 목적","sourceUrl":"https://www.perio.org/for-patients/periodontal-treatments-and-procedures/surgical-procedures/","citeAfter":1},{"question":"시림은 이식 없이도 줄일 수 있나요?","explanation":"불소 바니시 같은 약제를 바르거나 시린 이용 치약을 쓸 수 있어요.","sourceLabel":"클리블랜드 클리닉: 시림 완화 방법","sourceUrl":"https://my.clevelandclinic.org/health/diseases/22753-gum-recession","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chigeun-pigaesul
   - gum-graft

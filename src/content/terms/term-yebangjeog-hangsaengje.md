@@ -47,6 +47,7 @@ relatedTerms:
   - cavity
   - root-canal
   - implant
+  - dangnyo-hwanja-chigwa
 relatedPosts:
   []
 ---

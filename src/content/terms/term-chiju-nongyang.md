@@ -97,13 +97,14 @@ sources:
     title: "NCBI Bookshelf 자료(원래 출처)"
 compare: {"title":"헷갈리는 말과 차이","columns":["치주 농양","치근단 농양"],"rows":[{"label":"시작하는 곳","cells":["치아를 받치는 잇몸·뼈 조직(치주낭)","치아 뿌리 끝, 감염된 치수에서 번져요"]},{"label":"흔한 배경","cells":["잇몸병","깊은 충치나 깨진 치아"]},{"label":"치료 방향","cells":["고름을 빼고 잇몸 치료","고름을 빼고 신경치료나 발치"]}]}
 askCards: [{"question":"이 농양은 잇몸 쪽에서 온 건가요, 치아 속 신경 쪽에서 온 건가요?","explanation":"치주 농양을 치료하기 전에는 치주 병소인지, 치수에서 왔거나 둘이 겹친 병소인지부터 확인해요.","sourceLabel":"스코틀랜드 SDCEP 지침: 감별","sourceUrl":"https://www.periodontalcare.sdcep.org.uk/guidance/managing-disease/other-periodontal-conditions/acute-conditions","citeAfter":1},{"question":"제 경우 항생제가 필요한가요? 이유는 무엇인가요?","explanation":"감염이 퍼지는 신호나 열 같은 전신 증상이 없으면 항생제를 처방하지 않도록 권고돼요(영국 기준).","sourceLabel":"스코틀랜드 SDCEP 지침: 항생제","sourceUrl":"https://www.periodontalcare.sdcep.org.uk/guidance/managing-disease/other-periodontal-conditions/acute-conditions","citeAfter":1},{"question":"급한 처치 뒤에는 언제 다시 와서 무엇을 하나요?","explanation":"급성기 처치 뒤에는 예를 들어 10일 안에 다시 확인하고 잇몸 속 기구 치료를 마저 해요(영국 기준).","sourceLabel":"스코틀랜드 SDCEP 지침: 이후 치료","sourceUrl":"https://www.periodontalcare.sdcep.org.uk/guidance/managing-disease/other-periodontal-conditions/acute-conditions","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - periodontitis
   - periodontal-pocket
   - chieun-nongyang
   - apical-periodontitis
   - scaling-root-planing
+  - chiju-yujigwanri
 relatedPosts:
   []
 ---

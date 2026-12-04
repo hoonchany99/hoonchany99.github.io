@@ -61,6 +61,7 @@ relatedTerms:
   - gyojeong-jaebal
   - gonggan-yuji-jangchi
   - gineungjeog-gyojeong-jangchi
+  - gaebanggyohab
 relatedPosts:
   []
 ---

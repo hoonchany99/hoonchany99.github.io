@@ -35,6 +35,7 @@ relatedTerms:
   - hangeunggojewa-chigwa
   - cheos-chigwa-bangmun
   - chigwa-gongpojeung
+  - dahyeonghongban
 relatedPosts:
   []
 ---

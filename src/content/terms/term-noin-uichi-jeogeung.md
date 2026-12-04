@@ -36,6 +36,7 @@ relatedTerms:
   - noin-chigwa-jinjeong
   - noin-yeonhajangae
   - denture
+  - geongangboheom-jeogyong-teulni
 relatedPosts:
   []
 ---

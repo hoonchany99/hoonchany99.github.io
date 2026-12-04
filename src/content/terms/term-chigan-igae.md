@@ -90,7 +90,7 @@ sources:
   - url: "https://www.nhs.uk/conditions/gum-disease/"
     title: "영국 NHS: 치아 사이는 치실이나 치간칫솔로 매일 닦기"
 askCards: [{"question":"이 틈의 원인은 무엇인가요? 잇몸병은 아닌가요?","explanation":"틈이 새로 생기거나 커지는 원인이 잇몸 감염이면 잇몸 치료가 필요해요. 감염을 조절한 뒤에 틈 치료를 고를 수 있어요.","sourceLabel":"클리블랜드 클리닉: 잇몸병이 원인이면 먼저 치료","sourceUrl":"https://my.clevelandclinic.org/health/diseases/23477-diastema","citeAfter":1},{"question":"레진, 라미네이트, 교정은 치아를 깎는 정도와 되돌릴 수 있는지가 어떻게 다른가요?","explanation":"미국 기준 안내에서 레진 본딩은 보통 법랑질 삭제가 필요 없어 되돌릴 수 있다고 해요. 도자기 라미네이트는 법랑질을 깎아야 해서 되돌릴 수 없어요.","sourceLabel":"클리블랜드 클리닉: 본딩과 라미네이트 비교","sourceUrl":"https://my.clevelandclinic.org/health/treatments/10922-dental-bonding","citeAfter":2},{"question":"아이라면 언제까지 지켜봐도 되나요?","explanation":"한 체계적 문헌고찰은 틈이 2mm보다 크면 옆 앞니와 송곳니가 난 뒤에도 저절로 닫히기 어렵다는 연구를 소개해요. 그래서 크기와 치아가 나는 시기를 함께 봐요.","sourceLabel":"소아 정중이개 원인 체계적 문헌고찰(2021, Europe PMC): 큰 틈의 자연 폐쇄 가능성","sourceUrl":"https://europepmc.org/article/PMC/PMC8197578","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chigan-yudu
   - orthodontics

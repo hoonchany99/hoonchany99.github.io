@@ -51,7 +51,7 @@ sources:
     title: "미국치과의사협회(ADA) MouthHealthy: 치과 X-ray가 필요한 때와 방사선량"
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs"
     title: "미국치과의사협회(ADA): 촬영 시기, 디지털 장비, 어린이 노출 시간"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"이번에 이 사진이 왜 필요한가요? 예전에 찍은 사진을 쓸 수 있나요?","explanation":"미국치과의사협회는 필요에 따라 X-ray를 정하고, 이전 검진에서 찍은 사진을 활용하려고 노력하라고 권해요.","sourceLabel":"미국치과의사협회 2024 방사선 권고","sourceUrl":"https://www.ada.org/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry","citeAfter":1},{"question":"임신 중이거나 임신 가능성이 있는데 지금 찍어야 하나요?","explanation":"치과 X-ray는 임신 중에도 대체로 안전한 것으로 안내되지만, 대부분의 치과는 꼭 필요하지 않으면 피해요(미국 기준).","sourceLabel":"클리블랜드 클리닉: 치과 X-ray","sourceUrl":"https://my.clevelandclinic.org/health/diagnostics/11199-dental-x-rays","citeAfter":1},{"question":"신경치료 뒤 확인 사진은 언제 찍나요?","explanation":"영국의 한 치과병원 기준은 증상이 없으면 치료를 마치고 1년 뒤에 확인 사진을 찍어요. 증상이 이어지면 더 일찍 볼 수 있어요.","sourceLabel":"영국 뉴캐슬 치과병원 영상 의뢰 기준","sourceUrl":"https://www.newcastle-hospitals.nhs.uk/wp-content/uploads/2020/10/Imaging-Referral-Criteria-for-Newcastle-Dental-Hospital_v2.3-1-1.pdf","citeAfter":1}]
 relatedTerms:
   - panorama

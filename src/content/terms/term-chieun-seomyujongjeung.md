@@ -44,7 +44,7 @@ sources:
   - url: "https://my.clevelandclinic.org/health/diseases/gingival-hyperplasia"
     title: "클리블랜드 클리닉: 과한 잇몸 조직은 치은 절제술로 제거"
 askCards: [{"question":"약이나 다른 질환 때문이 아닌지 어떻게 가리나요?","explanation":"미국 기준 안내에서는 병력과 증상을 확인하고 잇몸을 검사해요. 필요하면 조직 일부를 떼어 검사해 다른 질환을 배제해요.","sourceLabel":"클리블랜드 클리닉: 병력·검진·조직검사","sourceUrl":"https://my.clevelandclinic.org/health/diseases/gingival-hyperplasia","citeAfter":2},{"question":"가족이나 다른 증상도 함께 확인해야 하나요?","explanation":"유전성 치은 섬유종증은 잇몸에만 나타나기도 하지만, 드문 유전 증후군의 일부로 나타나기도 해요. 다른 몸의 증상이 있으면 알려 주세요.","sourceLabel":"유전성 치은 섬유종증 문헌 고찰(2021, Europe PMC): 단독형과 증후군 동반형","sourceUrl":"https://europepmc.org/article/PMC/PMC8611899","citeAfter":1},{"question":"수술한다면 재발은 어떻게 살피나요?","explanation":"문헌 고찰에 따르면 수술 뒤 몇 주에서 몇 년 사이에 다시 자라기도 하고, 재발하지 않기도 해요. 그래서 수술 뒤에도 경과를 확인할 계획이 필요해요.","sourceLabel":"유전성 치은 섬유종증 문헌 고찰(2021, Europe PMC): 재발 시기의 개인차","sourceUrl":"https://europepmc.org/article/PMC/PMC8611899","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chieun-bidae
   - yagmulseong-chieun-jeungsig

@@ -52,6 +52,8 @@ relatedTerms:
   - becheteubyeong
   - primary-tooth
   - chiyag
+  - chiyag-seongbun
+  - dahyeonghongban
 relatedPosts:
   []
 ---

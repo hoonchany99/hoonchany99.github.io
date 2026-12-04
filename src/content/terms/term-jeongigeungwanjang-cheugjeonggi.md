@@ -35,6 +35,7 @@ relatedTerms:
   - chijugeungwan-boghab-byeongso
   - dental-checkup
   - geungwan-chungjeon
+  - geungwan-secheog
 relatedPosts:
   []
 ---

@@ -35,6 +35,7 @@ relatedTerms:
   - immediate-implant
   - impeulranteu-1cha-susul
   - impeulranteu-2cha-susul
+  - eotaechimeonteu-uichi
 relatedPosts:
   []
 ---

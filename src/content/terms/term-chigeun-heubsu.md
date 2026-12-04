@@ -87,7 +87,7 @@ sources:
     title: "국제외상치과학회(IADT) 2020 지침 파절·탈구편(저자 원고, 리즈대 저장소): 치근 파절 고정과 추적"
   - url: "https://www.ada.org/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry"
     title: "미국치과의사협회(ADA) 2024년 2월 1일 보도자료: 방사선 안전 권고(미국 기준)"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"제 흡수는 안쪽에서 시작됐나요, 바깥에서 시작됐나요?","explanation":"안쪽에서 생기는 흡수는 근관치료가 우선 선택하는 치료로 정리돼요. 바깥 흡수는 원인에 따라 대응이 달라 구분이 중요해요.","sourceLabel":"내흡수 문헌고찰 초록","sourceUrl":"https://europepmc.org/article/MED/20630282","citeAfter":1},{"question":"다친 적이 있는데, 지금 신경치료가 필요한 상태인가요?","explanation":"다친 치아에서 감염 때문에 생긴 바깥 흡수가 확인되면 근관치료를 바로 시작하도록 권해요.","sourceLabel":"국제외상치과학회(IADT) 2020 지침","sourceUrl":"https://eprints.whiterose.ac.uk/161684/1/IADT%20guidelines%20-%20Fractures%20and%20luxations.pdf","citeAfter":1},{"question":"CT가 필요한가요? 기존 X-ray로는 부족한가요?","explanation":"미국 기준으로 치과용 CT는 방사선량이 더 낮은 방법으로 필요한 진단 정보를 얻지 못할 때 쓰도록 권해요.","sourceLabel":"미국치과의사협회 2024 방사선 권고","sourceUrl":"https://www.ada.org/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry","citeAfter":1}]
 relatedTerms:
   - chigeun

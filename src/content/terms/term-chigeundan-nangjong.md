@@ -89,7 +89,7 @@ sources:
     title: "영국 뉴캐슬 치과병원 영상 의뢰 기준: 치근단 촬영 시기, 근관치료 뒤 추적"
   - url: "https://my.clevelandclinic.org/health/diseases/jaw-cysts-tumors"
     title: "클리블랜드 클리닉: 턱 낭종은 대개 양성, 조직검사, 재발"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"신경치료를 먼저 해 볼 수 있는 크기인가요, 수술이 필요한가요?","explanation":"감염된 치아가 원인인 작은 낭종은 근관치료로 줄여 보는 방법이 있어요(영국 병원 안내).","sourceLabel":"영국 서머싯 NHS: 턱 낭종 수술 안내서","sourceUrl":"https://www.somersetft.nhs.uk/oral-and-maxillofacial-surgery/wp-content/uploads/sites/221/2025/08/EIDO-Enucleation-of-Jaw-Cyst.pdf","citeAfter":1},{"question":"꺼낸 조직은 검사하나요?","explanation":"턱 낭종은 수술한 뒤 조직 검사로 확진해요.","sourceLabel":"서울아산병원 질환백과: 턱의 기타 낭증","sourceUrl":"https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=31559","citeAfter":1},{"question":"수술의 위험과 대신할 방법은 무엇인가요?","explanation":"낭종이 크거나 주변 구조가 다칠 위험이 있으면 주머니를 열어 줄이는 방법이 대안이 돼요. 수술 위험에는 주변 치아·신경 손상과 재발이 안내돼요.","sourceLabel":"영국 서머싯 NHS: 턱 낭종 수술 안내서","sourceUrl":"https://www.somersetft.nhs.uk/oral-and-maxillofacial-surgery/wp-content/uploads/sites/221/2025/08/EIDO-Enucleation-of-Jaw-Cyst.pdf","citeAfter":1}]
 relatedTerms:
   - chigeundan-byeongso

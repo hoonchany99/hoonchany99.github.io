@@ -85,7 +85,7 @@ sources:
     title: "영국 뉴캐슬 치과병원 영상 의뢰 기준: 치근단 촬영 시기, 근관치료 뒤 추적"
   - url: "https://yourhealth.leicestershospitals.nhs.uk/library/musculoskeletal-specialist-surgery-mss/restorative-dentistry-orthodontics/347-336-022019-root-canal-treatment/file"
     title: "영국 레스터 대학병원 NHS: 근관치료 중 X-ray, 방문 횟수, 천공 위험, 크라운"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"구멍은 어느 위치에, 어느 정도 크기인가요?","explanation":"천공의 결과는 생긴 시점, 크기, 위치에 영향을 받는 것으로 정리돼요.","sourceLabel":"치근 천공 예후 분류 연구 초록","sourceUrl":"https://europepmc.org/article/MED/9206372","citeAfter":1},{"question":"안쪽에서 막는 방법과 수술 중 무엇을 권하시나요? 어떤 재료를 쓰나요?","explanation":"막는 데 쓰는 MTA는 습기가 있는 환경에서 굳는 칼슘실리케이트 재료예요.","sourceLabel":"MTA 경화 문헌고찰 초록","sourceUrl":"https://europepmc.org/article/MED/28955558","citeAfter":1},{"question":"치료 뒤에는 언제, 무엇으로 확인하나요?","explanation":"근관치료를 한 치아는 다시 감염되는지 X-ray를 포함한 정기 검사를 해요.","sourceLabel":"질병관리청 국가건강정보포털: 근관치료","sourceUrl":"https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6542","citeAfter":1}]
 relatedTerms:
   - chigeun

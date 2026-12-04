@@ -108,7 +108,7 @@ sources:
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK534881/"
     title: "NCBI Bookshelf 자료(원래 출처)"
 askCards: [{"question":"제 뼈 손실은 전체적으로 낮아진 건가요, 특정 부위가 깊게 파인 건가요?","explanation":"치주염의 뼈 손실은 수평으로 낮아지는 모양과 깊게 파이는 골내 결손으로 나눠 보고, 결손 모양에 따라 치료 선택이 달라져요.","sourceLabel":"치과 종설(2019): 골 소실 모양과 관리","sourceUrl":"https://europepmc.org/article/PMC/PMC6340362","citeAfter":1},{"question":"뼈가 얼마나 줄었는지, 계속 줄고 있는지는 어떻게 확인하나요?","explanation":"치주낭 깊이를 재고 X-ray를 함께 보면 치아 주변의 뼈 손실을 확인할 수 있어요.","sourceLabel":"MSD 매뉴얼: 치주염 진단","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders/periodontitis","citeAfter":1},{"question":"더 줄지 않게 하려면 유지 관리를 얼마 간격으로 받아야 하나요?","explanation":"치료 뒤 유지 관리 방문은 3개월에서 길게는 12개월 간격으로, 위험도와 잇몸 상태에 맞춰 정하라고 권해요(유럽 기준).","sourceLabel":"유럽치주연맹(EFP) 지침: 유지 관리 간격","sourceUrl":"https://europepmc.org/article/PMC/PMC7891343","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chijogol
   - periodontitis

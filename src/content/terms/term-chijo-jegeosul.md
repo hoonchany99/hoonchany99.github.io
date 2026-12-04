@@ -49,7 +49,7 @@ sources:
   - url: "https://www.nhs.uk/tests-and-treatments/dentures/"
     title: "영국 NHS: 틀니"
 askCards: [{"question":"어느 부위의 뼈를 왜 다듬어야 하나요?","explanation":"틀니는 뼈 능선 위에 얹혀서, 잘 맞으려면 날카롭거나 고르지 않은 뼈를 다듬어야 할 수 있어요(미국 대학 치과 안내).","sourceLabel":"UT 헬스 샌안토니오 치과: 틀니 전 뼈 다듬기","sourceUrl":"https://uthscsa.edu/utdentistry/services/pre-prosthetic-surgery","citeAfter":1},{"question":"뼈는 얼마나 남기고, 나중에 임플란트를 할 수도 있다면 계획이 달라지나요?","explanation":"이 수술은 뼈를 충분히 남기면서 뼈 능선의 모양을 다듬는 것을 목표로 해요.","sourceLabel":"학술 논문(2025): 수술 목표","sourceUrl":"https://europepmc.org/article/MED/40381651","citeAfter":1},{"question":"틀니는 언제 만들고, 이후 조정은 어떻게 하나요?","explanation":"발치 직후 끼우는 즉시 틀니는 아물며 입 모양이 바뀌어 최대 1년 뒤까지 조정이나 교체가 필요한 경우가 많아요(영국 기준).","sourceLabel":"영국 NHS: 즉시 틀니 조정","sourceUrl":"https://www.nhs.uk/tests-and-treatments/dentures/","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chijogol
   - extraction

@@ -52,13 +52,14 @@ sources:
     title: "미국치주과학회(AAP): 치관 연장술은 잇몸과 뼈를 다듬어 치아를 더 드러냄"
 compare: {"title":"헷갈리는 말과 차이","columns":["치은 절제술","치관 연장술"],"rows":[{"label":"다듬는 곳","cells":["주로 과하게 덮인 잇몸","필요에 따라 잇몸과 그 아래 뼈"]},{"label":"주로 하는 때","cells":["잇몸이 과하게 자랐거나 많이 덮였을 때","씌울 치아가 짧거나 충치가 잇몸 아래에 있을 때, 잇몸 라인 정리"]}]}
 askCards: [{"question":"제 경우에는 잇몸만 다듬으면 되나요, 뼈까지 다듬어야 하나요?","explanation":"치관 연장술은 잇몸과 뼈 높이를 조정해 치아를 더 드러내는 처치예요. 씌우기 같은 수복 치료를 가능하게 하려고 하기도 해요.","sourceLabel":"미국치주과학회(AAP): 치관 연장술의 범위와 목적","sourceUrl":"https://www.perio.org/for-patients/periodontal-treatments-and-procedures/surgical-procedures/","citeAfter":1},{"question":"수술 전에 원인 관리를 먼저 해야 하나요?","explanation":"약물성 증식 문헌에서는 약을 바꿔 보고 치태를 잘 관리해도 남을 때 수술을 한다고 정리해요. 수술 전에 몸의 질환은 담당 의사와 확인해요.","sourceLabel":"약물성 치은 증식 문헌 고찰(2013, Europe PMC): 비수술 관리 후 남으면 수술","sourceUrl":"https://europepmc.org/article/PMC/PMC3713748","citeAfter":1},{"question":"수술 뒤 어떤 증상이면 바로 연락해야 하나요?","explanation":"미국 기준 안내에서는 38.3℃가 넘는 열, 멎지 않는 출혈, 고름, 약으로 나아지지 않는 통증이 있으면 바로 연락하라고 해요. 그보다 가벼워도 열이나 붓기가 있으면 치과에 바로 연락해 주세요.","sourceLabel":"클리블랜드 클리닉: 수술 뒤 연락해야 하는 증상","sourceUrl":"https://my.clevelandclinic.org/health/treatments/24749-gingivectomy","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - chieun-bidae
   - chigwan-yeonjangsul
   - chieun-seomyujongjeung
   - yagmulseong-chieun-jeungsig
   - ismom-susul
+  - geomiseumail
 relatedPosts:
   []
 ---

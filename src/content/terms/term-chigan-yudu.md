@@ -55,7 +55,7 @@ sources:
     title: "Clinical Oral Investigations 2024 체계적 문헌고찰: 치간 유두 재건"
   - url: "https://www.mouthhealthy.org/all-topics-a-z/flossing"
     title: "미국치과의사협회(ADA) MouthHealthy: 치실 쓰는 법"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"이 틈은 왜 생긴 건가요? 잇몸병인지, 치아 모양 때문인지 알 수 있을까요?","explanation":"치아 사이 검은 틈은 치주염, 교정 치료, 타고난 치아·잇몸 모양처럼 원인이 여러 가지로 꼽혀요.","sourceLabel":"치간 유두 소실 원인(체계적 문헌고찰 초록)","sourceUrl":"https://europepmc.org/article/MED/40462698","citeAfter":1},{"question":"치아 사이는 무엇으로, 어떤 크기로 닦는 게 맞을까요?","explanation":"치간칫솔은 치아 사이에 꼭 맞는 것을 써요. 틈이 있는 경우에는 치실 대신 쓸 수 있어요(영국 기준).","sourceLabel":"영국 NHS: 치아 닦는 법","sourceUrl":"https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/","citeAfter":1},{"question":"틈을 줄이는 치료를 하면 어느 정도까지 기대할 수 있나요?","explanation":"치간 유두를 되살리는 여러 방법이 연구됐지만, 아직 어느 방법을 권할 만큼 근거가 충분하지 않아요.","sourceLabel":"치간 유두 재건 체계적 문헌고찰 초록","sourceUrl":"https://europepmc.org/article/MED/38231354","citeAfter":1}]
 relatedTerms:
   - chigan-igae

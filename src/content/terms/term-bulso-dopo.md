@@ -65,6 +65,7 @@ relatedTerms:
   - cavity
   - sealant
   - gwaminseong-sangajil
+  - eorini-chungchi-yebang
 relatedPosts:
   []
 ---

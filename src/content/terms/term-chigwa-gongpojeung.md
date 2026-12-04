@@ -89,7 +89,7 @@ sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/how-to-do-dental-procedures/how-to-do-an-infraorbital-nerve-block-intraoral"
     title: "MSD 매뉴얼 전문가판: 바르는 마취와 천천히 주사하기"
 askCards: [{"question":"제가 무서워하는 부분을 말하면, 어떤 방식으로 맞춰 주실 수 있나요?","explanation":"치료 단계마다 설명을 요청하고, 손을 드는 것처럼 쉬고 싶을 때 쓰는 멈춤 신호를 미리 정할 수 있어요.","sourceLabel":"클리블랜드 클리닉: 설명과 멈춤 신호","sourceUrl":"https://health.clevelandclinic.org/nervous-about-going-to-the-dentist-try-these-tips-to-ease-dental-anxiety","citeAfter":1},{"question":"진정치료가 필요한지, 제 병이나 약 때문에 피해야 할 방법이 있나요?","explanation":"가지고 있는 병이나 먹는 약에 따라 받을 수 있는 진정 방법이 달라지거나 일부는 못 받을 수 있어요.","sourceLabel":"호주 빅토리아주 보건부 Better Health: 진정 전 확인","sourceUrl":"https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/dental-anxiety-and-phobia","citeAfter":1},{"question":"전신마취는 어떤 곳에서, 누가 함께 진행하나요?","explanation":"전신마취 치과 치료는 병원 환경에서 치과의사와 마취 전문의가 함께 해요(호주 기준).","sourceLabel":"호주 빅토리아주 보건부 Better Health: 전신마취 진행 환경","sourceUrl":"https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/dental-anxiety-and-phobia","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - sedation
   - nitrous-oxide

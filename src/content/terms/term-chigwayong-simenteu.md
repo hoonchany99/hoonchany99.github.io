@@ -53,7 +53,7 @@ sources:
   - url: "https://111.wales.nhs.uk/lostfillingorcrown/"
     title: "영국 NHS 111 웨일스: 때운 것이나 크라운이 빠졌을 때"
 askCards: [{"question":"제 보철물은 어떤 시멘트로 붙이고, 그걸 고른 이유는 뭔가요?","explanation":"모든 경우에 쓰는 시멘트는 없고, 보철 재료와 증례에 맞춰 골라요.","sourceLabel":"학술 종설(2023): 시멘트 선택","sourceUrl":"https://europepmc.org/article/MED/36838607","citeAfter":1},{"question":"지금 붙인 것은 임시인가요, 최종인가요?","explanation":"임시 시멘트는 최종 시멘트보다 약하고, 나중에 떼고 닦아내기 쉬워야 하는 재료예요.","sourceLabel":"학술 종설(2023): 임시 시멘트의 특징","sourceUrl":"https://europepmc.org/article/MED/36838607","citeAfter":1},{"question":"임플란트라면 시멘트 방식과 나사 방식 중 어느 쪽이고, 남은 시멘트는 어떻게 확인하나요?","explanation":"남은 시멘트는 임플란트 주위 질환의 위험 지표가 될 수 있어요.","sourceLabel":"체계적 문헌고찰(2017): 남은 시멘트","sourceUrl":"https://europepmc.org/article/MED/27647536","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - crown
   - imsichia

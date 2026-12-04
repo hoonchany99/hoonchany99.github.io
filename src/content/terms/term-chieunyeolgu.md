@@ -53,7 +53,7 @@ sources:
     title: "클리블랜드 클리닉: 치은염의 회복과 뼈 손실"
 compare: {"title":"헷갈리는 말과 차이","columns":["치은열구","치주낭"],"rows":[{"label":"상태","cells":["치아와 잇몸 사이의 얕은 틈","잇몸병으로 깊어진 틈"]},{"label":"잇몸뼈","cells":["건강하면 손실이 없어요","치주염에서는 뼈 손실이 함께 생겨요"]}]}
 askCards: [{"question":"제 검사 숫자 중 깊게 나온 곳은 어디이고, 왜 깊은가요?","explanation":"영국 SDCEP 지침은 치아마다 여섯 군데의 깊이를 재라고 해요. 부기나 퇴축에 따라서도 값이 달라질 수 있어 다른 지표와 함께 봐요.","sourceLabel":"스코틀랜드 치과 임상효과 프로그램(SDCEP): 여섯 부위 측정과 해석","sourceUrl":"https://periodontalcare.sdcep.org.uk/guidance/assessment/special-tests/full-periodontal-examination/what-should-be-recorded/periodontal-parameters","citeAfter":1},{"question":"검사할 때 피가 난 곳은 어떻게 보나요?","explanation":"SDCEP 지침에서는 주머니 바닥에서 나는 출혈이 활동 중인 질환을 뜻할 수 있다고 봐요. 흡연하는 분은 피가 나지 않아도 안심 신호로 보기 어려워요.","sourceLabel":"스코틀랜드 치과 임상효과 프로그램(SDCEP): 탐침 출혈의 의미","sourceUrl":"https://periodontalcare.sdcep.org.uk/guidance/assessment/special-tests/full-periodontal-examination/what-should-be-recorded/periodontal-parameters","citeAfter":2},{"question":"깊어진 곳은 좋아질 수 있나요?","explanation":"미국 기준 안내에서는 치은염은 되돌릴 수 있지만, 잇몸뼈를 잃은 단계는 되돌리기보다 관리하는 대상이라고 설명해요.","sourceLabel":"클리블랜드 클리닉: 치은염의 회복과 뼈 손실","sourceUrl":"https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - periodontal-pocket
   - chieun

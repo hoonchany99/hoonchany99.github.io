@@ -98,7 +98,7 @@ sources:
     title: "Journal of Clinical Medicine 2023 체계적 문헌고찰: 치근단 X-ray 진단의 한계"
   - url: "https://www.newcastle-hospitals.nhs.uk/wp-content/uploads/2020/10/Imaging-Referral-Criteria-for-Newcastle-Dental-Hospital_v2.3-1-1.pdf"
     title: "영국 뉴캐슬 치과병원 영상 의뢰 기준: 치근단 촬영 시기, 근관치료 뒤 추적"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"제 병소는 신경치료, 재신경치료, 수술 중 무엇이 먼저인가요?","explanation":"근관치료를 이어 가도 치근단 병소가 낫지 않으면 수술로 하는 근관치료를 검토해요.","sourceLabel":"질병관리청 국가건강정보포털: 근관치료","sourceUrl":"https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6542","citeAfter":1},{"question":"나아졌는지는 언제, 무엇으로 확인하나요?","explanation":"영국의 한 치과병원 기준은 1년 뒤 확인 사진을 찍고, 낫는 정도가 부족하면 해마다 4년까지 볼 수 있어요.","sourceLabel":"영국 뉴캐슬 치과병원 영상 의뢰 기준","sourceUrl":"https://www.newcastle-hospitals.nhs.uk/wp-content/uploads/2020/10/Imaging-Referral-Criteria-for-Newcastle-Dental-Hospital_v2.3-1-1.pdf","citeAfter":1},{"question":"X-ray만으로 낭종인지 알 수 있나요?","explanation":"치근단 X-ray만으로 낭종을 진단하는 데에는 한계가 있다는 연구 정리가 있어요.","sourceLabel":"치근단 X-ray 진단 한계 체계적 문헌고찰","sourceUrl":"https://europepmc.org/article/MED/37510762","citeAfter":1},{"question":"어떤 증상이면 바로 연락해야 하나요?","explanation":"38.3℃가 넘는 고열(미국 기준), 숨쉬기나 삼키기 어려움, 눈이나 목 쪽으로 퍼지는 얼굴 붓기, 구토, 약으로 낫지 않는 심한 통증은 응급 신호예요. 이럴 땐 바로 응급실로 가요. 그보다 가벼워도 열이나 붓기가 있으면 치과에 바로 연락해 주세요.","sourceLabel":"클리블랜드 클리닉: 치근단 농양","sourceUrl":"https://my.clevelandclinic.org/health/diseases/24896-periapical-abscess","citeAfter":1}]
 relatedTerms:
   - chigeundan-nangjong

@@ -56,7 +56,7 @@ sources:
   - url: "https://my.clevelandclinic.org/health/diseases/22753-gum-recession"
     title: "클리블랜드 클리닉: 물러난 잇몸은 되돌아오지 않음"
 askCards: [{"question":"제 잇몸은 지금 건강한 상태인가요? 어디를 보고 판단하나요?","explanation":"치과에서는 잇몸 모양을 보고, 탐침이라는 가는 기구로 치아 둘레 틈의 깊이를 재요. 미국 기준으로 건강한 입안의 틈은 보통 1~3mm예요.","sourceLabel":"미국 국립치아·구강·안면연구소(NIDCR): 잇몸 검사와 치주낭 깊이","sourceUrl":"https://www.nidcr.nih.gov/health-info/gum-disease","citeAfter":2},{"question":"부착치은이 적다고 들었는데 치료가 꼭 필요한가요?","explanation":"부착치은이 꼭 얼마 이상이어야 하는지는 연구마다 의견이 달라요. 염증과 자극이 잘 조절되면 적어도 건강이 유지될 수 있다는 연구도 있어요.","sourceLabel":"부착치은의 임상적 의미 문헌 고찰(2026, Europe PMC): 부착치은 최소 폭 논쟁","sourceUrl":"https://europepmc.org/article/PMC/PMC13025601","citeAfter":2},{"question":"색이나 모양이 달라진 부분은 어떤 검사가 필요한가요?","explanation":"입안의 검거나 푸른 부분은 충전재인 아말감, 점 등 여러 원인이 있고, 드물게 질환이 원인이기도 해요. 그래서 원인 확인이 필요해요.","sourceLabel":"MSD 매뉴얼 일반인용(영문): 입안 색 변화의 원인","sourceUrl":"https://www.msdmanuals.com/home/mouth-and-dental-disorders/symptoms-of-oral-and-dental-disorders/color-changes-and-spots-in-the-mouth","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-11-30"
 relatedTerms:
   - buchagchieun
   - chieunyeolgu

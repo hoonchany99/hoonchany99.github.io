@@ -51,6 +51,7 @@ relatedTerms:
   - resin
   - inlay
   - cavity
+  - geungwan-secheog
 relatedPosts:
   []
 ---

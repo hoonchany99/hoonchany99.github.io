@@ -35,6 +35,7 @@ relatedTerms:
   - chiju-yujigwanri
   - denture
   - geongangboheom-jeogyong-teulni
+  - eotaechimeonteu-uichi
 relatedPosts:
   []
 ---

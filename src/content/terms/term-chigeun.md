@@ -53,7 +53,7 @@ sources:
     title: "클리블랜드 클리닉: 신경치료가 필요한 신호"
   - url: "https://www.hira.or.kr/ebooksc/2025/10/BZ202510212390104.pdf"
     title: "건강보험심사평가원 요양급여 적용기준 및 심사지침(2025년 7월판): 근관치료 급여 항목"
-updated: "2026-08-16"
+updated: "2026-11-30"
 askCards: [{"question":"X-ray에서 보이는 제 치아 뿌리와 주변 뼈 상태는 어떤가요?","explanation":"근관치료가 가능하려면 뿌리 속 통로에 접근해 닦고 막을 수 있어야 하고, 치아를 받치는 뼈도 충분해야 해요(영국 병원 기준).","sourceLabel":"영국 레스터 대학병원 NHS: 근관치료","sourceUrl":"https://yourhealth.leicestershospitals.nhs.uk/library/musculoskeletal-specialist-surgery-mss/restorative-dentistry-orthodontics/347-336-022019-root-canal-treatment/file","citeAfter":1},{"question":"이 치아의 뿌리는 몇 개이고, 모양 때문에 치료가 어려운 점이 있나요?","explanation":"앞니는 보통 뿌리가 하나이고, 아래턱 큰어금니는 대개 둘, 위턱 큰어금니는 대개 셋이에요.","sourceLabel":"구강해부 공개 교재: 치근 개수","sourceUrl":"https://minnstate.pressbooks.pub/oralanatomy/chapter/chapter-3-anterior-teeth/","citeAfter":1},{"question":"드러난 뿌리는 왜 생겼고, 어떻게 보호하나요?","explanation":"잇몸이 내려가 드러난 뿌리 표면은 법랑질보다 약해 충치가 생기기 쉬워요. 원인에 따라 관리 방법이 달라져요.","sourceLabel":"클리블랜드 클리닉: 잇몸 퇴축","sourceUrl":"https://my.clevelandclinic.org/health/diseases/22753-gum-recession","citeAfter":1}]
 relatedTerms:
   - chigeun-cheongong

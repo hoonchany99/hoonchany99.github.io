@@ -42,8 +42,6 @@ faqs:
 sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/oral-lesions"
     title: "MSD 매뉴얼 전문가판: 구강 병변"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK563255/"
-    title: "NCBI Bookshelf(StatPearls): Microalbuminuria"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/oral-growths"
     title: "MSD 매뉴얼 전문가판: 구강 사마귀의 전파·절제와 조직검사 기준"
   - url: "https://www.msdmanuals.com/home/mouth-and-dental-disorders/symptoms-of-oral-and-dental-disorders/mouth-growths"

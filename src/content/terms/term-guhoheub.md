@@ -69,11 +69,11 @@ approach:
     name: "치은염 관리"
     en: "Gingivitis Care"
     slug: gingivitis
-    detail: "입으로 숨 쉬면 앞니 잇몸이 마르며 부을 수 있어요. 스케일링과 보습을 함께해요."
+    detail: "입으로 숨 쉬는 것은 앞니 잇몸이 붓는 것과 관련이 있을 수 있어요. 필요하면 스케일링과 보습을 함께할 수 있어요."
     sources:
       - name: "11~14세 구호흡·잇몸 염증 연구"
         url: "https://europepmc.org/article/MED/1820769"
-    experience: ["스케일링 병행", "입안 보습"]
+    experience: ["필요하면 스케일링", "필요하면 보습"]
 sources:
   - url: "https://www.aapd.org/research/oral-health-policies--recommendations/"
     title: "미국소아치과학회(AAPD): 구강건강 정책·권고 목록"

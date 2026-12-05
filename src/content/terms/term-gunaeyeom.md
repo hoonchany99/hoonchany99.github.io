@@ -32,14 +32,14 @@ detail: |
   부드러운 칫솔을 쓰고 부드러운 음식을 드세요. 맵고 짜고 신 음식, 딱딱한 음식, 아주 뜨거운 음료는 피하는 게 좋아요. [근거](https://www.nhs.uk/conditions/mouth-ulcers/ "영국 NHS: 부드러운 칫솔과 음식, 맵고 짜고 신·거친 음식과 뜨거운 음료 피하기") 알코올이 든 가글은 구내염을 일으키거나 더 심하게 할 수 있어요. [근거](https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis "MSD 매뉴얼 전문가판: 에탄올이 든 구강 세정액은 쓰지 않음")
 
   ## !이럴 땐 치과에 가세요
-  3주 넘게 낫지 않는 궤양은 원인을 반드시 확인해 보셔야 해요. 평소보다 크거나 목 가까이에 생겼거나, 피가 나고 더 붉고 아파질 때도 마찬가지예요. [근거](https://www.nhs.uk/conditions/mouth-ulcers/ "영국 NHS: 3주 넘음, 평소와 다름, 출혈·통증·발적 증가는 진료") 열이 나거나, 피부에 물집이 잡히거나, 눈에 염증이 함께 오면 서둘러 진료를 받으세요. 면역이 약한 분도 그래요. [근거](https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis "MSD 매뉴얼 전문가판: 주의 신호: 발열, 피부 물집, 눈 염증, 면역저하")
+  2주 넘게 낫지 않는 궤양은 원인을 확인해 보세요. [근거](https://www.nidcr.nih.gov/health-info/oral-cancer "미국 국립치아·구강·안면연구소(NIDCR): 2주 넘게 가는 증상은 확인") 영국 NHS는 3주를 기준으로 해요. 평소보다 크거나 목 가까이에 생겼거나, 피가 나고 더 붉고 아파질 때도 마찬가지예요. [근거](https://www.nhs.uk/conditions/mouth-ulcers/ "영국 NHS: 3주 넘음, 평소와 다름, 출혈·통증·발적 증가는 진료") 열이 나거나, 피부에 물집이 잡히거나, 눈에 염증이 함께 오면 서둘러 진료를 받으세요. 면역이 약한 분도 그래요. [근거](https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis "MSD 매뉴얼 전문가판: 주의 신호: 발열, 피부 물집, 눈 염증, 면역저하")
 faqs:
   - question: "구내염이 자꾸 생기는 이유가 뭔가요?"
     answer: "가장 흔한 아프타성이라면 스트레스, 피로, 상처, 영양 부족, 호르몬 변화가 방아쇠가 되는 경우가 많습니다. 반복이 잦다면 철·비타민B12·엽산 상태를 확인해 보기도 해요."
   - question: "물집이 생겼다가 헐었어요."
     answer: "바이러스에 의한 형태일 수 있습니다. 아프타성은 물집 단계 없이 바로 궤양이 돼요. 물집이 먼저 생겼다면 단순포진 쪽을 생각하고, 이 경우 옮을 수 있어 주의합니다."
   - question: "얼마나 지나면 나아야 정상인가요?"
-    answer: "흔한 형태는 1~2주 안에 아뭅니다. 3주가 지나도 낫지 않거나, 점점 커지거나, 가장자리가 단단하면 원인을 확인해 봐야 해요."
+    answer: "흔한 형태는 1~2주 안에 아뭅니다. 2주가 지나도 낫지 않거나(영국 NHS는 3주를 기준으로 해요), 점점 커지거나, 가장자리가 단단하면 원인을 확인해 봐야 해요."
   - question: "어떻게 하면 덜 아픈가요?"
     answer: "맵고 짜고 뜨거운 음식, 탄산과 산성 음료를 피해 주세요. 국소 도포제나 가글이 통증을 줄이는 데 도움이 됩니다. 자극이 적은 치약으로 바꾸는 것도 방법이에요."
   - question: "연고를 계속 발라도 되나요?"
@@ -50,7 +50,7 @@ faqs:
     answer: "볼이나 입술을 같은 곳만 씹거나, 날카로운 치아·거친 충전물·맞지 않는 틀니·교정장치가 계속 쓸리면 그 자리가 반복해서 헐 수 있어요. 자극되는 곳이 있는지 치과에서 확인해 보세요."
   - question: "알코올이 든 가글로 헹궈도 되나요?"
     answer: "권하지 않아요. 알코올이 든 구강 세정액은 구내염을 일으키거나 더 심하게 할 수 있어요. 따뜻한 물에 소금을 녹여 헹구고 뱉는 방법이 있어요."
-askCards: [{"question":"제 입안 상처는 어떤 원인의 구내염인가요?","explanation":"구내염은 감염, 외상, 자극 물질, 전신질환 등 원인이 여러 가지예요. 궤양이 생긴 위치와 모양이 원인을 가리는 단서가 돼요.","sourceLabel":"MSD 매뉴얼 전문가판: 구내염의 원인과 병변 위치","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis","citeAfter":2},{"question":"언제까지 지켜봐도 되고, 언제 확인이 필요한가요?","explanation":"영국 기준으로는 3주 넘게 가는 입안 궤양은 치과나 병원에서 확인해요.","sourceLabel":"영국 NHS: 3주 넘는 궤양은 진료","sourceUrl":"https://www.nhs.uk/conditions/mouth-ulcers/","citeAfter":1},{"question":"자주 재발하는데 혈액검사가 필요할까요?","explanation":"재발이 잦으면 혈액검사로 철, 비타민 B12, 엽산, 아연 수치와 셀리악병 관련 항체를 확인하기도 해요.","sourceLabel":"MSD 매뉴얼 전문가판: 재발성 구내염의 검사 항목","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis","citeAfter":1}]
+askCards: [{"question":"제 입안 상처는 어떤 원인의 구내염인가요?","explanation":"구내염은 감염, 외상, 자극 물질, 전신질환 등 원인이 여러 가지예요. 궤양이 생긴 위치와 모양이 원인을 가리는 단서가 돼요.","sourceLabel":"MSD 매뉴얼 전문가판: 구내염의 원인과 병변 위치","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis","citeAfter":2},{"question":"언제까지 지켜봐도 되고, 언제 확인이 필요한가요?","explanation":"2주 넘게 낫지 않으면 확인받는 것이 좋아요. 영국 NHS는 3주 넘게 가는 입안 궤양을 치과나 병원에서 확인하라고 안내해요.","sourceLabel":"영국 NHS: 3주 넘는 궤양은 진료","sourceUrl":"https://www.nhs.uk/conditions/mouth-ulcers/","citeAfter":1},{"question":"자주 재발하는데 혈액검사가 필요할까요?","explanation":"재발이 잦으면 혈액검사로 철, 비타민 B12, 엽산, 아연 수치와 셀리악병 관련 항체를 확인하기도 해요.","sourceLabel":"MSD 매뉴얼 전문가판: 재발성 구내염의 검사 항목","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis","citeAfter":1}]
 approach:
   - when: "깨물었거나 보철물이 쓸려서 생긴 경우 (궤양이 하나일 때 흔함)"
     name: "자극 원인 제거"

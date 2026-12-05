@@ -51,8 +51,6 @@ faqs:
 sources:
   - url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4119315/"
     title: "문헌고찰(2014): 구강 잠재적 악성 질환"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK559163/"
-    title: "NCBI Bookshelf(StatPearls): Mucolytic Medications"
   - url: "https://europepmc.org/article/MED/40863067"
     title: "문헌고찰(2025): 빈랑과 구강 점막하 섬유증"
   - url: "https://europepmc.org/article/MED/38415846"

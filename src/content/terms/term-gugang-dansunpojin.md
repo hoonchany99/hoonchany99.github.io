@@ -55,8 +55,6 @@ faqs:
 sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis"
     title: "MSD 매뉴얼 전문가판: 구내염의 원인과 진료"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK559147/"
-    title: "NCBI Bookshelf(StatPearls): Image-Guided Breast Biopsy"
   - url: "https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-simplex-virus-hsv-infections"
     title: "MSD 매뉴얼 전문가판: 단순포진 바이러스 감염"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/recurrent-aphthous-stomatitis"

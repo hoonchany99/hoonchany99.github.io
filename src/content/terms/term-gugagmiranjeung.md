@@ -12,7 +12,7 @@ detail: |
   입꼬리가 트고 갈라져 입을 벌릴 때 쓰라립니다. 붉어지고 딱지가 앉거나, 피가 나고 붓기도 해요. [근거](https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis "클리블랜드 클리닉: 입꼬리의 갈라짐, 붉음, 딱지, 출혈, 부기, 물집, 짓무름") 한쪽만 생기기도 하고 양쪽에 생기기도 해요. [근거](https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis "클리블랜드 클리닉: 한쪽 또는 양쪽 입꼬리") 침이 고이는 자리라 잘 낫지 않고 반복되기 쉽습니다. [근거](https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis "클리블랜드 클리닉: 침이 입꼬리에 고여 생기며 치료 뒤 다시 생길 수 있음")
   
   ## 왜 생기나요
-  배경 요인이 여러 가지입니다. 가장 흔한 건 [곰팡이](/terms/gugang-kandidajeung/)나 세균 감염이에요. [근거](https://www.msdmanuals.com/home/mouth-and-dental-disorders/lip-and-tongue-disorders/lip-sores-lip-inflammation-and-other-changes "MSD 매뉴얼: 칸디다나 황색포도알균 감염") [틀니](/terms/denture/)를 쓰는 분은 대개 칸디다가, 틀니가 없는 분은 세균이 원인일 가능성이 더 커요(영국 스코틀랜드 기준). [근거](https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/angular-cheilitis/ "SDCEP: 틀니 착용자는 대개 칸디다, 틀니가 없으면 포도알균 같은 세균 가능성") 여기에 입꼬리에 침이 계속 고이는 상황이 겹치면 잘 생깁니다. [근거](https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis "클리블랜드 클리닉: 입꼬리에 고인 침, 갈라진 틈으로 세균·곰팡이 침입") 철·비타민B군 부족이나 당뇨, 면역 저하도 관련돼요. [근거](https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis "클리블랜드 클리닉: 당뇨, 면역 질환, 비타민 B·철·단백질 부족이 위험 요인")
+  배경 요인이 여러 가지입니다. [곰팡이](/terms/gugang-kandidajeung/)나 세균 감염이 원인일 수 있어요. [근거](https://www.msdmanuals.com/home/mouth-and-dental-disorders/lip-and-tongue-disorders/lip-sores-lip-inflammation-and-other-changes "MSD 매뉴얼: 칸디다나 황색포도알균 감염") [틀니](/terms/denture/)를 쓰는 분은 대개 칸디다가, 틀니가 없는 분은 세균이 원인일 가능성이 더 커요(영국 스코틀랜드 기준). [근거](https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/angular-cheilitis/ "SDCEP: 틀니 착용자는 대개 칸디다, 틀니가 없으면 포도알균 같은 세균 가능성") 여기에 입꼬리에 침이 계속 고이는 상황이 겹치면 잘 생깁니다. [근거](https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis "클리블랜드 클리닉: 입꼬리에 고인 침, 갈라진 틈으로 세균·곰팡이 침입") 철·비타민B군 부족이나 당뇨, 면역 저하도 관련돼요. [근거](https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis "클리블랜드 클리닉: 당뇨, 면역 질환, 비타민 B·철·단백질 부족이 위험 요인")
   
   ## 틀니·치아 마모와 관계
   구조적인 이유도 있습니다. [치아가 많이 닳았거나](/terms/chia-mamojeung/) [틀니](/terms/denture/)가 낮아 아래턱이 과하게 닫히면 입꼬리에 주름이 깊어져요. [근거](https://www.msdmanuals.com/home/mouth-and-dental-disorders/lip-and-tongue-disorders/lip-sores-lip-inflammation-and-other-changes "MSD 매뉴얼: 턱을 충분히 벌려 주지 못하는 틀니, 심하게 닳은 치아") 그 골에 침이 고여 습한 상태가 유지됩니다. 나이가 들며 흔해지는 이유예요. [근거](https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis "클리블랜드 클리닉: 고령에서는 틀니와 처진 입꼬리 피부가 영향")
@@ -51,7 +51,7 @@ approach:
         url: "https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/angular-cheilitis/miconazole-cream/"
       - name: "클리블랜드 클리닉"
         url: "https://my.clevelandclinic.org/health/diseases/21470-angular-cheilitis"
-    experience: ["마취 없이", "보통 하루 2번 바르기", "보통 2주쯤"]
+    experience: ["보통 마취 없이", "보통 하루 2번 바르기", "보통 2주쯤"]
   - when: "세균 감염이 겹쳤을 때"
     name: "항생 연고 병용"
     en: "Topical Antibiotic"
@@ -59,7 +59,7 @@ approach:
     sources:
       - name: "영국 SDCEP 치과 처방 지침"
         url: "https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/angular-cheilitis/"
-    experience: ["마취 없이", "처방받아 바르기"]
+    experience: ["보통 마취 없이", "처방받아 바르기"]
   - when: "틀니가 낮아 입꼬리가 접힐 때"
     name: "교합 높이 회복"
     en: "Restoration of Vertical Dimension"

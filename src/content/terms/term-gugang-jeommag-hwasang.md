@@ -24,7 +24,7 @@ detail: |
   그동안 맵고 짜고 뜨거운 음식, 탄산과 산성 음료를 피하시면 편해요. [근거](https://my.clevelandclinic.org/health/diseases/24534-burned-tongue "Cleveland Clinic: 뜨거운 음료, 감귤류, 맵고 짜고 딱딱한 음식 피하기") 차가운 음료를 조금씩 마시거나 얼음을 머금으면 통증이 덜할 수 있어요. [근거](https://my.clevelandclinic.org/health/diseases/24534-burned-tongue "Cleveland Clinic: 찬 음료와 얼음으로 통증 완화") 자극이 적은 치약으로 바꾸는 것도 도움이 됩니다. [근거](https://www.nhs.uk/conditions/mouth-ulcers/ "영국 NHS: 입안이 헐었을 때 소듐라우릴설페이트 치약 피하기")
   
   ## 아스피린은 물지 마세요
-  주의할 점이 있습니다. 아스피린을 아픈 이 옆 잇몸에 직접 물고 있으면 화상이 생길 수 있어요. [근거](https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis "MSD 매뉴얼 전문가판: 아스피린을 점막에 바르면 구내염의 원인") 이 방법은 통증에 도움이 되지 않아요. 진통제는 삼켜야 작용합니다. 2주 넘게 낫지 않으면 다른 원인을 확인합니다. [근거](https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/oral-growths "MSD 매뉴얼 전문가판: 2주 넘게 지속되는 설명 안 되는 병변은 확인 필요")
+  주의할 점이 있습니다. 아스피린을 아픈 이 옆 잇몸에 직접 물고 있으면 화상이 생길 수 있어요. [근거](https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis "MSD 매뉴얼 전문가판: 아스피린을 점막에 바르면 구내염의 원인") 진통제는 아픈 곳에 물지 말고 정해진 방법으로 드세요. 2주 넘게 낫지 않으면 다른 원인을 확인합니다. [근거](https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/oral-growths "MSD 매뉴얼 전문가판: 2주 넘게 지속되는 설명 안 되는 병변은 확인 필요")
   
   ## !이럴 땐 진료를 받으세요
   데인 곳이 검거나 하얗게 깊이 상했거나, 끓는 액체나 부식성 액체를 마셨다면 바로 응급 진료를 받으세요. [근거](https://my.clevelandclinic.org/health/diseases/24534-burned-tongue "Cleveland Clinic: 3도 화상은 검거나 흰색, 즉시 치료")
@@ -34,7 +34,7 @@ faqs:
   - question: "뜨거운 걸 먹고 입천장이 벗겨져요."
     answer: "화상 후 흔한 경과입니다. 며칠 뒤 흰 막처럼 벗겨지고 아뭅니다. 자극적인 음식을 피하시면 편해요."
   - question: "아스피린을 잇몸에 물고 있어도 되나요?"
-    answer: "하지 마세요. 화학 화상을 만들 뿐 통증에 도움이 되지 않습니다. 진통제는 삼켜야 작용해요."
+    answer: "하지 마세요. 화학 화상이 생길 수 있어요. 진통제는 아픈 곳에 물지 말고 정해진 방법으로 드세요."
   - question: "얼마나 지나면 낫나요?"
     answer: "대개 며칠에서 1~2주 안에 아뭅니다. 2주가 넘어도 낫지 않으면 다른 원인을 확인해 보세요."
   - question: "뭘 피해야 하나요?"

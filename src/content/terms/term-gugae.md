@@ -39,8 +39,6 @@ faqs:
   - question: "입천장의 혹이 커지거나 색이 변하면요?"
     answer: "치과에 알려 주세요. 구개 융기처럼 보여도 다른 병인지 확인해야 해요. 통증이나 출혈이 새로 생겨도 마찬가지예요."
 sources:
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
-    title: "NCBI Bookshelf(StatPearls): 배란과 기초체온의 생리"
   - url: "https://www.msdmanuals.com/professional/dental-disorders"
     title: "MSD 매뉴얼 전문가판: 치과 목차"
   - url: "https://training.seer.cancer.gov/anatomy/digestive/regions/mouth.html"

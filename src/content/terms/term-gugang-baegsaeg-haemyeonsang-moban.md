@@ -15,19 +15,19 @@ detail: |
   유전되는 상태입니다. [근거](https://medlineplus.gov/genetics/condition/white-sponge-nevus/ "MedlinePlus: KRT4 또는 KRT13 유전자 변이, 상염색체 우성") 가족 중에 같은 소견이 있는 경우가 흔해요. 다만 변이가 있어도 반점이 생기지 않는 사람도 있어요. [근거](https://medlineplus.gov/genetics/condition/white-sponge-nevus/ "MedlinePlus: 변이가 있어도 증상이 나타나지 않는 경우(불완전 투과)") 감염이나 생활 습관과는 관계가 없습니다.
   
   ## 증상과 치료
-  증상이 거의 없습니다. 대개 아프지 않고, 양성이라 악성으로 변하지도 않아요. [근거](https://medlineplus.gov/genetics/condition/white-sponge-nevus/ "MedlinePlus: 대개 통증이 없는 비암성(양성) 세포 증식") 그래서 치료가 필요하지 않습니다. 다만 접힌 점막에 세균이 늘어 감염되면 불편할 수 있어요. [근거](https://medlineplus.gov/genetics/condition/white-sponge-nevus/ "MedlinePlus: 겹친 조직에서 세균이 자라 감염과 불편을 일으킬 수 있음")
+  증상이 거의 없습니다. 대개 아프지 않고, 암이 아닌 양성 변화예요. [근거](https://medlineplus.gov/genetics/condition/white-sponge-nevus/ "MedlinePlus: 대개 통증이 없는 비암성(양성) 세포 증식") 그래서 치료가 필요하지 않습니다. 다만 접힌 점막에 세균이 늘어 감염되면 불편할 수 있어요. [근거](https://medlineplus.gov/genetics/condition/white-sponge-nevus/ "MedlinePlus: 겹친 조직에서 세균이 자라 감염과 불편을 일으킬 수 있음")
   
   ## 백반증과 어떻게 다른가요
   중요한 것은 [백반증](/terms/baegbanjeung/)과 구분하는 일입니다. 둘 다 하얗게 보이지만 백반증은 잠재적 악성 질환이에요. [근거](https://my.clevelandclinic.org/health/diseases/17655-leukoplakia "클리블랜드 클리닉: 문질러도 없어지지 않는 흰 반점, 구강암이 될 수 있어 진단·치료 필요") 백색 해면상 모반은 양쪽 대칭이고 어릴 때부터 있으며 가족력이 있다는 점이 단서가 됩니다. [근거](https://medlineplus.gov/genetics/condition/white-sponge-nevus/ "MedlinePlus: 유전성, 어린 시절 시작, 대개 입안 양쪽") 확실하지 않으면 조직검사로 확인할 수 있어요. [근거](https://europepmc.org/article/MED/22352924 "Pediatric Dermatology 증례·문헌 검토: 감별이 어려울 수 있고 조직검사가 진단에 유용") [근거](https://my.clevelandclinic.org/health/diseases/17655-leukoplakia "클리블랜드 클리닉: 암이 될 수 있는 백반증인지는 조직검사로 확인")
 faqs:
   - question: "치료해야 하나요?"
-    answer: "필요 없습니다. 양성이고 악성으로 변하지 않아요. 증상도 거의 없습니다. 다만 진단이 확실한지 확인하는 것은 중요해요."
+    answer: "필요 없습니다. 암이 아닌 양성 변화예요. 증상도 거의 없습니다. 다만 진단이 확실한지 확인하는 것은 중요해요."
   - question: "백반증과 어떻게 구분하나요?"
     answer: "양쪽 대칭이고, 어릴 때부터 있고, 가족력이 있다는 점이 단서입니다. 확실하지 않으면 조직검사로 확인할 수 있어요."
   - question: "옮나요?"
     answer: "옮지 않습니다. 유전되는 상태예요. 가족 중에 같은 소견이 있는 경우가 흔합니다."
   - question: "나중에 암이 되나요?"
-    answer: "악성으로 변하는 것으로 보고되지 않습니다. 이 점이 백반증과 결정적으로 다른 부분이에요."
+    answer: "백색 해면상 모반은 암이 아닌 양성 변화예요. 이 점이 백반증과 다른 부분이에요."
   - question: "없앨 수 있나요?"
     answer: "확립된 치료는 없고 대개 필요하지도 않아요. 진단만 확실히 해 두면 그대로 지내는 경우가 많아요."
   - question: "문질러도 지워지지 않는 하얀 부분은 괜찮은가요?"

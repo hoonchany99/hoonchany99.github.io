@@ -50,8 +50,6 @@ faqs:
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/implants"
     title: "미국치과의사협회(ADA): 임플란트 주제 안내"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK534881/"
-    title: "NCBI Bookshelf(Endotext): 공격성 뇌하수체 종양"
   - url: "https://my.clevelandclinic.org/health/treatments/21727-dental-bone-graft"
     title: "클리블랜드 클리닉: 치과 뼈이식의 쓰임, 재료 종류, 과정, 회복과 주의점"
   - url: "https://europepmc.org/article/MED/34070157"

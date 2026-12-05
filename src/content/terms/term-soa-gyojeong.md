@@ -35,6 +35,8 @@ relatedTerms:
   - aggyojeong-susul
   - gineungjeog-gyojeong-jangchi
   - gyojeong-balchi
+  - gonggan-yuji-jangchi
+  - gugae-hwagjang-jangchi
 relatedPosts:
   []
 ---

@@ -55,6 +55,7 @@ relatedTerms:
   - chiyag
   - cavity
   - chigeun-pigaesul
+  - guganggeonjojeung
 relatedPosts:
   []
 ---

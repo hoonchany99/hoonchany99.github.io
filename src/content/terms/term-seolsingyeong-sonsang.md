@@ -35,6 +35,7 @@ relatedTerms:
   - impeulranteu-1cha-susul
   - hachijosingyeong
   - root-canal
+  - gugang-isanggamgagjeung
 relatedPosts:
   []
 ---

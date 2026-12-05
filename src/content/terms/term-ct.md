@@ -67,6 +67,7 @@ relatedTerms:
   - bangsaseon-anjeon
   - implant
   - impacted-tooth
+  - gugangaganmyeon-goljeol
 relatedPosts:
   []
 askCards: [{"question":"이번 CT가 꼭 필요한 이유는 무엇인가요? 선량이 낮은 촬영으로는 어렵나요?","explanation":"미국치과의사협회는 선량이 더 낮은 방법으로 필요한 진단 정보를 얻을 수 없을 때만 CBCT를 쓰라고 권해요.","sourceLabel":"미국치과의사협회(ADA) 2024년 2월 1일 보도자료: CBCT 사용 기준(미국)","sourceUrl":"https://www.ada.org/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry","citeAfter":1},{"question":"필요한 부위만 좁게 찍나요?","explanation":"RadiologyInfo 안내에 따르면 콘빔 CT는 입 전체를 찍을 수도 있고 턱의 한 부위만 좁혀 찍을 수도 있어요.","sourceLabel":"RadiologyInfo(북미영상의학회·미국영상의학회) 치과 콘빔 CT: 전체 촬영과 국소 촬영","sourceUrl":"https://www.radiologyinfo.org/en/info/dentalconect","citeAfter":1},{"question":"이번 촬영은 건강보험이 되나요?","explanation":"건강보험 고시는 파노라마 등 일반 촬영으로 진단이 불확실한 경우 가운데 정해진 조건에서 치과 콘빔 CT를 급여로 인정해요.","sourceLabel":"건강보험심사평가원 요양급여 세부사항(2026년 7월판) 다245-1: 다245-1 급여 조건","sourceUrl":"https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf","citeAfter":1}]

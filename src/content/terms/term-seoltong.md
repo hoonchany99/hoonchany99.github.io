@@ -52,6 +52,8 @@ relatedTerms:
   - root-canal
   - implant
   - wisdom-tooth
+  - gugang-alrereugi-jeunghugun
+  - gugang-isanggamgagjeung
 relatedPosts:
   []
 ---

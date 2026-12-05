@@ -56,6 +56,7 @@ relatedTerms:
   - periodontitis
   - scaling-root-planing
   - chiju-yujigwanri
+  - gyohab-oesang
 relatedPosts:
   []
 ---

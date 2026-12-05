@@ -56,6 +56,7 @@ relatedTerms:
   - chigeun
   - scaling-root-planing
   - calculus
+  - gonggyeogseong-chijuyeom
 relatedPosts:
   []
 ---

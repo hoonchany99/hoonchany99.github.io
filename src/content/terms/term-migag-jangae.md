@@ -34,6 +34,8 @@ relatedTerms:
   - noin-yeonhajangae
   - tmd
   - cavity
+  - gugang-isanggamgagjeung
+  - gugang-metalrig-teiseuteu
 relatedPosts:
   []
 ---

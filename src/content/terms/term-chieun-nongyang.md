@@ -84,6 +84,7 @@ relatedTerms:
   - jeolgae-baenong
   - scaling
   - periodontal-pocket
+  - golmagha-nongyang
 relatedPosts:
   []
 ---

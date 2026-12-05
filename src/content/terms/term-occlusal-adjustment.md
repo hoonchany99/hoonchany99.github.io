@@ -43,6 +43,8 @@ relatedTerms:
   - bocheol-gyohab-jojeong
   - 1geub-bujeonggyohab
   - 2geub-bujeonggyohab
+  - gyohab-oesang
+  - gyohabji
 relatedPosts:
   - slug: crown-3320
     title: "크라운이 높게 느껴진다면? 교합 조정이 필요한 신호입니다"

@@ -52,6 +52,8 @@ relatedTerms:
   - cavity
   - root-canal
   - implant
+  - gugang-baegsaeg-haemyeonsang-moban
+  - gugang-jeommag-melranin-saegsochimchag
 relatedPosts:
   []
 ---

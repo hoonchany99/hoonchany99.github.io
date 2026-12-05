@@ -36,6 +36,7 @@ relatedTerms:
   - gugang-alrereugi-jeunghugun
   - gugang-baegsaeg-haemyeonsang-moban
   - eorini-chungchi-yebang
+  - gugga-muryo-geomjin
 relatedPosts:
   []
 ---

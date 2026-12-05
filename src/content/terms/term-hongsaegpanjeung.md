@@ -53,6 +53,8 @@ relatedTerms:
   - baegbanjeung
   - cavity
   - root-canal
+  - gugang-baegsaeg-haemyeonsang-moban
+  - gugang-jeommagha-seomyujeung
 relatedPosts:
   []
 ---

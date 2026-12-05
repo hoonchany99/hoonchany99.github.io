@@ -43,8 +43,6 @@ sources:
     title: "미국치주과학회(AAP): 임플란트 전 뼈 보강"
   - url: "https://my.clevelandclinic.org/health/treatments/21727-dental-bone-graft"
     title: "클리블랜드 클리닉: 치과 뼈이식의 목적·재료·과정·회복"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
-    title: "NCBI Bookshelf 자료"
   - url: "https://pocketdentistry.com/1-anatomy-of-the-periodontium-2/"
     title: "Pocket Dentistry: 치주 조직 해부"
 askCards: [{"question":"제 치조골은 어느 부위가 얼마나 줄었나요?","explanation":"치주염이 있으면 치주낭 깊이를 재고 X-ray로 치아 옆 뼈 손실을 확인해요.","sourceLabel":"MSD 매뉴얼: 치주염 진단","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders/periodontitis","citeAfter":1},{"question":"뼈가 줄어든 원인은 잇몸병인가요, 치아를 뺀 것 때문인가요?","explanation":"치아를 빼면 뼈를 유지하던 자극이 끊겨 치조제가 위축돼요. 치주염도 염증으로 치조골 손실을 일으켜요.","sourceLabel":"MSD 매뉴얼: 치아 지지 조직과 발치 후 변화","sourceUrl":"https://www.msdmanuals.com/professional/dental-disorders/approach-to-the-dental-patient/dental-anatomy-and-development","citeAfter":2},{"question":"임플란트 전에 뼈 보강이 필요한가요? 어떤 방법인가요?","explanation":"임플란트를 받칠 뼈가 부족하면 잇몸을 열어 빈 곳을 뼈나 대체재로 채우거나, 위턱 뒤쪽은 상악동 바닥을 올려 뼈를 만드는 방법이 있어요.","sourceLabel":"미국치주과학회(AAP): 치조제 보강과 상악동 거상","sourceUrl":"https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/","citeAfter":1}]

@@ -35,8 +35,6 @@ faqs:
   - question: "신경치료한 치아 뿌리에 문제가 다시 생기면 어떻게 알 수 있나요?"
     answer: "씹거나 만질 때 아프거나, 잇몸이 붓고 뾰루지처럼 고름 나는 곳이 생기면 치과에 알려 주세요. 증상이 없을 수도 있어서, 정기 검진에서 X-ray로 확인해요."
 sources:
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
-    title: "StatPearls(NCBI Bookshelf) 자료"
   - url: "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf"
     title: "미국근관치료학회(AAE): 근관치료 진단 자료"
   - url: "https://www.msdmanuals.com/home/mouth-and-dental-disorders/biology-of-the-mouth-and-teeth/biology-of-the-teeth"

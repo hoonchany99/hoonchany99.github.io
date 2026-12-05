@@ -37,8 +37,6 @@ faqs:
   - question: "신경치료와 크라운 치료는 같은 건가요?"
     answer: "달라요. 신경치료는 치아 속 감염된 치수를 없애고 속을 채우는 치료이고, 크라운은 치아 겉을 덮는 씌우개예요. 신경치료 뒤에 치아를 보호하려고 크라운을 하기도 해요."
 sources:
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
-    title: "NCBI Bookshelf NBK546686"
   - url: "https://www.dentalcare.com/en-us/ce-courses/ce592/clinical-anatomy-of-the-healthy-gingival-unit"
     title: "Dentalcare 교육 과정: 건강한 잇몸의 해부"
   - url: "https://my.clevelandclinic.org/health/body/24655-teeth"

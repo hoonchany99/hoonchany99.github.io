@@ -27,7 +27,6 @@ faqs:
   - question: "위턱도 움직이나요?"
     answer: "움직이지 않습니다. 머리뼈에 붙어 고정되어 있어요. 씹을 때 움직이는 건 아래턱입니다."
 sources:
-  - "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
   - "https://www.msdmanuals.com/professional/dental-disorders"
 updated: "2026-08-16"
 relatedTerms:

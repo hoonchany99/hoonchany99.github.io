@@ -683,7 +683,6 @@ export const termsAuthored: AuthoredTerm[] = [
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://www.msdmanuals.com/professional/dental-disorders',
     ],
     reviewed: false,
@@ -727,7 +726,6 @@ export const termsAuthored: AuthoredTerm[] = [
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://www.dentalcare.com/en-us/ce-courses/ce592/clinical-anatomy-of-the-healthy-gingival-unit',
     ],
     reviewed: false,
@@ -771,7 +769,6 @@ export const termsAuthored: AuthoredTerm[] = [
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/endodonticdiagnosisfall2013.pdf',
     ],
     reviewed: false,
@@ -991,7 +988,6 @@ export const termsAuthored: AuthoredTerm[] = [
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://pocketdentistry.com/1-anatomy-of-the-periodontium-2/',
     ],
     reviewed: false,
@@ -1035,7 +1031,6 @@ export const termsAuthored: AuthoredTerm[] = [
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://pocketdentistry.com/1-anatomy-of-the-periodontium-2/',
     ],
     reviewed: false,
@@ -3723,7 +3718,6 @@ export const termsAuthored: AuthoredTerm[] = [
     ],
     sources: [
       'https://www.ada.org/resources/ada-library/oral-health-topics/implants',
-      'https://www.ncbi.nlm.nih.gov/books/NBK534881/',
     ],
     reviewed: false,
   },
@@ -4823,7 +4817,6 @@ export const termsAuthored: AuthoredTerm[] = [
     ],
     sources: [
       'https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/stomatitis',
-      'https://www.ncbi.nlm.nih.gov/books/NBK559147/',
     ],
     reviewed: false,
   },
@@ -5760,7 +5753,6 @@ export const termsAuthored: AuthoredTerm[] = [
     ],
     sources: [
       'https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337',
-      'https://www.ncbi.nlm.nih.gov/books/NBK534881/',
     ],
     reviewed: false,
   },
@@ -6859,7 +6851,6 @@ X-ray만으로 육아종과 구분하기 어렵습니다. 둘 다 비슷하게 �
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://www.msdmanuals.com/professional/dental-disorders',
     ],
     reviewed: false,
@@ -6903,7 +6894,6 @@ X-ray만으로 육아종과 구분하기 어렵습니다. 둘 다 비슷하게 �
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
     ],
     reviewed: false,
@@ -6947,7 +6937,6 @@ X-ray만으로 육아종과 구분하기 어렵습니다. 둘 다 비슷하게 �
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://www.msdmanuals.com/professional/dental-disorders',
     ],
     reviewed: false,
@@ -9358,7 +9347,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/oral-lesions',
-      'https://www.ncbi.nlm.nih.gov/books/NBK563255/',
     ],
     reviewed: false,
   },
@@ -9401,7 +9389,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK563255/',
       'https://www.msdmanuals.com/professional/dental-disorders/tumors-of-the-oral-cavity-and-neck',
     ],
     reviewed: false,
@@ -9446,7 +9433,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/oral-lesions',
-      'https://www.ncbi.nlm.nih.gov/books/NBK563255/',
     ],
     reviewed: false,
   },
@@ -10018,7 +10004,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://www.msdmanuals.com/professional/infectious-diseases/herpesviruses/herpes-simplex-virus-hsv-infections',
-      'https://www.ncbi.nlm.nih.gov/books/NBK559147/',
     ],
     reviewed: false,
   },
@@ -10062,7 +10047,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4119315/',
-      'https://www.ncbi.nlm.nih.gov/books/NBK559163/',
     ],
     reviewed: false,
   },
@@ -10722,7 +10706,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337',
-      'https://www.ncbi.nlm.nih.gov/books/NBK534881/',
     ],
     reviewed: false,
   },
@@ -10765,7 +10748,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK534881/',
       'https://www.ada.org/resources/ada-library/oral-health-topics/implants',
     ],
     reviewed: false,
@@ -10809,7 +10791,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK534881/',
       'https://www.ada.org/resources/ada-library/oral-health-topics/implants',
     ],
     reviewed: false,
@@ -11953,7 +11934,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK546686/',
       'https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337',
     ],
     reviewed: false,

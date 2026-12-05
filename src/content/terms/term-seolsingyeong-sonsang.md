@@ -28,7 +28,6 @@ faqs:
     answer: "마취가 풀릴 시간이 지났는데도 저림이 이어지면 바로 알려 주세요. 시점에 따라 할 수 있는 대응이 달라집니다."
 sources:
   - "https://www.mcgill.ca/omfs/patient-info/teeth-extractions"
-  - "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
 updated: "2026-08-16"
 relatedTerms:
   - hachijosingyeong-sonsang

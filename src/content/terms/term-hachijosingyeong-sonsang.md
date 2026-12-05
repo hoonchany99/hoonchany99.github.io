@@ -48,7 +48,6 @@ approach:
     detail: "끊어진 신경을 잇는 수술을 검토해요. 시기를 놓치면 성공률이 떨어져요."
 sources:
   - "https://www.mcgill.ca/omfs/patient-info/teeth-extractions"
-  - "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
 updated: "2026-08-16"
 relatedTerms:
   - implant

@@ -48,8 +48,6 @@ askCards: [{"question":"미니스크류를 쓰면 무엇이 달라지나요?","e
 sources:
   - url: "https://www.aaoinfo.org/"
     title: "미국교정치과의사협회(AAO): 환자용 교정 정보"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
-    title: "미국 국립의학도서관 NCBI Bookshelf: 교정용 미니스크류 참고 자료"
   - url: "https://europepmc.org/article/MED/40322412"
     title: "서술적 문헌고찰(2025): 임시 골성 고정장치(TAD)"
   - url: "https://aaoinfo.org/resources/glossary-of-orthodontic-terms/"

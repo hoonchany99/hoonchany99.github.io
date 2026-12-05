@@ -47,7 +47,6 @@ approach:
     detail: "옆 치아를 이용해 채워요. 삭제를 최소화하는 방식도 있어요."
 sources:
   - "https://www.aapd.org/research/oral-health-policies--recommendations/"
-  - "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
 updated: "2026-08-16"
 relatedTerms:
   - prosthesis

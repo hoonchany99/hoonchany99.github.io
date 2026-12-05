@@ -44,8 +44,6 @@ faqs:
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays"
     title: "미국치과의사협회(ADA) 치과 X-ray 안내"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
-    title: "NCBI Bookshelf NBK574543"
   - url: "https://www.hira.or.kr/ebooksc/2026/08/BZ202608113877543.pdf"
     title: "건강보험심사평가원 요양급여 세부사항(2026년 7월판, 고시 제2026-144호) 다245-1 치과 CT(콘빔) 급여 조건"
   - url: "https://www.radiologyinfo.org/en/info/dentalconect"

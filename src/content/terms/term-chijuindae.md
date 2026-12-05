@@ -35,8 +35,6 @@ faqs:
   - question: "씹을 때 아프면 치주인대에 문제가 생긴 건가요?"
     answer: "그것만으로는 알 수 없어요. 뿌리 끝으로 감염이 번지면 누르거나 두드릴 때 아주 예민해질 수 있고, 충치나 치수 문제, 부비동염처럼 다른 원인도 있어요. 검사로 원인을 확인해야 해요."
 sources:
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK546686/"
-    title: "NCBI Bookshelf(StatPearls): 치주 조직 해부"
   - url: "https://pocketdentistry.com/1-anatomy-of-the-periodontium-2/"
     title: "Pocket Dentistry: 치주 조직의 해부"
   - url: "https://europepmc.org/article/MED/40497939"

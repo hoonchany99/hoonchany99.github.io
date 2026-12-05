@@ -2970,7 +2970,6 @@ export const termsAuthored: AuthoredTerm[] = [
     ],
     sources: [
       'https://www.aaoinfo.org/',
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
     ],
     reviewed: false,
   },
@@ -4069,7 +4068,6 @@ export const termsAuthored: AuthoredTerm[] = [
     ],
     sources: [
       'https://www.ada.org/resources/ada-library/oral-health-topics/anesthesia-and-sedation',
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
     ],
     reviewed: false,
   },
@@ -4113,7 +4111,6 @@ export const termsAuthored: AuthoredTerm[] = [
     ],
     sources: [
       'https://www.ada.org/resources/ada-library/oral-health-topics/anesthesia-and-sedation',
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
     ],
     reviewed: false,
   },
@@ -4597,7 +4594,6 @@ export const termsAuthored: AuthoredTerm[] = [
     ],
     sources: [
       'https://www.mcgill.ca/omfs/patient-info/teeth-extractions',
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
     ],
     reviewed: false,
   },
@@ -6060,7 +6056,6 @@ export const termsAuthored: AuthoredTerm[] = [
     ],
     sources: [
       'https://www.ada.org/resources/ada-library/oral-health-topics/x-rays',
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
     ],
     reviewed: false,
   },
@@ -6894,7 +6889,8 @@ X-ray만으로 육아종과 구분하기 어렵습니다. 둘 다 비슷하게 �
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
+      'https://www.ncbi.nlm.nih.gov/books/NBK532292/',
+      'https://www.ncbi.nlm.nih.gov/books/NBK547685/',
     ],
     reviewed: false,
   },
@@ -6980,7 +6976,6 @@ X-ray만으로 육아종과 구분하기 어렵습니다. 둘 다 비슷하게 �
       },
     ],
     sources: [
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
       'https://www.mcgill.ca/omfs/patient-info/teeth-extractions',
     ],
     reviewed: false,
@@ -7025,7 +7020,6 @@ X-ray만으로 육아종과 구분하기 어렵습니다. 둘 다 비슷하게 �
     ],
     sources: [
       'https://www.mcgill.ca/omfs/patient-info/teeth-extractions',
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
     ],
     reviewed: false,
   },
@@ -8193,7 +8187,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://www.aapd.org/research/oral-health-policies--recommendations/',
-      'https://www.ncbi.nlm.nih.gov/books/NBK574543/',
     ],
     reviewed: false,
   },

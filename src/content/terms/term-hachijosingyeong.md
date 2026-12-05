@@ -27,7 +27,6 @@ faqs:
   - question: "양쪽이 동시에 마비되나요?"
     answer: "한쪽씩 마취합니다. 양쪽을 동시에 하면 입술 감각이 전혀 없어 불편하고 다칠 위험이 커요. 그래서 나눠서 치료하는 경우가 많습니다."
 sources:
-  - "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
   - "https://www.mcgill.ca/omfs/patient-info/teeth-extractions"
 updated: "2026-08-16"
 relatedTerms:

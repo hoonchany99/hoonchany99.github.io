@@ -27,7 +27,10 @@ faqs:
   - question: "아래턱이 부러지기도 하나요?"
     answer: "외상으로 골절이 생길 수 있습니다. 부딪힌 뒤 물림이 달라졌거나 입이 잘 안 벌어지면 확인이 필요해요. 이 경우 구강악안면외과 진료가 필요합니다."
 sources:
-  - "https://www.ncbi.nlm.nih.gov/books/NBK574543/"
+  - url: "https://www.ncbi.nlm.nih.gov/books/NBK532292/"
+    title: "StatPearls(NCBI Bookshelf) 아래턱뼈 해부: 두개골에서 가장 큰 뼈로 아래턱을 이루고 턱관절로 두개골과 이어져 움직임"
+  - url: "https://www.ncbi.nlm.nih.gov/books/NBK547685/"
+    title: "StatPearls(NCBI Bookshelf) 하악공 해부: 아래턱뼈는 두개골에서 유일하게 움직이는 뼈, 하악공은 신경과 혈관이 지나는 통로"
 updated: "2026-08-16"
 relatedTerms:
   - cavity

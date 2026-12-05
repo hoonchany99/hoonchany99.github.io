@@ -87,6 +87,7 @@ relatedTerms:
   - syogeuren-jeunghugun
   - ihaseon
   - jeolgae-baenong
+  - hamajong
 relatedPosts:
   []
 ---

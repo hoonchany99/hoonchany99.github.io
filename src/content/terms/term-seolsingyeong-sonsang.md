@@ -35,6 +35,7 @@ relatedTerms:
   - hachijosingyeong
   - root-canal
   - gugang-isanggamgagjeung
+  - hamajong
 relatedPosts:
   []
 ---

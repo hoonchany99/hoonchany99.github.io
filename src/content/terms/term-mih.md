@@ -58,6 +58,7 @@ relatedTerms:
   - extraction
   - fluoride
   - bulso-dopo
+  - hwaiteu-seupas
 relatedPosts:
   []
 ---

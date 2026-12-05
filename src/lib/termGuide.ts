@@ -84,6 +84,11 @@ export const GUIDE_KIND_BY_SLUG: Readonly<Record<string, GuideKind>> = {
   'gwagaegyohab': 'condition',
   'gyohab-oesang': 'condition',
   'gyojeong-jaebal': 'condition',
+  'hachijosingyeong-sonsang': 'condition',
+  'hwaiteu-seupas': 'condition',
+  'icha-usig': 'condition',
+  'impeulranteu-silpae': 'condition',
+  'iso-maengchul': 'condition',
   // 잇몸 분야지만 치료 → 「치료 전」
   'gum-graft': 'treatment',
   'scaling-root-planing': 'treatment',
@@ -101,6 +106,13 @@ export const GUIDE_KIND_BY_SLUG: Readonly<Record<string, GuideKind>> = {
   'gyohabji': 'concept',
   'gyojeong-jindan-geomsa': 'concept',
   'gyojeongyong-miniseukeuryu': 'concept',
+  'gyojeongyong-waieo': 'concept',
+  'hachijosingyeong': 'concept',
+  'hilring-eobeoteumeonteu': 'concept',
+  'impeulranteu-pigseucheo': 'concept',
+  'impeulranteu-eobeoteumeonteu': 'concept',
+  'impeulranteu-gwanri': 'concept',
+  'imsichia': 'concept',
 };
 
 export const guideKind = (category: string | undefined | null, slug?: string | null): GuideKind =>

@@ -55,6 +55,7 @@ relatedTerms:
   - geubseong-goesaseong-gweyangseong-chieunyeom
   - yagmul-alrereugiwa-chigwa
   - goldagongjeung-hwanja-chigwa
+  - hangamchiryo-hwanja-chigwa
 relatedPosts:
   []
 ---

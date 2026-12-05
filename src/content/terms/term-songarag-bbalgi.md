@@ -49,6 +49,7 @@ relatedTerms:
   - implant
   - wisdom-tooth
   - gaebanggyohab
+  - hyeo-naemilgi
 relatedPosts:
   []
 ---

@@ -54,6 +54,7 @@ relatedTerms:
   - jeondalmachwi
   - pyomyeon-machwi
   - chigwa-gongpojeung
+  - hachijosingyeong
 relatedPosts:
   - slug: dentalgeneral-anesthesia
     title: "치과전신마취, 아직도 모르시나요?"

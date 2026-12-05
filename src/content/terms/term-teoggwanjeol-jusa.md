@@ -35,6 +35,7 @@ relatedTerms:
   - teoggwanjeol-diseukeu-byeonwi
   - teoggwanjeol-gangjigjeung
   - teoggwanjeol-golgwanjeolyeom
+  - igali-botogseu
 relatedPosts:
   []
 ---

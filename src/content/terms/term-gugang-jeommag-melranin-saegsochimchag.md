@@ -65,6 +65,8 @@ relatedTerms:
   - gugangam
   - pyeonpyeongtaeseon
   - tooth-discoloration
+  - heugmoseol
+  - hyeolgwanjong
 relatedPosts:
   []
 ---

@@ -48,6 +48,7 @@ relatedTerms:
   - root-canal
   - implant
   - wisdom-tooth
+  - hyeo-galrajim
 relatedPosts:
   []
 ---

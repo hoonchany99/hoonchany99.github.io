@@ -53,6 +53,7 @@ relatedTerms:
   - root-canal
   - implant
   - chimsaemyeom
+  - ihaseon
 relatedPosts:
   []
 ---

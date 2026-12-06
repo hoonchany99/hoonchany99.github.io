@@ -54,6 +54,7 @@ relatedTerms:
   - goldagongjeung-hwanja-chigwa
   - hangamchiryo-hwanja-chigwa
   - cheos-chigwa-bangmun
+  - hangeunggojewa-chigwa
 relatedPosts:
   []
 ---

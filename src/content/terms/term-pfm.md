@@ -57,6 +57,7 @@ relatedTerms:
   - prosthesis
   - bridge
   - bocheol-sumyeong
+  - ismom-saegsochimchag
 relatedPosts:
   - slug: zirconia-crown-price
     title: "크라운 재료별 가격, 골드·지르코니아·PFM 어떤 게 나을까?"

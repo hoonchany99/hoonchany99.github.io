@@ -7263,7 +7263,6 @@ X-ray만으로 육아종과 구분하기 어렵습니다. 둘 다 비슷하게 �
     ],
     sources: [
       'https://www.ada.org/resources/ada-library/oral-health-topics/anticoagulant-and-antiplatelet-medications',
-      'https://www.ncbi.nlm.nih.gov/books/NBK534213/',
     ],
     reviewed: false,
   },
@@ -9601,7 +9600,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/tongue-discoloration-and-other-changes',
-      'https://www.ncbi.nlm.nih.gov/books/NBK554466/',
     ],
     reviewed: false,
   },
@@ -11532,7 +11530,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan',
-      'https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337',
     ],
     reviewed: false,
   },
@@ -11576,7 +11573,6 @@ X-ray로 확인합니다. 유치가 빠질 시기가 되었는데도 안 흔들�
     ],
     sources: [
       'https://www.ada.org/resources/ada-library/oral-health-topics/cancer-head-and-neck',
-      'https://www.ncbi.nlm.nih.gov/books/NBK565813/',
     ],
     reviewed: false,
   },

@@ -6,7 +6,7 @@ en: "Gingival Pigmentation"
 tier: B
 aliases:
   - "잇몸 색소침착"
-definition: "잇몸 색소침착은 잇몸이 검거나 갈색으로 보이는 상태예요. 대부분 타고난 것이고 건강과는 무관합니다."
+definition: "잇몸 색소침착은 잇몸이 검거나 갈색으로 보이는 상태예요. 타고난 색이라면 건강과는 무관할 수 있어요."
 detail: |
   ## 잇몸 색이 다른 이유
   잇몸 색은 사람마다 다릅니다. [멜라닌 색소](/terms/gugang-jeommag-melranin-saegsochimchag/)가 많으면 검거나 갈색을 띠어요. [근거](https://www.dentalcare.com/en-us/ce-courses/ce592/clinical-anatomy-of-the-healthy-gingival-unit "덴탈케어 임상 교육 과정: 건강한 잇몸은 보통 연한 분홍색이지만 인종적 배경에 따라 정상적인 색소침착이 있음") 이건 피부색이 다른 것과 비슷한 자연스러운 차이예요. [근거](https://europepmc.org/article/MED/36439562 "연구(2022, 유치원 아동 310명): 피부색이 짙을수록 잇몸 색소침착도 짙은 상관관계") 타고난 색이라면 잇몸 건강과는 관계가 없습니다. [근거](https://europepmc.org/article/MED/30671761 "종설(2019): 구강 점막의 갈색·검은 색소는 생리적인 것부터 약물·금속 등 다양한 원인이 있고, 생리적 색소침착은 해롭지 않음")

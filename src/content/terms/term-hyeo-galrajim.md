@@ -49,7 +49,7 @@ sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/tongue-discoloration-and-other-changes"
     title: "MSD 매뉴얼 전문가판: 혀 변색과 기타 변화"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK554466/"
-    title: "NCBI Bookshelf(StatPearls): 혀 질환 참고 문서"
+    title: "StatPearls(NCBI Bookshelf): 지도설(지도 모양 혀)"
   - url: "https://www.msdmanuals.com/professional/dental-disorders/lip-and-tongue-disorders/tongue-discoloration-and-other-changes"
     title: "MSD 매뉴얼 전문가판: 혀 변색과 기타 변화(혀 갈라짐·지도설)"
   - url: "https://my.clevelandclinic.org/health/diseases/fissured-tongue"

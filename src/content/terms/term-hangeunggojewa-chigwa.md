@@ -83,8 +83,6 @@ approach:
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/anticoagulant-and-antiplatelet-medications"
     title: "미국치과의사협회(ADA): 항응고제·항혈소판제 복용 환자 안내"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK534213/"
-    title: "StatPearls(NCBI Bookshelf): 항응고제와 치과 진료"
   - url: "https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/"
     title: "영국 SDCEP: 항응고제·항혈소판제 복용 환자 치과 관리 지침 안내"
   - url: "https://www.sdcep.org.uk/media/4gslzda1/sdcep-management-of-dental-patients-taking-anticoagulants-or-antiplatelet-drugs-2nd-edition.pdf"

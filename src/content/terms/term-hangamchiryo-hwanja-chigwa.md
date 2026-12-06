@@ -42,8 +42,6 @@ faqs:
 sources:
   - url: "https://www.ada.org/resources/ada-library/oral-health-topics/cancer-head-and-neck"
     title: "미국치과의사협회(ADA): 머리·목 암과 구강 건강"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK565813/"
-    title: "StatPearls(NCBI Bookshelf): 항암·방사선 치료 환자의 구강 관리"
   - url: "https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-hp-pdq"
     title: "미국 국립암연구소(NCI) PDQ 의료진용: 암 치료의 구강 합병증"
   - url: "https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq"

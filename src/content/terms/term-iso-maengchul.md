@@ -6,7 +6,7 @@ en: "Ectopic Eruption"
 tier: B
 aliases:
   - "이소 맹출"
-definition: "이소 맹출은 치아가 제자리가 아닌 방향으로 나오는 상태예요. 방치하면 옆 치아 뿌리를 녹이거나 자리를 잃을 수 있습니다."
+definition: "이소 맹출은 치아가 제자리가 아닌 방향으로 나오는 상태예요. 두면 옆 치아 뿌리에 영향을 주거나 자리가 부족해질 수 있어요."
 detail: |
   ## 이소 맹출은 어떤 상태인가요
   치아는 정해진 길을 따라 올라옵니다. 그 경로에서 벗어나 비정상적인 위치나 방향으로 나오는 것을 이소 맹출이라고 해요. [근거](https://www.aapd.org/globalassets/media/publications/archives/kupietzky-22-05.pdf "미국소아치과학회지(Kupietzky, 2000): 이소 맹출은 치아가 비정상적인 위치나 방향으로 나오는 것") 위턱 첫 번째 큰어금니에서 비교적 흔하다고 보고돼요. 첫 번째 큰어금니의 이소 맹출은 일반 인구에서 1.8~6% 정도로 보고됐습니다. [근거](https://www.aapd.org/globalassets/media/publications/archives/kupietzky-22-05.pdf "미국소아치과학회지(Kupietzky, 2000): 첫 번째 영구 큰어금니의 이소 맹출은 일반 인구에서 1.8~6%, 위턱 첫 번째 큰어금니가 가장 흔한 치아") 송곳니도 사랑니 다음으로 [매복](/terms/impacted-tooth/)되기 쉬운 치아로 알려져 있어요. [근거](https://rcseng.ac.uk/-/media/Files/RCS/FDS/Guidelines/2Management-of-the-Palatally-Ectopic-Maxillary-Canine--revised-with-edits-25-Jan-2023.pdf "영국 왕립외과의사협회 치과학부 진료지침(2022): 위턱 송곳니는 아래턱 사랑니 다음으로 묻히는 빈도가 높고 유병률은 약 1.5%")

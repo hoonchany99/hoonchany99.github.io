@@ -43,7 +43,7 @@ sources:
   - url: "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders"
     title: "MSD 매뉴얼 전문가판: 구강·인두 질환 목차"
   - url: "https://www.ncbi.nlm.nih.gov/books/NBK562211/"
-    title: "NCBI Bookshelf(NBK562211)"
+    title: "StatPearls(NCBI Bookshelf): 턱밑샘염과 침샘 비대"
   - url: "https://my.clevelandclinic.org/health/body/23232-parotid-gland"
     title: "클리블랜드 클리닉: 이하선의 위치, 기능, 관, 안면신경"
   - url: "https://my.clevelandclinic.org/health/diseases/23577-parotitis-parotid-gland-swelling"

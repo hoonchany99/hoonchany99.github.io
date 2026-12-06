@@ -6,7 +6,7 @@ en: "Implant Maintenance"
 tier: B
 aliases:
   - "임플란트 관리"
-definition: "임플란트 관리는 자연치보다 더 신경 써야 해요. 시린 느낌이 없어 문제를 늦게 알아채기 때문입니다."
+definition: "임플란트도 꾸준한 관리가 필요해요. 시린 느낌이 없어 문제를 늦게 알아챌 수 있기 때문입니다."
 detail: |
   ## 임플란트는 왜 더 신경 써야 하나요
   [임플란트](/terms/implant/)를 하면 관리가 끝난다고 생각하기 쉽습니다. 실제로는 반대예요. 임플란트에는 치아 신경이 없어 시리거나 아프다는 경고가 약할 수 있습니다. 뼈가 녹고 있어도 모를 수 있어요. 임플란트 주변 질환은 흔해서, 한 체계적 문헌고찰에서는 임플란트를 한 환자 중 절반이 넘게 10년 안에 [점막염](/terms/impeulranteu-juwi-jeommagyeom/)이나 [주위염](/terms/peri-implantitis/)을 겪은 것으로 보고됐어요. [근거](https://europepmc.org/article/MED/40489307 "미국임플란트학회·미국치주과학회 체계적 문헌고찰(2025): 환자 기준 점막염 46%, 주위염 21%, 10년 추적에서 절반 이상") 그래서 증상이 없어도 정기적으로 점검하는 것이 예방의 핵심이에요. [근거](https://www.periodontalcare.sdcep.org.uk/guidance/dental-implants/general-care-of-dental-implants/ "영국 SDCEP 지침: 임플란트 조직의 정기 점검이 주위 질환 예방의 핵심, 문제를 일찍 찾으면 치료가 쉬움")

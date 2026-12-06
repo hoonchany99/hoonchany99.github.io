@@ -53,8 +53,6 @@ faqs:
 sources:
   - url: "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan"
     title: "미국산부인과학회(ACOG): 임신과 생애 전반의 구강 건강 관리"
-  - url: "https://aap.onlinelibrary.wiley.com/doi/10.1002/JPER.19-0337"
-    title: "치주학회지(2020): 치은 표현형과 치주 건강 유지(미국치주과학회 보고)"
   - url: "https://health.clevelandclinic.org/hormones-and-oral-health"
     title: "Cleveland Clinic: 에스트로겐·프로게스테론과 구강 건강"
   - url: "https://my.clevelandclinic.org/health/diseases/22484-pregnancy-gingivitis"

@@ -6,7 +6,7 @@ en: "Pregnancy Gingivitis"
 tier: B
 aliases:
   - "임신성 치은염"
-definition: "임신성 치은염은 임신 중 호르몬 변화로 잇몸이 붓고 쉽게 피가 나는 상태예요. 대개 출산 후 호전되지만 관리가 필요합니다."
+definition: "임신성 치은염은 임신 중 호르몬 변화로 잇몸이 붓고 쉽게 피가 나는 상태예요. 출산 후 좋아질 수 있지만 관리가 필요합니다."
 detail: |
   ## 임신성 치은염은 왜 생기나요
   임신 중에는 호르몬이 달라지면서 잇몸 혈관이 늘어나고, 같은 양의 세균에도 반응이 커집니다. [근거](https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy "미국치과의사협회(ADA): 호르몬 변화가 잇몸 조직의 세균 반응을 키울 수 있음") 그래서 평소와 똑같이 닦아도 잇몸이 붓고 피가 나기 쉬워요. [근거](https://www.mouthhealthy.org/life-stages/pregnancy/pregnancy-dental-concerns "미국치과의사협회(ADA) MouthHealthy: 호르몬이 높아지면 치태에 잇몸이 더 강하게 반응해 붓고 아프고 피가 날 수 있음") 임신 중기 무렵부터 두드러질 수 있습니다. 임신한 여성의 약 60~75%에 [치은염](/terms/gingivitis/)이 있다고 해요. [근거](https://www.cdc.gov/oral-health/hcp/conversation-tips/talking-to-pregnant-women-about-oral-health.html "미국 질병통제예방센터(CDC): 임신한 여성의 약 60~75%에 치은염이 있고 호르몬 변화가 악화시킬 수 있음")

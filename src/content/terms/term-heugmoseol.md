@@ -68,8 +68,6 @@ approach:
 sources:
   - url: "https://www.msdmanuals.com/professional/dental-disorders/symptoms-of-dental-and-oral-disorders/tongue-discoloration-and-other-changes"
     title: "MSD 매뉴얼(전문가용): 혀 변색과 변화"
-  - url: "https://www.ncbi.nlm.nih.gov/books/NBK554466/"
-    title: "StatPearls(NCBI Bookshelf): 흑모설"
   - url: "https://my.clevelandclinic.org/health/diseases/17918-black-hairy-tongue"
     title: "클리블랜드 클리닉: 흑모설의 원인, 관리, 경과"
 askCards: [{"question":"혀가 검은 것은 어떤 원인과 관련이 있나요?","explanation":"클리블랜드 클리닉은 위생 불량, 흡연, 커피·차, 항생제, 구강건조 등을 관련 요인으로 들어요. 최근 생활 습관과 먹는 약을 정리해 가면 상담에 도움이 돼요.","sourceLabel":"클리블랜드 클리닉: 흑모설의 원인, 관리, 경과","sourceUrl":"https://my.clevelandclinic.org/health/diseases/17918-black-hairy-tongue","citeAfter":1},{"question":"혀를 닦는 방법과 기간은 어떻게 되나요?","explanation":"클리블랜드 클리닉은 혀 스크레이퍼나 칫솔로 닦는 것을 기본 관리로 보고, 보통 1~2주쯤 지나 좋아진다고 안내해요. 기간이 길어지면 다시 확인해요.","sourceLabel":"클리블랜드 클리닉: 흑모설의 원인, 관리, 경과","sourceUrl":"https://my.clevelandclinic.org/health/diseases/17918-black-hairy-tongue","citeAfter":1},{"question":"약이 원인이면 끊어야 하나요?","explanation":"클리블랜드 클리닉은 의료진이 말하기 전에는 약을 끊지 말라고 안내해요. 처방하신 선생님과 먼저 상의해요.","sourceLabel":"클리블랜드 클리닉: 흑모설의 원인, 관리, 경과","sourceUrl":"https://my.clevelandclinic.org/health/diseases/17918-black-hairy-tongue","citeAfter":1}]

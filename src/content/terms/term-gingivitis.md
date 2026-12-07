@@ -19,6 +19,14 @@ detail: |
 
   ## !치은염을 두면 어떻게 되나요
   방치하면 치주염으로 진행할 수 있어요. 치주염은 잇몸의 염증이 치아를 받치는 조직으로 번져서, 심하면 치아를 잃을 수 있는 더 심한 잇몸병이에요. [근거](https://www.msdmanuals.com/home/mouth-and-dental-disorders/periodontal-diseases/gingivitis "MSD 매뉴얼 일반인판: 치료하지 않으면 치주염으로 진행할 수 있음") 출혈이 반복되면 "잇몸이 약해서"가 아니라 검진·치료가 필요한 신호로 받아들이시면 좋습니다. 영국 국민보건서비스(NHS)도 아프거나 피가 나거나 붓는 잇몸이 있으면 치과에 가라고 안내해요. [근거](https://www.nhs.uk/conditions/bad-breath/ "영국 국민보건서비스(NHS): 아프거나 피 나거나 부은 잇몸은 치과 진료 대상")
+figure:
+  src: "/img/terms/gingivitis.webp"
+  width: 1200
+  height: 675
+  alt: "아래 큰어금니 단면 그림. 치아 목 둘레 잇몸 가장자리가 붓고 붉으며, 잇몸선을 따라 노란 치태가 붙어 있어요. 잇몸뼈 높이는 정상 그대로예요"
+  caption: "치은염: 잇몸 가장자리만 붓고 붉어요. 잇몸뼈는 아직 그대로예요"
+  credit: "그림: Ian Furst의 치은염 도해(CC BY-SA 4.0)를 바탕으로 다시 그림, 이 그림도 CC BY-SA 4.0"
+  creditUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faqs:
   - question: "양치할 때 잇몸 피 나면 치은염인가요?"
     answer: "치은염의 흔한 신호일 수 있어요. 치태·치석·잘못된 칫솔질이 원인인 경우가 많습니다. 스케일링·구강 위생 개선으로 호전되는 경우가 많아요."
@@ -58,7 +66,7 @@ sources:
   - url: "https://www.mouthhealthy.org/all-topics-a-z/gum-disease"
     title: "미국치과의사협회(ADA) MouthHealthy: 치은염은 되돌릴 수 있는 초기 잇몸병"
 askCards: [{"question":"제 잇몸이 염증만 있는 치은염 단계인지, 뼈까지 영향을 받는 치주염 단계인지 확인할 수 있을까요?","explanation":"치은염은 잇몸병의 초기 단계라 되돌릴 수 있고, 진행한 치주염은 치아를 받치는 조직과 뼈를 잃게 할 수 있다고 안내해요.","sourceLabel":"미국치과의사협회(ADA) MouthHealthy: 치은염은 되돌릴 수 있고 치주염은 뼈 손실로 이어질 수 있음","sourceUrl":"https://www.mouthhealthy.org/all-topics-a-z/gum-disease","citeAfter":1},{"question":"스케일링은 얼마나 자주 받는 게 좋을지 알 수 있을까요?","explanation":"보통 6~12개월마다 전문가 치아 청소를 받고, 매일 칫솔질과 치실을 하는 게 좋아요.","sourceLabel":"MSD 매뉴얼 일반인판: 전문가 치아 청소 6~12개월마다와 매일 칫솔질·치실","sourceUrl":"https://www.msdmanuals.com/home/mouth-and-dental-disorders/periodontal-diseases/gingivitis","citeAfter":1},{"question":"집에서는 칫솔질과 치아 사이 청소를 어떻게 하면 되는지 알 수 있을까요?","explanation":"불소 치약으로 하루 두 번 이상 닦고, 치아 사이는 치실이나 치간칫솔로 매일 닦으세요.","sourceLabel":"영국 국민보건서비스(NHS): 불소 치약 하루 2회, 치아 사이 매일 청소","sourceUrl":"https://www.nhs.uk/conditions/gum-disease/","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-12-07"
 relatedTerms:
   - periodontitis
   - calculus

@@ -43,6 +43,14 @@ detail: |
   
   ## !이럴 땐 검진이 필요해요
   2~4주 이상 이어지거나 한쪽 치아만 집중해서 시리거나 씹을 때 통증이 함께 있으면 검진이 필요해요. 날카롭거나 가라앉지 않는 통증은 더 심각한 문제의 신호일 수 있어요. [근거](https://my.clevelandclinic.org/health/symptoms/10954-teeth-sensitivity "클리블랜드 클리닉: 찌릿하고 계속 가라앉지 않는 통증은 더 큰 문제를 뜻할 수 있어 치과 진료를 권함") 치과에서는 먼저 병력을 묻고, 조절한 자극을 주어 시린 부위를 확인한 뒤 원인을 가려요. [근거](https://www.accesson.kr/jkda/assets/pdf/44545/journal-60-4-216.pdf "대한치과의사협회지(전미정·서덕규, 2022): 치료 전에 정확한 진단이 먼저이고, 병력 청취와 조절된 자극으로 증상을 재현해 객관화함")
+figure:
+  src: "/img/terms/dentin-hypersensitivity.webp"
+  width: 1200
+  height: 675
+  alt: "아래 큰어금니 단면 그림. 왼쪽 잇몸과 잇몸뼈가 내려가 법랑질 아래 뿌리 쪽 상아질이 드러나 있고, 드러난 면에서 가는 관(상아세관)이 상아질을 지나 신경(치수)까지 이어져요"
+  caption: "이시림: 드러난 상아질의 가는 관(상아세관)을 따라 자극이 신경까지 전해져요"
+  credit: "그림: Blausen Medical의 치아 단면(CC BY 3.0)과 Lesion의 잇몸 내려감 도해(CC BY-SA 3.0)를 바탕으로 다시 그림, 이 그림도 CC BY-SA 3.0"
+  creditUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 faqs:
   - question: "시린 게 충치 때문 아닌가요?"
     answer: "구분이 필요합니다. 과민성 상아질은 자극이 닿을 때만 짧게 시리고 금방 가라앉아요. 가만히 있어도 아프거나 통증이 오래 남으면 충치나 치수 문제를 의심합니다. 잇몸이 내려간 경우, 금이 간 치아, 낡은 충전물 같은 다른 원인도 있어서 검진으로 확인하는 게 좋아요."
@@ -120,7 +128,7 @@ sources:
     title: "Europe PMC 종설(2026): 미백으로 생기는 시림 중재"
 compare: {"title":"헷갈리는 말과 차이","columns":["이시림(과민성 상아질)","치수염(신경 염증)"],"rows":[{"label":"아픈 모습","cells":["자극이 닿을 때 짧고 날카롭게 시려요","자극을 치운 뒤에도 몇 초 넘게 남거나 욱신거려요"]},{"label":"자극이 없을 때","cells":["대개 조용해요","저절로 아프기도 해요"]},{"label":"치료 방향","cells":["열린 상아세관을 막는 보존적 방법부터 해요","신경치료나 발치가 필요할 수 있어요"]}]}
 askCards: [{"question":"시리는 느낌이 금방 사라지는지, 자극을 치운 뒤에도 남는지 같이 봐 주실 수 있을까요?","explanation":"자극을 치우고 1~2초 안에 통증이 가라앉으면 신경이 건강할 수 있고, 통증이 남거나 저절로 생기면 치수를 살리기 어려운 단계일 수 있어요.","sourceLabel":"MSD 매뉴얼 일반인용: 자극 뒤 통증이 남는지로 치수염 구분","sourceUrl":"https://www.merckmanuals.com/home/mouth-and-dental-disorders/tooth-disorders/pulpitis","citeAfter":1},{"question":"시리는 원인이 잇몸, 마모, 충치, 금이 간 치아 중 무엇인지 먼저 확인해 주실 수 있을까요?","explanation":"치료에 앞서 정확한 진단이 먼저이고, 병력을 묻고 조절된 자극으로 증상을 재현해 확인해요.","sourceLabel":"대한치과의사협회지(전미정·서덕규, 2022): 지각과민증의 진단","sourceUrl":"https://www.accesson.kr/jkda/assets/pdf/44545/journal-60-4-216.pdf","citeAfter":1},{"question":"시린이 치약은 어떤 성분이고, 얼마나 써 보고 판단하면 되나요?","explanation":"칼륨 성분 시린이 치약이 하루 두 번 이상 최소 2주, 개선까지는 4~8주 써야 효과를 평가할 수 있어요.","sourceLabel":"대한치과의사협회지(장지현, 2022): 시린이 치약의 사용 기간","sourceUrl":"https://www.accesson.kr/jkda/assets/pdf/44546/journal-60-4-224.pdf","citeAfter":1},{"question":"치과에서 할 수 있는 처치가 어떤 순서로 있고, 신경치료는 언제 고려하나요?","explanation":"보존적 방법을 충분히 시도한 뒤에 침습적·비가역적 치료인 근관치료를 마지막 방법으로 고려해요.","sourceLabel":"대한치과의사협회지(전미정·서덕규, 2022): 단계별 치료 전략","sourceUrl":"https://www.accesson.kr/jkda/assets/pdf/44545/journal-60-4-216.pdf","citeAfter":1}]
-updated: "2026-11-24"
+updated: "2026-12-07"
 relatedTerms:
   - chigyeongbu-mamojeung
   - whitening

@@ -11,6 +11,7 @@
     "test-term-guide": "tsx --test scripts/term-guide.test.ts",
     "test-indexnow": "tsx --test scripts/indexnow.test.ts",
     "test-ga-events": "tsx --test scripts/ga-term-events.test.ts",
+    "test-term-quiz": "tsx --test scripts/term-quiz.test.ts",
     "test-schema-jsonld": "tsx --test scripts/schema-jsonld.test.ts",
     "preview": "astro preview",
     "generate-embeddings": "tsx scripts/generate-embeddings.ts",

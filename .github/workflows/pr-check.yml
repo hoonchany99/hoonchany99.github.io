@@ -45,6 +45,9 @@ jobs:
       - name: GA4 term events tests
         run: npm run test-ga-events
 
+      - name: Term quiz tests
+        run: npm run test-term-quiz
+
       - name: Build
         run: npm run build
 

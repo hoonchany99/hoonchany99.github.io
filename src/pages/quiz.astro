@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import gaQuizEvents from '../scripts/ga-quiz-events.js?raw';
+import { getCollection } from 'astro:content';
+import { termCategoryBySlug } from '../data/termCategories';
+import { buildQuizPool, type QuizTerm } from '../lib/termQuiz';
+
+const terms: QuizTerm[] = (await getCollection('terms')).map((t) => ({
+  slug: t.data.termSlug,
+  name: t.data.name,
+  definition: t.data.definition,
+  extraNames: [t.data.officialName, t.data.en, ...(t.data.aliases ?? []), ...(t.data.synonyms ?? [])].filter(
+    (x): x is string => Boolean(x)
+  ),
+  category: termCategoryBySlug[t.data.termSlug],
+}));
+const pool = buildQuizPool(terms);
+// JSON 안의 < 는 쓰지 않도록 바꿔 </script> 로 끊기지 않게 해요
+const poolJson = JSON.stringify(pool).replace(/</g, '\\u003c');
+---
+
+<BaseLayout
+  title="치과 용어 퀴즈"
+  description="뜻을 보고 알맞은 치과 용어를 고르는 10문제 퀴즈예요. 풀고 나면 용어별 설명 페이지로 이어서 읽을 수 있어요."
+  breadcrumbs={[
+    { name: '홈', url: '/' },
+    { name: '치과사전', url: '/terms/' },
+    { name: '치과 용어 퀴즈', url: '/quiz/' },
+  ]}
+>
+  <section class="py-12 md:py-16 bg-white">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6">
+      <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-3">치과 용어 퀴즈</h1>
+      <p class="text-sm text-gray-500 mb-8">
+        용어 공부용 퀴즈예요. 내 입속 상태를 진단하지 않아요. 궁금한 증상은 치과에서 확인하세요.
+      </p>
+
+      <div id="quiz-root" class="min-h-[240px]">
+        <noscript><p class="text-gray-600">퀴즈를 풀려면 자바스크립트를 켜 주세요. 용어는 <a class="text-brand underline" href="/terms/">치과사전</a>에서도 읽을 수 있어요.</p></noscript>
+      </div>
+      <script id="quiz-data" type="application/json" set:html={poolJson} />
+    </div>
+  </section>
+
+  <script is:inline set:html={gaQuizEvents} />
+  <script>
+    import '../scripts/quiz-client.ts';
+  </script>
+</BaseLayout>

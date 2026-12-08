@@ -49,7 +49,7 @@ if (root && dataEl) {
     let done = false;
     const next = h('button', PRIMARY + ' mt-5', idx + 1 === rounds.length ? '결과 보기' : '다음 문제');
     next.type = 'button';
-    next.hidden = true;
+    next.style.display = 'none'; // inline-flex 클래스가 hidden 속성을 이겨서 style로 숨겨요
     next.addEventListener('click', () => { idx++; idx < rounds.length ? question() : result(); });
     r.options.forEach((o) => {
       const b = h('button', BTN + ' border-gray-200 bg-white text-gray-800 hover:border-brand', o.n);
@@ -67,7 +67,7 @@ if (root && dataEl) {
           if (opt.s === r.answer) x.append(' (정답)');
           else if (opt.s === o.s) x.append(' (내 선택)');
         });
-        next.hidden = false;
+        next.style.display = '';
         next.focus();
       });
       list.append(b);

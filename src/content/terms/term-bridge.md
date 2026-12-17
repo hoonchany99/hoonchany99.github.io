@@ -20,6 +20,14 @@ detail: |
   ## 브릿지는 어떻게 관리하나요
   브릿지도 자연치아처럼 매일 양치와 [치실](/terms/floss/)이 필요해요. 가운데 인공치 아래와 둘레는 치실 끼우개(플로스 스레더)로 닦아요. [근거](https://cda-adc.ca/en/oral_health/procedures/bridges_dentures/bridges.asp "캐나다치과의사협회(CDA): 매일 양치·치실, 플로스 스레더로 인공치 아래 닦기") 치간칫솔도 쓸 수 있어요. [근거](https://my.clevelandclinic.org/health/articles/10921-dental-bridges "클리블랜드 클리닉: 매일 플로스 스레더나 치간칫솔로 브릿지 아래 청소") 브릿지 아래·연결부는 슈퍼플로스 등으로 꼼꼼히 닦는 것이 필수입니다. 수명은 안내마다 달라요. 클리블랜드 클리닉은 평균 5~15년, 캐나다치과의사협회는 관리가 좋은 경우 대략 10년 또는 그 이상으로 보고하지만, 관리에 따라 달라요. [근거](https://my.clevelandclinic.org/health/articles/10921-dental-bridges "클리블랜드 클리닉: 브릿지 평균 수명 5~15년") [근거](https://cda-adc.ca/en/oral_health/procedures/bridges_dentures/bridges.asp "캐나다치과의사협회(CDA): 관리가 좋으면 대략 10년 또는 그 이상")
 compare: {"title":"헷갈리는 말과 차이","columns":["브릿지","임플란트"],"rows":[{"label":"옆 치아","cells":["양옆 건강한 치아를 깎아 크라운으로 연결해요","한 개를 채울 때는 옆 치아를 깎지 않아도 돼요"]}]}
+figure:
+  src: "/img/terms/bridge.webp"
+  width: 1200
+  height: 675
+  alt: "아래턱 옆 단면 그림. 빠진 큰어금니 자리 양옆의 작은어금니와 큰어금니에 크라운을 씌우고, 가운데 가짜 이가 두 크라운에 이어져 잇몸 위에 살짝 얹혀 있어요. 이가 빠진 자리의 잇몸뼈는 양옆보다 조금 낮아요"
+  caption: "브릿지: 양옆 치아에 크라운을 씌우고, 그 사이에 가짜 이를 한 덩어리로 걸어요"
+  credit: "그림: Khalid Aletaibi의 3단위 지르코니아 브릿지 단계 그림(CC BY 4.0)을 바탕으로 다시 그림"
+  creditUrl: "https://creativecommons.org/licenses/by/4.0/"
 faqs:
   - question: "브릿지는 옆 치아를 깎나요?"
     answer: "지대치를 깎아(프렙) 브릿지를 연결하는 방식이 흔해요. 지대치 부담·치수·충치·잇몸 관리가 중요합니다."
@@ -37,7 +45,7 @@ sources:
   - url: "https://my.clevelandclinic.org/health/articles/10921-dental-bridges"
     title: "클리블랜드 클리닉: 브릿지 종류, 지대치 법랑질 삭제, 관리, 평균 수명, 임플란트 지지 브릿지"
 askCards: [{"question":"양옆 치아를 얼마나 깎아야 하고, 그 치아들은 건강한가요?","explanation":"건강한 양옆 치아를 다듬어 크라운을 접착해 연결하는 방식이에요.","sourceLabel":"캐나다치과의사협회(CDA): 브릿지를 붙이는 방법","sourceUrl":"https://cda-adc.ca/en/oral_health/procedures/bridges_dentures/bridges.asp","citeAfter":1},{"question":"제 경우에는 브릿지와 임플란트 중 어느 쪽이 맞을까요?","explanation":"빠진 치아 수, 이웃 치아와 잇몸 상태, 선호에 따라 달라서 치과의사와 상의해 주세요.","sourceLabel":"클리블랜드 클리닉: 브릿지와 임플란트 선택 기준","sourceUrl":"https://my.clevelandclinic.org/health/articles/10921-dental-bridges","citeAfter":1},{"question":"브릿지는 보통 몇 년 정도 쓰고, 오래 쓰려면 어떻게 관리해야 하나요?","explanation":"클리블랜드 클리닉 자료에서 평균 5~15년 정도로 안내하고, 관리에 따라 달라요.","sourceLabel":"클리블랜드 클리닉: 브릿지 평균 수명","sourceUrl":"https://my.clevelandclinic.org/health/articles/10921-dental-bridges","citeAfter":1}]
-updated: "2026-08-16"
+updated: "2026-12-17"
 relatedTerms:
   - implant
   - denture

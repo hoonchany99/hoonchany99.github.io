@@ -35,6 +35,14 @@ detail: |
   
   ## 금이 생기지 않게 하려면
   얼음·굳은 팝콘 알갱이·펜 같은 딱딱한 것을 씹지 마세요. [근거](https://www.aae.org/patients/dental-symptoms/cracked-teeth/ "AAE: 얼음·굳은 팝콘 알갱이·펜 같은 딱딱한 것을 씹지 않기") 밤에 이를 가는 습관이 있으면 치과에서 마우스가드를 상담해 보세요. [근거](https://www.aae.org/patients/dental-symptoms/cracked-teeth/ "AAE: 밤에 이를 갈면 마우스가드를 상담") 접촉 운동을 할 때도 마우스가드를 써요. [근거](https://www.aae.org/patients/dental-symptoms/cracked-teeth/ "AAE: 접촉 운동에서는 마우스가드 착용") 정기 검진도 도움이 돼요. [근거](https://my.clevelandclinic.org/health/diseases/21628-fractured-tooth-cracked-tooth "클리블랜드 클리닉: 정기 검진, 접촉 운동 마우스가드, 얼음·딱딱한 사탕 깨물지 않기") 오래된 큰 충전물이나 신경치료한 치아는 정기적으로 확인하세요. [근거](https://my.clevelandclinic.org/health/diseases/21628-fractured-tooth-cracked-tooth "미국 클리블랜드 클리닉: 원인은 나이(50세 이상), 딱딱한 음식, 큰 충전물·크라운 없는 신경치료, 이갈이, 외상") 한쪽 치아만 씹을 때 아프거나 찬 것에 시리면 일찍 진료를 받아 보세요. [근거](https://www.aae.org/patients/dental-symptoms/cracked-teeth/ "AAE: 일찍 치료할수록 결과가 좋음")
+figure:
+  src: "/img/terms/cracked-tooth.webp"
+  width: 1200
+  height: 675
+  alt: "아래 큰어금니 단면 그림. 씹는 면 가운데 홈에서 시작한 가는 금이 법랑질을 지나 상아질로 내려가 신경(치수) 바로 위에서 멈춰 있어요. 치아는 갈라져 벌어지지 않았어요"
+  caption: "치아 균열 증후군: 겉에서 잘 안 보이는 가는 금이 씹는 면에서 안쪽으로 이어져요"
+  credit: "그림: Khalid Aletaibi의 3단위 지르코니아 브릿지 단계 그림(CC BY 4.0)을 바탕으로 다시 그림"
+  creditUrl: "https://creativecommons.org/licenses/by/4.0/"
 faqs:
   - question: "씹을 때만 아픈데 X-ray는 정상이래요."
     answer: "균열 증후군에서 흔한 상황입니다. 미세한 금은 X-ray에 잘 안 보여요. 한 치아씩 물어 보는 검사나 확대 관찰, 조명, 염색으로 찾습니다."
@@ -95,7 +103,7 @@ sources:
   - "https://www.ncbi.nlm.nih.gov/books/NBK551627/"
 compare: {"title":"헷갈리는 말과 차이","columns":["치아 균열 증후군","크레이즈 라인(실금)"],"rows":[{"label":"금의 위치","cells":["씹는 면에서 뿌리 쪽으로 세로로 뻗어요","바깥 법랑질에만 있어요"]},{"label":"증상","cells":["씹을 때나 힘을 풀 때 찌릿하고 찬 것에 시려요","보통 통증이 없어요"]},{"label":"치료 방향","cells":["크라운 등으로 감싸요. 치수까지 갔으면 신경치료가 필요해요","미용 문제에 가까워 경과를 보는 경우가 많아요"]}]}
 askCards: [{"question":"X-ray는 정상인데 씹을 때 찌릿하다면, 어떤 검사를 더 해 볼 수 있나요?","explanation":"균열 치아 진단 논문은 X-ray에 금이 거의 안 보이고, 교두별 물기 검사·광섬유 조명·염색·확대 관찰을 함께 쓴다고 설명해요.","sourceLabel":"Mathew 등 2012(PMC): 균열 치아 증후군 진단","sourceUrl":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3467890/","citeAfter":1},{"question":"금이 어디까지 갔는지에 따라 치료가 어떻게 달라지나요?","explanation":"금의 종류·위치·범위에 따라 치료가 달라지고, 치수까지 닿으면 신경치료와 크라운, 갈라진 치아는 원래대로 살릴 수 없어요.","sourceLabel":"미국 근관치료학회(AAE): 균열 치아의 종류와 치료","sourceUrl":"https://www.aae.org/patients/dental-symptoms/cracked-teeth/","citeAfter":1},{"question":"크라운을 해도 금이 계속 진행할 수 있나요?","explanation":"AAE는 금이 부러진 뼈처럼 붙지 않고 치료 뒤에도 진행하는 경우가 있으며, 크라운이 가장 폭넓게 보호하지만 성공을 보장하지는 않는다고 안내해요.","sourceLabel":"AAE: 균열 치아 치료의 한계","sourceUrl":"https://www.aae.org/patients/dental-symptoms/cracked-teeth/","citeAfter":1},{"question":"이갈이가 있다면 마우스가드가 필요할까요?","explanation":"밤에 이를 갈거나 악무는 습관이 있으면 치과에 마우스가드를 상담해 보세요.","sourceLabel":"AAE: 균열 치아 예방","sourceUrl":"https://www.aae.org/patients/dental-symptoms/cracked-teeth/","citeAfter":1}]
-updated: "2026-11-24"
+updated: "2026-12-17"
 relatedTerms:
   - tooth-fracture
   - crown

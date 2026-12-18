@@ -85,7 +85,7 @@ footer a{ color:var(--faint) }
     <span class="eyebrow">Privacy Policy</span>
     <h1>개인정보처리방침</h1>
     <div class="meta">
-      <span>시행일 2026년 12월 7일 · 개정 2026년 12월 12일</span>
+      <span>시행일 2026년 12월 7일 · 개정 2026년 12월 18일</span>
       <span>운영자 윤훈찬</span>
       <span>문의 pickmeup@doctoryoon.kr</span>
     </div>
@@ -99,8 +99,8 @@ footer a{ color:var(--faint) }
     <h2><span class="num">1</span>수집하는 정보</h2>
     <div class="card"><h3>기기 안에만 저장되는 정보</h3><p>가진 코인, 모은 인형과 액세서리, 꾸미기 상태, 소리·진동·언어 설정. 이 정보는 운영자 서버로 보내지 않습니다.</p></div>
     <div class="card"><h3>게임 이용 기록</h3><p>앱 실행, 한 판 시작과 결과, 획득한 인형, 상점·설정 화면 열기, 광고 시청, 공유 같은 이용 기록과 이를 묶는 익명의 기기 식별자. 기기 모델, 운영체제 버전, 언어, 앱 버전, IP 주소로 추정한 대략적인 국가.</p></div>
-    <div class="card"><h3>광고 식별자</h3><p>이용자가 "앱 추적 허용"을 허락한 경우에만 기기의 광고 식별자(IDFA)가 광고 서비스(Google AdMob, Meta)로 전달됩니다. 허락하지 않으면 광고 식별자는 전달되지 않습니다.</p></div>
-    <div class="card"><h3>구매 정보</h3><p>코인 묶음 구매 내역(상품, 가격, 통화, 거래 번호)과 익명의 구매자 식별자. 카드번호 등 결제수단 정보는 Apple이 처리하며 게임은 받지 않습니다.</p></div>
+    <div class="card"><h3>광고 식별자</h3><p><strong>iPhone</strong>에서는 이용자가 "앱 추적 허용"을 허락한 경우에만 기기의 광고 식별자(IDFA)가 광고 서비스(Google AdMob, Meta)로 전달됩니다. 허락하지 않으면 전달되지 않습니다. <strong>Android</strong>에서는 기기의 광고 ID가 광고 서비스(Google AdMob)로 전달되며, 기기 설정에서 광고 ID를 삭제하면 전달되지 않습니다.</p></div>
+    <div class="card"><h3>구매 정보</h3><p>코인 묶음 구매 내역(상품, 가격, 통화, 거래 번호)과 익명의 구매자 식별자. 카드번호 등 결제수단 정보는 Apple(iPhone) 또는 Google(Android)이 처리하며 게임은 받지 않습니다.</p></div>
     <p class="note">매일 알림은 기기 안에서 예약되는 알림으로, 이를 위해 서버로 정보를 보내지 않습니다.</p>
   </section>
 
@@ -109,7 +109,7 @@ footer a{ color:var(--faint) }
     <ul class="plain">
       <li>게임 난이도와 화면을 개선하고 오류를 찾기 위한 이용 통계 분석</li>
       <li>보상형 광고(광고를 보고 코인 받기) 제공</li>
-      <li>게임을 알리는 광고의 성과 측정(어떤 광고를 보고 설치했는지)</li>
+      <li>게임을 알리는 광고의 성과 측정(어떤 광고를 보고 설치했는지, iPhone만 해당)</li>
       <li>코인 묶음 결제 처리와 지급</li>
     </ul>
   </section>
@@ -121,10 +121,11 @@ footer a{ color:var(--faint) }
       <table>
         <tr><th>받는 곳</th><th>전달 항목</th><th>목적</th></tr>
         <tr><td>PostHog, Inc.</td><td>게임 이용 기록, 익명 기기 식별자, 기기 정보</td><td>이용 통계 분석</td></tr>
-        <tr><td>Google LLC (AdMob)</td><td>기기 정보, IP 주소, 광고 식별자(허락한 경우)</td><td>보상형 광고 제공과 측정</td></tr>
-        <tr><td>Meta Platforms, Inc.</td><td>앱 설치·실행·구매 기록, 기기 정보, IP 주소, 광고 식별자(허락한 경우)</td><td>Facebook·Instagram 광고 성과 측정</td></tr>
+        <tr><td>Google LLC (AdMob)</td><td>기기 정보, IP 주소, 앱 이용·진단 정보, 광고 식별자(iPhone은 허락한 경우)</td><td>보상형 광고 제공과 측정, 부정 이용 방지</td></tr>
+        <tr><td>Meta Platforms, Inc. (iPhone만)</td><td>앱 설치·실행·구매 기록, 기기 정보, IP 주소, 광고 식별자(허락한 경우)</td><td>Facebook·Instagram 광고 성과 측정</td></tr>
         <tr><td>RevenueCat, Inc.</td><td>구매 내역, 익명 구매자 식별자, 기기 정보</td><td>인앱 결제 확인과 관리</td></tr>
-        <tr><td>Apple Inc.</td><td>결제수단 정보</td><td>App Store 결제 처리</td></tr>
+        <tr><td>Apple Inc. (iPhone)</td><td>결제수단 정보</td><td>App Store 결제 처리</td></tr>
+        <tr><td>Google LLC (Android)</td><td>결제수단 정보</td><td>Google Play 결제 처리</td></tr>
       </table>
     </div>
     <p class="note">각 서비스의 정보 처리는 해당 회사의 개인정보처리방침을 따릅니다. 유럽경제지역·영국 이용자에게는 광고 개인화 동의 창이 표시됩니다.</p>
@@ -138,8 +139,9 @@ footer a{ color:var(--faint) }
   <section class="clause" id="ko-5">
     <h2><span class="num">5</span>이용자의 선택과 권리</h2>
     <ul class="plain">
-      <li>광고 추적은 iPhone의 <strong>설정 → 개인정보 보호 및 보안 → 추적</strong>에서 언제든 끌 수 있습니다.</li>
-      <li>알림은 iPhone 설정에서 끌 수 있습니다.</li>
+      <li>iPhone: 광고 추적은 <strong>설정 → 개인정보 보호 및 보안 → 추적</strong>에서 언제든 끌 수 있습니다.</li>
+      <li>Android: 광고 ID는 기기 설정의 <strong>개인정보 보호 → 광고</strong>에서 삭제하거나 재설정할 수 있습니다. 메뉴 이름은 기기마다 다를 수 있습니다.</li>
+      <li>알림은 기기의 설정에서 끌 수 있습니다.</li>
       <li>외부 서비스에 저장된 이용 기록의 열람·삭제를 원하면 아래 이메일로 요청해 주세요. 계정이 없어 본인을 바로 특정하기 어려우므로, 요청 시 기기 종류와 대략적인 이용 기간을 알려 주시면 확인에 도움이 됩니다.</li>
     </ul>
   </section>
@@ -152,7 +154,7 @@ footer a{ color:var(--faint) }
   <section class="clause" id="ko-7">
     <h2><span class="num">7</span>방침 변경과 문의</h2>
     <p>방침이 바뀌면 이 페이지의 시행일을 고쳐 안내합니다. 개인정보 관련 문의는 <code>pickmeup@doctoryoon.kr</code>로 보내 주세요.</p>
-    <p>변경 이력: 2026년 12월 12일 — 문의처 메일 주소를 pickmeup@doctoryoon.kr로 바꿨습니다(그 밖의 내용은 같습니다).</p>
+    <p>변경 이력: 2026년 12월 18일 — Android 앱에 관한 내용(광고 ID, Google Play 결제, 이용하는 외부 서비스)을 추가했습니다. 2026년 12월 12일 — 문의처 메일 주소를 pickmeup@doctoryoon.kr로 바꿨습니다(그 밖의 내용은 같습니다).</p>
   </section>
   </article>
 
@@ -164,7 +166,7 @@ footer a{ color:var(--faint) }
     <span class="eyebrow">Privacy Policy</span>
     <h1>Privacy Policy</h1>
     <div class="meta">
-      <span>Effective December 7, 2026 · Updated December 12, 2026</span>
+      <span>Effective December 7, 2026 · Updated December 18, 2026</span>
       <span>Operator: Hoonchan Yoon</span>
       <span>Contact: pickmeup@doctoryoon.kr</span>
     </div>
@@ -178,8 +180,8 @@ footer a{ color:var(--faint) }
     <h2><span class="num">1</span>Information we collect</h2>
     <div class="card"><h3>Stored only on your device</h3><p>Your coins, collected plushies and accessories, outfit, and sound, vibration and language settings. This is not sent to our servers.</p></div>
     <div class="card"><h3>Gameplay data</h3><p>Usage events such as app launches, rounds played and their results, prizes won, opening the shop or settings, watching ads and sharing, linked by an anonymous device identifier; plus device model, OS version, language, app version, and approximate country derived from your IP address.</p></div>
-    <div class="card"><h3>Advertising identifier</h3><p>Only if you allow "App Tracking", your device's advertising identifier (IDFA) is shared with ad services (Google AdMob, Meta). If you don't allow it, the IDFA is not shared.</p></div>
-    <div class="card"><h3>Purchase data</h3><p>Coin pack purchase history (product, price, currency, transaction ID) and an anonymous purchaser ID. Payment details such as card numbers are handled by Apple; we never receive them.</p></div>
+    <div class="card"><h3>Advertising identifier</h3><p>On <strong>iPhone</strong>, your device's advertising identifier (IDFA) is shared with ad services (Google AdMob, Meta) only if you allow "App Tracking". If you don't allow it, the IDFA is not shared. On <strong>Android</strong>, your device's advertising ID is shared with our ad service (Google AdMob). If you delete the advertising ID in your device settings, it is not shared.</p></div>
+    <div class="card"><h3>Purchase data</h3><p>Coin pack purchase history (product, price, currency, transaction ID) and an anonymous purchaser ID. Payment details such as card numbers are handled by Apple (iPhone) or Google (Android); we never receive them.</p></div>
     <p class="note">Daily reminders are scheduled locally on your device; no data is sent to a server for them.</p>
   </section>
 
@@ -188,7 +190,7 @@ footer a{ color:var(--faint) }
     <ul class="plain">
       <li>Analyzing usage to improve difficulty and screens and to find bugs</li>
       <li>Showing rewarded ads (watch an ad to get a coin)</li>
-      <li>Measuring how well our own ads for the Game perform (which ad led to an install)</li>
+      <li>Measuring how well our own ads for the Game perform (which ad led to an install; iPhone only)</li>
       <li>Processing coin pack purchases and delivering coins</li>
     </ul>
   </section>
@@ -200,10 +202,11 @@ footer a{ color:var(--faint) }
       <table>
         <tr><th>Recipient</th><th>Data</th><th>Purpose</th></tr>
         <tr><td>PostHog, Inc.</td><td>Gameplay data, anonymous device ID, device info</td><td>Usage analytics</td></tr>
-        <tr><td>Google LLC (AdMob)</td><td>Device info, IP address, IDFA (if allowed)</td><td>Rewarded ads and ad measurement</td></tr>
-        <tr><td>Meta Platforms, Inc.</td><td>Install, launch and purchase events, device info, IP address, IDFA (if allowed)</td><td>Measuring Facebook and Instagram ads</td></tr>
+        <tr><td>Google LLC (AdMob)</td><td>Device info, IP address, app usage and diagnostics, advertising identifier (on iPhone, if allowed)</td><td>Rewarded ads, ad measurement and fraud prevention</td></tr>
+        <tr><td>Meta Platforms, Inc. (iPhone only)</td><td>Install, launch and purchase events, device info, IP address, IDFA (if allowed)</td><td>Measuring Facebook and Instagram ads</td></tr>
         <tr><td>RevenueCat, Inc.</td><td>Purchase history, anonymous purchaser ID, device info</td><td>Validating and managing in-app purchases</td></tr>
-        <tr><td>Apple Inc.</td><td>Payment details</td><td>App Store payments</td></tr>
+        <tr><td>Apple Inc. (iPhone)</td><td>Payment details</td><td>App Store payments</td></tr>
+        <tr><td>Google LLC (Android)</td><td>Payment details</td><td>Google Play payments</td></tr>
       </table>
     </div>
     <p class="note">Each service handles data under its own privacy policy. Users in the EEA and the UK are shown a consent form for personalized ads.</p>
@@ -217,8 +220,9 @@ footer a{ color:var(--faint) }
   <section class="clause" id="en-5">
     <h2><span class="num">5</span>Your choices and rights</h2>
     <ul class="plain">
-      <li>You can turn off tracking at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong> on your iPhone.</li>
-      <li>You can turn off notifications in iPhone Settings.</li>
+      <li>iPhone: You can turn off tracking at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</li>
+      <li>Android: You can delete or reset your advertising ID in your device settings under <strong>Privacy → Ads</strong>. Menu names may vary by device.</li>
+      <li>You can turn off notifications in your device settings.</li>
       <li>To access or delete data held by these services, email us at the address below. Since there are no accounts, telling us your device model and roughly when you played helps us find your data.</li>
     </ul>
   </section>
@@ -231,7 +235,7 @@ footer a{ color:var(--faint) }
   <section class="clause" id="en-7">
     <h2><span class="num">7</span>Changes and contact</h2>
     <p>If this policy changes, we will update the effective date on this page. For privacy questions, contact <code>pickmeup@doctoryoon.kr</code>.</p>
-    <p>Change history: December 12, 2026 — the contact email changed to pickmeup@doctoryoon.kr (nothing else changed).</p>
+    <p>Change history: December 18, 2026 — added information about the Android app (advertising ID, Google Play payments and the services it uses). December 12, 2026 — the contact email changed to pickmeup@doctoryoon.kr (nothing else changed).</p>
   </section>
   </article>
 

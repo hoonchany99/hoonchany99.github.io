@@ -1,0 +1,57 @@
+{
+  "news": [
+    {
+      "id": "christmas-2026",
+      "start": "2026-12-21",
+      "end": "2026-12-25",
+      "image": "https://doctoryoon.kr/pickmeup/news/christmas-2026.png",
+      "text": {
+        "ko": {
+          "title": "크리스마스 손님이 와요",
+          "body": "24일은 루돌프, 25일은 산타.\n딱 하루씩만 뽑을 수 있어요",
+          "button": "좋아요!"
+        },
+        "en": {
+          "title": "Christmas guests are coming",
+          "body": "Reindeer on Dec 24, Santa on Dec 25.\nEach one stays for just one day",
+          "button": "Can't wait!"
+        },
+        "ja": {
+          "title": "クリスマスのお客さん",
+          "body": "24日はトナカイ、25日はサンタ。\nそれぞれ1日だけ会えるよ",
+          "button": "たのしみ！"
+        },
+        "zh-Hans": {
+          "title": "圣诞小客人要来啦",
+          "body": "24日是驯鹿，25日是圣诞老人。\n每位只来一天哦",
+          "button": "好期待！"
+        },
+        "zh-Hant": {
+          "title": "聖誕小客人要來囉",
+          "body": "24日是馴鹿，25日是聖誕老人。\n每位只來一天喔",
+          "button": "好期待！"
+        },
+        "es": {
+          "title": "Llegan visitas navideñas",
+          "body": "El 24, el reno; el 25, Papá Noel.\nCada uno se queda solo un día",
+          "button": "¡Qué ganas!"
+        },
+        "pt-BR": {
+          "title": "Visitas de Natal chegando",
+          "body": "Dia 24, a rena; dia 25, o Papai Noel.\nCada um fica só um dia",
+          "button": "Mal posso esperar!"
+        },
+        "fr": {
+          "title": "Des invités pour Noël",
+          "body": "Le renne le 24, le Père Noël le 25.\nChacun ne reste qu'un jour",
+          "button": "J'ai hâte !"
+        },
+        "de": {
+          "title": "Weihnachtsbesuch kommt",
+          "body": "Das Rentier kommt am 24.,\nder Weihnachtsmann am 25.",
+          "button": "Ich freu mich!"
+        }
+      }
+    }
+  ]
+}

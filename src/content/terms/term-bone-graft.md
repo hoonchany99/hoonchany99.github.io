@@ -25,6 +25,15 @@ detail: |
 
   ## !이럴 땐 치과에 연락하세요
   38.3°C(101°F) 이상의 열이 나거나, 붓기가 점점 커지거나, 고름이 나오거나, 통증이 심하면 연락하세요. [근거](https://my.clevelandclinic.org/health/procedures/21727-dental-bone-graft "클리블랜드 클리닉: 38.3°C 이상 열, 붓기 증가, 고름, 심한 통증이면 연락")
+figure:
+  src: "/img/terms/bone-graft-socket.webp"
+  width: 1200
+  height: 675
+  alt: "이를 뺀 자리를 단면으로 그린 그림. 양옆 큰어금니 사이 빈 자리가 바닥부터 주변 뼈 높이까지 흰 알갱이 모양 뼈 이식재로 채워져 있고, 그 위를 얇은 막이 덮은 뒤 잇몸이 덮고 있어요"
+  caption: "발치 자리 뼈이식: 빈 자리를 이식재로 채우고 막으로 덮어요"
+  credit: "그림: Matthew K. Norton의 발치 자리 뼈이식 단계 그림(CC BY 4.0)을 바탕으로 다시 그림"
+  creditUrl: "https://creativecommons.org/licenses/by/4.0/"
+figureAfterSection: "어떤 재료를 쓰나요"
 faqs:
   - question: "뼈이식 없이 임플란트 못 하나요?"
     answer: "뼈 양·질이 충분하면 이식 없이 가능한 경우가 많아요. 부족하면 이식 후 식립으로 계획하는 경우가 있습니다. CT로 확인해요."

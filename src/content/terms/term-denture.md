@@ -27,6 +27,15 @@ detail: |
 
   ## !이럴 땐 치과에서 조정이 필요해요
   뼈·잇몸이 변하면 헐거워질 수 있습니다. 틀니는 나이가 들며 잇몸과 턱뼈가 변하거나 닳고 깨지면서 느슨해질 수 있어요. [근거](https://www.nhs.uk/conditions/dentures/ "영국 국민보건서비스(NHS): 잇몸·턱뼈 변화로 틀니가 헐거워질 수 있음") 말할 때 딸깍거리거나, 미끄러지거나, 맞지 않거나, 아프거나, 깨졌으면 치과에 가세요. 깨진 조각은 가져가면 수리가 되는지 볼 수 있어요. [근거](https://www.nhs.uk/conditions/dentures/ "영국 국민보건서비스(NHS): 헐거움·통증·파손 때 치과 방문, 깨진 조각 지참") 쓰림이 계속되거나 새 틀니 뒤 조정이 필요하면 치과를 찾으세요. [근거](https://www.mouthhealthy.org/all-topics-a-z/dentures "미국치과의사협회(ADA) MouthHealthy: 쓰림이 계속되거나 맞지 않을 때 치과 방문") 깨짐·통증·상처가 있으면 조기에 치과를 방문하세요.
+figure:
+  src: "/img/terms/complete-denture-upper.webp"
+  width: 1200
+  height: 675
+  alt: "위 틀니 한 벌을 아래에서 올려다본 그림. 분홍색 틀이 입천장을 덮고, 그 둘레에 인공 치아 14개가 말굽 모양으로 박혀 있어요. 앞쪽은 앞니, 뒤로 갈수록 씹는 면이 넓은 어금니예요"
+  caption: "위 틀니(완전틀니): 분홍 틀이 입천장을 덮고 인공 치아를 잡아 줘요"
+  credit: "그림: DRosenbach의 위 틀니 사진(퍼블릭 도메인)을 바탕으로 다시 그림"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Occclusal_denture_example.jpg"
+figureAfterSection: "틀니는 무엇인가요"
 faqs:
   - question: "틀니는 얼마나 오래 쓸 수 있나요?"
     answer: "관리·재료·뼈·잇몸 변화에 따라 달라져요. 몇 년 사용 후 조정·이장(안쪽 면 다시 맞추기)·재제작이 필요한 경우가 많습니다."

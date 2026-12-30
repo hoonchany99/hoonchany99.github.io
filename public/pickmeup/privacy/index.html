@@ -100,7 +100,7 @@ footer a{ color:var(--faint) }
     <div class="card"><h3>기기 안에만 저장되는 정보</h3><p>가진 코인, 모은 인형과 액세서리, 꾸미기 상태, 소리·진동·언어 설정. 이 정보는 운영자 서버로 보내지 않습니다.</p></div>
     <div class="card"><h3>게임 이용 기록</h3><p>앱 실행, 한 판 시작과 결과, 획득한 인형, 상점·설정 화면 열기, 광고 시청, 공유 같은 이용 기록과 이를 묶는 익명의 기기 식별자. 기기 모델, 운영체제 버전, 언어, 앱 버전, IP 주소로 추정한 대략적인 국가.</p></div>
     <div class="card"><h3>광고 식별자</h3><p><strong>iPhone</strong>에서는 이용자가 "앱 추적 허용"을 허락한 경우에만 기기의 광고 식별자(IDFA)가 광고 서비스(Google AdMob, Meta)로 전달됩니다. 허락하지 않으면 전달되지 않습니다. <strong>Android</strong>에서는 기기의 광고 ID가 광고 서비스(Google AdMob, Meta)로 전달되며, 기기 설정에서 광고 ID를 삭제하면 전달되지 않습니다. 광고 동의가 필요한 지역(유럽경제지역·영국 등)에서는 Android 앱이 Meta로 정보를 보내지 않습니다.</p></div>
-    <div class="card"><h3>광고 수입 정보</h3><p>게임에 광고가 표시될 때 생기는 예상 광고 수입(금액, 통화)과 광고 종류. 이용 통계 분석에 쓰며, Android에서는 금액과 통화를 Meta에도 전달합니다.</p></div>
+    <div class="card"><h3>광고 수입 정보</h3><p>게임에 광고가 표시될 때 생기는 예상 광고 수입(금액, 통화)과 광고 종류. 이용 통계 분석에 쓰며, 금액과 통화, iPhone에서는 광고 종류와 보상형 광고를 두 번 봤다는 기록도 Meta에 전달합니다. 광고 동의가 필요한 지역(유럽경제지역·영국 등)에서는 이 정보를 Meta로 보내지 않습니다.</p></div>
     <div class="card"><h3>구매 정보</h3><p>코인 묶음과 광고 제거 상품의 구매 내역(상품, 가격, 통화, 거래 번호)과 익명의 구매자 식별자. 카드번호 등 결제수단 정보는 Apple(iPhone) 또는 Google(Android)이 처리하며 게임은 받지 않습니다.</p></div>
     <p class="note">매일 알림은 기기 안에서 예약되는 알림으로, 이를 위해 서버로 정보를 보내지 않습니다.</p>
   </section>
@@ -110,7 +110,7 @@ footer a{ color:var(--faint) }
     <ul class="plain">
       <li>게임 난이도와 화면을 개선하고 오류를 찾기 위한 이용 통계 분석</li>
       <li>광고 제공(보상형 광고, 전면 광고, 앱을 열 때 나오는 광고)</li>
-      <li>게임을 알리는 광고의 성과 측정과 개선(어떤 광고를 보고 설치했는지, Android는 광고 수입이 얼마인지 포함)</li>
+      <li>게임을 알리는 광고의 성과 측정과 개선(어떤 광고를 보고 설치했는지, 광고 수입이 얼마인지 포함)</li>
       <li>구매한 상품의 결제 처리와 지급</li>
     </ul>
   </section>
@@ -123,7 +123,7 @@ footer a{ color:var(--faint) }
         <tr><th>받는 곳</th><th>전달 항목</th><th>목적</th></tr>
         <tr><td>PostHog, Inc.</td><td>게임 이용 기록, 광고 수입 정보, 익명 기기 식별자, 기기 정보</td><td>이용 통계 분석</td></tr>
         <tr><td>Google LLC (AdMob)</td><td>기기 정보, IP 주소, 앱 이용·진단 정보, 광고 식별자(iPhone은 허락한 경우)</td><td>광고 제공과 측정, 부정 이용 방지</td></tr>
-        <tr><td>Meta Platforms, Inc.</td><td>앱 설치·실행·구매 기록, 광고 수입(Android), 기기 정보, IP 주소, 광고 식별자(iPhone은 허락한 경우)</td><td>Facebook·Instagram 광고 성과 측정과 개선</td></tr>
+        <tr><td>Meta Platforms, Inc.</td><td>앱 설치·실행·구매 기록, 광고 수입, 보상형 광고 시청 기록(iPhone), 기기 정보, IP 주소, 광고 식별자(iPhone은 허락한 경우)</td><td>Facebook·Instagram 광고 성과 측정과 개선</td></tr>
         <tr><td>RevenueCat, Inc.</td><td>구매 내역, 익명 구매자 식별자, 기기 정보</td><td>인앱 결제 확인과 관리</td></tr>
         <tr><td>Apple Inc. (iPhone)</td><td>결제수단 정보</td><td>App Store 결제 처리</td></tr>
         <tr><td>Google LLC (Android)</td><td>결제수단 정보</td><td>Google Play 결제 처리</td></tr>
@@ -155,7 +155,7 @@ footer a{ color:var(--faint) }
   <section class="clause" id="ko-7">
     <h2><span class="num">7</span>방침 변경과 문의</h2>
     <p>방침이 바뀌면 이 페이지의 시행일을 고쳐 안내합니다. 개인정보 관련 문의는 <code>pickmeup@doctoryoon.kr</code>로 보내 주세요.</p>
-    <p>변경 이력: 2026년 12월 31일 — 광고 수입 정보, Android 앱에서 Meta로 전달하는 정보(다음 앱 업데이트부터 적용), 광고 종류, 광고 제거 상품에 관한 내용을 추가했습니다. 2026년 12월 18일 — Android 앱에 관한 내용(광고 ID, Google Play 결제, 이용하는 외부 서비스)을 추가했습니다. 2026년 12월 12일 — 문의처 메일 주소를 pickmeup@doctoryoon.kr로 바꿨습니다(그 밖의 내용은 같습니다).</p>
+    <p>변경 이력: 2026년 12월 31일 — 광고 수입 정보, Android와 iPhone 앱에서 Meta로 전달하는 광고 수입 정보(각각 다음 앱 업데이트부터 적용), 광고 종류, 광고 제거 상품에 관한 내용을 추가했습니다. 2026년 12월 18일 — Android 앱에 관한 내용(광고 ID, Google Play 결제, 이용하는 외부 서비스)을 추가했습니다. 2026년 12월 12일 — 문의처 메일 주소를 pickmeup@doctoryoon.kr로 바꿨습니다(그 밖의 내용은 같습니다).</p>
   </section>
   </article>
 
@@ -182,7 +182,7 @@ footer a{ color:var(--faint) }
     <div class="card"><h3>Stored only on your device</h3><p>Your coins, collected plushies and accessories, outfit, and sound, vibration and language settings. This is not sent to our servers.</p></div>
     <div class="card"><h3>Gameplay data</h3><p>Usage events such as app launches, rounds played and their results, prizes won, opening the shop or settings, watching ads and sharing, linked by an anonymous device identifier; plus device model, OS version, language, app version, and approximate country derived from your IP address.</p></div>
     <div class="card"><h3>Advertising identifier</h3><p>On <strong>iPhone</strong>, your device's advertising identifier (IDFA) is shared with ad services (Google AdMob, Meta) only if you allow "App Tracking". If you don't allow it, the IDFA is not shared. On <strong>Android</strong>, your device's advertising ID is shared with ad services (Google AdMob, Meta). If you delete the advertising ID in your device settings, it is not shared. In regions that require ad consent (such as the EEA and the UK), the Android app sends no data to Meta.</p></div>
-    <div class="card"><h3>Ad revenue data</h3><p>The estimated revenue (amount and currency) from each ad shown in the Game, and the ad type. We use it for usage analytics. On Android, we also share the amount and currency with Meta.</p></div>
+    <div class="card"><h3>Ad revenue data</h3><p>The estimated revenue (amount and currency) from each ad shown in the Game, and the ad type. We use it for usage analytics. We also share the amount and currency with Meta and, on iPhone, the ad type and a record that you watched two rewarded ads. In regions that require ad consent (such as the EEA and the UK), we do not send this data to Meta.</p></div>
     <div class="card"><h3>Purchase data</h3><p>Purchase history for coin packs and ad removal (product, price, currency, transaction ID) and an anonymous purchaser ID. Payment details such as card numbers are handled by Apple (iPhone) or Google (Android); we never receive them.</p></div>
     <p class="note">Daily reminders are scheduled locally on your device; no data is sent to a server for them.</p>
   </section>
@@ -192,7 +192,7 @@ footer a{ color:var(--faint) }
     <ul class="plain">
       <li>Analyzing usage to improve difficulty and screens and to find bugs</li>
       <li>Showing ads (rewarded ads, full-screen ads and ads shown when you open the app)</li>
-      <li>Measuring and improving our own ads for the Game (which ad led to an install and, on Android, how much ad revenue follows)</li>
+      <li>Measuring and improving our own ads for the Game (which ad led to an install and how much ad revenue follows)</li>
       <li>Processing purchases and delivering what you bought</li>
     </ul>
   </section>
@@ -205,7 +205,7 @@ footer a{ color:var(--faint) }
         <tr><th>Recipient</th><th>Data</th><th>Purpose</th></tr>
         <tr><td>PostHog, Inc.</td><td>Gameplay data, ad revenue data, anonymous device ID, device info</td><td>Usage analytics</td></tr>
         <tr><td>Google LLC (AdMob)</td><td>Device info, IP address, app usage and diagnostics, advertising identifier (on iPhone, if allowed)</td><td>Showing and measuring ads, fraud prevention</td></tr>
-        <tr><td>Meta Platforms, Inc.</td><td>Install, launch and purchase events, ad revenue (Android), device info, IP address, advertising identifier (on iPhone, if allowed)</td><td>Measuring and improving Facebook and Instagram ads</td></tr>
+        <tr><td>Meta Platforms, Inc.</td><td>Install, launch and purchase events, ad revenue, rewarded ad views (iPhone), device info, IP address, advertising identifier (on iPhone, if allowed)</td><td>Measuring and improving Facebook and Instagram ads</td></tr>
         <tr><td>RevenueCat, Inc.</td><td>Purchase history, anonymous purchaser ID, device info</td><td>Validating and managing in-app purchases</td></tr>
         <tr><td>Apple Inc. (iPhone)</td><td>Payment details</td><td>App Store payments</td></tr>
         <tr><td>Google LLC (Android)</td><td>Payment details</td><td>Google Play payments</td></tr>
@@ -237,7 +237,7 @@ footer a{ color:var(--faint) }
   <section class="clause" id="en-7">
     <h2><span class="num">7</span>Changes and contact</h2>
     <p>If this policy changes, we will update the effective date on this page. For privacy questions, contact <code>pickmeup@doctoryoon.kr</code>.</p>
-    <p>Change history: December 31, 2026 — added information about ad revenue data, data the Android app shares with Meta (starting with the next app update), ad types and the ad removal product. December 18, 2026 — added information about the Android app (advertising ID, Google Play payments and the services it uses). December 12, 2026 — the contact email changed to pickmeup@doctoryoon.kr (nothing else changed).</p>
+    <p>Change history: December 31, 2026 — added information about ad revenue data, ad revenue data the Android and iPhone apps share with Meta (starting with the next update of each app), ad types and the ad removal product. December 18, 2026 — added information about the Android app (advertising ID, Google Play payments and the services it uses). December 12, 2026 — the contact email changed to pickmeup@doctoryoon.kr (nothing else changed).</p>
   </section>
   </article>
 

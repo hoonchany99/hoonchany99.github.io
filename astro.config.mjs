@@ -23,7 +23,7 @@ export default defineConfig({
     sitemap({
       /**
        * public/ 아래 정적 HTML은 Astro가 페이지로 보지 않아 sitemap에 자동으로 안 들어간다.
-       * 닥터지우 랜딩과 하위 페이지(모두 robots index,follow)를 직접 넣는다.
+       * 닥터지우와 픽미업 랜딩, 하위 페이지(모두 robots index,follow)를 직접 넣는다.
        * noindex로 바꾸면 여기서도 빼야 한다.
        */
       customPages: [
@@ -31,6 +31,9 @@ export default defineConfig({
         'https://doctoryoon.kr/doctorjiwoo/privacy/',
         'https://doctoryoon.kr/doctorjiwoo/terms/',
         'https://doctoryoon.kr/doctorjiwoo/support/',
+        'https://doctoryoon.kr/pickmeup/',
+        'https://doctoryoon.kr/pickmeup/en/',
+        'https://doctoryoon.kr/pickmeup/support/',
       ],
       /**
        * 어떤 봇도 색인하지 않는 페이지는 sitemap에서 뺀다.

@@ -56,7 +56,7 @@ export function classifyChanges(files: string[], slugOf: (file: string) => strin
       paths.add(`/posts/${m[1]}/`);
     } else if (PAGE_URLS[file]) {
       paths.add(PAGE_URLS[file]);
-    } else if ((m = file.match(/^public\/(doctorjiwoo\/.*)index\.html$/))) {
+    } else if ((m = file.match(/^public\/((?:doctorjiwoo|pickmeup)\/.*)index\.html$/))) {
       paths.add(`/${m[1]}`);
     } else if (affectsEverything(file)) {
       all = true;
